@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-11-29T23:38:52.439540+00:00",
+    "fetched_at": "2026-11-30T05:51:16.566307+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1795995540,
+    "timestamp": 1796017880,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.06009483337402344,
+    "performance": 0.05663108825683594,
     "streams": [
       {
         "category": "American Football",
@@ -44,162 +44,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl-network_540p"
               }
             ],
-            "viewers": "43"
-          },
-          {
-            "id": 33106,
-            "name": "NFL RedZone",
-            "tag": "NFL",
-            "source_tag": "HD | NFL RedZone",
-            "poster": "https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg",
-            "blurhash": "LNPnht|_0e,@i_f6oKaeQmj[pcfk",
-            "colors": [
-              "#e12424",
-              "#921717"
-            ],
-            "uri_name": "nfl-redzone-33106",
-            "starts_at": 1795975200,
-            "ends_at": 1796000400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://taifood-blog.asia/embed/nfl-redzone-33106",
-            "substreams": [
-              {
-                "id": 1033106,
-                "name": "NFL RedZone",
-                "tag": "NFL",
-                "uri_name": "nfl-redzone-33106_540p",
-                "source_tag": "SD | NFL RedZone",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nfl-redzone-33106_540p"
-              }
-            ],
-            "viewers": "3854"
-          },
-          {
-            "id": 32701,
-            "name": "New England Patriots at Los Angeles Chargers",
-            "tag": "NFL",
-            "source_tag": "HD | CBS",
-            "poster": "https://static.ppvservices.st/assets/thumb/cfd9177a9fc43bf1390c1cad8cfa3688-thumbnail.jpg",
-            "blurhash": "L55Pd}dCE5kss:juj[js00lC%LWY",
-            "colors": [
-              "#002244",
-              "#0080c6"
-            ],
-            "uri_name": "nfl/2026-11-29/ne-lac",
-            "starts_at": 1795986300,
-            "ends_at": 1796000700,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/ne-lac",
-            "substreams": [
-              {
-                "id": 1032701,
-                "name": "New England Patriots at Los Angeles Chargers",
-                "tag": "NFL",
-                "uri_name": "nfl/2026-11-29/ne-lac_540p",
-                "source_tag": "SD | CBS",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/ne-lac_540p"
-              }
-            ],
-            "viewers": "1610"
-          },
-          {
-            "id": 32703,
-            "name": "Washington Commanders at Arizona Cardinals",
-            "tag": "NFL",
-            "source_tag": "HD | Fox",
-            "poster": "https://static.ppvservices.st/assets/thumb/82e38bf94e63cf658788725e1d49b5b6-thumbnail.jpg",
-            "blurhash": "L1BnsR0]00S.$jocV[oz00,z~q=B",
-            "colors": [
-              "#5a1414",
-              "#97233f"
-            ],
-            "uri_name": "nfl/2026-11-29/wsh-ari",
-            "starts_at": 1795987500,
-            "ends_at": 1796001900,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/wsh-ari",
-            "substreams": [
-              {
-                "id": 1032703,
-                "name": "Washington Commanders at Arizona Cardinals",
-                "tag": "NFL",
-                "uri_name": "nfl/2026-11-29/wsh-ari_540p",
-                "source_tag": "SD | Fox",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/wsh-ari_540p"
-              }
-            ],
-            "viewers": "2582"
-          },
-          {
-            "id": 32705,
-            "name": "Seattle Seahawks at San Francisco 49ers",
-            "tag": "NFL",
-            "source_tag": "HD | Fox",
-            "poster": "https://static.ppvservices.st/assets/thumb/3f4358d42d47b01aa5f053e2a98dbf61-thumbnail.jpg",
-            "blurhash": "LLCisbC{S]r@j@a|fQfk0MvjsqWE",
-            "colors": [
-              "#69be28",
-              "#aa0000"
-            ],
-            "uri_name": "nfl/2026-11-29/sea-sf",
-            "starts_at": 1795987500,
-            "ends_at": 1796001900,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/sea-sf",
-            "substreams": [
-              {
-                "id": 1032705,
-                "name": "Seattle Seahawks at San Francisco 49ers",
-                "tag": "NFL",
-                "uri_name": "nfl/2026-11-29/sea-sf_540p",
-                "source_tag": "SD | Fox",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/sea-sf_540p"
-              }
-            ],
-            "viewers": "9542"
-          },
-          {
-            "id": 32707,
-            "name": "Las Vegas Raiders at Cleveland Browns",
-            "tag": "NFL",
-            "source_tag": "HD | NBC",
-            "poster": "https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg",
-            "blurhash": "LFH],$49W@,Dnibbf6jZ00;2s.NG",
-            "colors": [
-              "#a5acaf",
-              "#ff3c00"
-            ],
-            "uri_name": "nfl/2026-11-29/lv-cle",
-            "starts_at": 1796001600,
-            "ends_at": 1796016000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/lv-cle",
-            "substreams": [
-              {
-                "id": 1032707,
-                "name": "Las Vegas Raiders at Cleveland Browns",
-                "tag": "NFL",
-                "uri_name": "nfl/2026-11-29/lv-cle_540p",
-                "source_tag": "SD | NBC",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-29/lv-cle_540p"
-              }
-            ],
-            "viewers": "6"
+            "viewers": "27"
           },
           {
             "id": 32708,
@@ -228,6 +73,618 @@
                 "source_tag": "SD | ESPN",
                 "locale": "en",
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-11-30/car-tb_540p"
+              }
+            ],
+            "viewers": "2"
+          },
+          {
+            "id": 33108,
+            "name": "Kansas City Chiefs at Los Angeles Rams",
+            "tag": "NFL",
+            "source_tag": "HD | Prime Video",
+            "poster": "https://static.ppvservices.st/assets/thumb/9c4cf38d331b44c581e48169adcde3b3-thumbnail.jpg",
+            "blurhash": "LSEUD?{wwLkWj[f6j[fQ0JOYX7R*",
+            "colors": [
+              "#e31837",
+              "#003594"
+            ],
+            "uri_name": "nfl/2026-12-03/kc-lar",
+            "starts_at": 1796346900,
+            "ends_at": 1796361300,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-03/kc-lar",
+            "substreams": [
+              {
+                "id": 1033108,
+                "name": "Kansas City Chiefs at Los Angeles Rams",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-03/kc-lar_540p",
+                "source_tag": "SD | Prime Video",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-03/kc-lar_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33137,
+            "name": "Texas Tech Red Raiders at Utah Utes",
+            "tag": "College Football",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/3b29be5ad4ce4eb29e546f13a3b6347b-thumbnail.jpg",
+            "blurhash": "L8ICHUy@nO.ms:oMWBkC00y?bvDO",
+            "colors": [
+              "#da291c",
+              "#be0000"
+            ],
+            "uri_name": "cfb/2026-12-04/ttu-utah",
+            "starts_at": 1796432400,
+            "ends_at": 1796446800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-04/ttu-utah",
+            "substreams": [
+              {
+                "id": 1033137,
+                "name": "Texas Tech Red Raiders at Utah Utes",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-04/ttu-utah_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-04/ttu-utah_540p"
+              },
+              {
+                "id": 33138,
+                "name": "Texas Tech Red Raiders at Utah Utes",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-04/ttu-utah/skycast",
+                "source_tag": "HD | SkyCast",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-04/ttu-utah/skycast"
+              },
+              {
+                "id": 1033138,
+                "name": "Texas Tech Red Raiders at Utah Utes",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-04/ttu-utah/skycast_540p",
+                "source_tag": "SD | SkyCast",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-04/ttu-utah/skycast_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33141,
+            "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+            "tag": "College Football",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/55b7ff1057d44307954bc79485f80571-thumbnail.jpg",
+            "blurhash": "LDIpVE8tSh#ToKbHfRjZ02rEsoS2",
+            "colors": [
+              "#ceb888",
+              "#f47423"
+            ],
+            "uri_name": "cfb/2026-12-05/wake-mia",
+            "starts_at": 1796490000,
+            "ends_at": 1796504400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/wake-mia",
+            "substreams": [
+              {
+                "id": 1033141,
+                "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/wake-mia_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/wake-mia_540p"
+              },
+              {
+                "id": 33142,
+                "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/wake-mia/skycast",
+                "source_tag": "HD | SkyCast",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/wake-mia/skycast"
+              },
+              {
+                "id": 1033142,
+                "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/wake-mia/skycast_540p",
+                "source_tag": "SD | SkyCast",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/wake-mia/skycast_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33144,
+            "name": "Texas Longhorns at Georgia Bulldogs",
+            "tag": "College Football",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/fc82038823b04771c7bdd73ea1b159f9-thumbnail.jpg",
+            "blurhash": "L3FDMZYrbCJ.xabHj[ay00I]kX+v",
+            "colors": [
+              "#af5c37",
+              "#ba0c2f"
+            ],
+            "uri_name": "cfb/2026-12-05/tex-uga",
+            "starts_at": 1796504400,
+            "ends_at": 1796518800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/tex-uga",
+            "substreams": [
+              {
+                "id": 1033144,
+                "name": "Texas Longhorns at Georgia Bulldogs",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/tex-uga_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/tex-uga_540p"
+              },
+              {
+                "id": 33145,
+                "name": "Texas Longhorns at Georgia Bulldogs",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/tex-uga/skycast",
+                "source_tag": "HD | SkyCast",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/tex-uga/skycast"
+              },
+              {
+                "id": 1033145,
+                "name": "Texas Longhorns at Georgia Bulldogs",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/tex-uga/skycast_540p",
+                "source_tag": "SD | SkyCast",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/tex-uga/skycast_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33146,
+            "name": "Indiana Hoosiers at UCLA Bruins",
+            "tag": "College Football",
+            "source_tag": "HD | Fox",
+            "poster": "https://static.ppvservices.st/assets/thumb/2f7425ea96266e3bacbe8ddeadc9a09e-thumbnail.jpg",
+            "blurhash": "LKBC[o|:ogE1j]j[fRay0JEMfix]",
+            "colors": [
+              "#970310",
+              "#2774ae"
+            ],
+            "uri_name": "cfb/2026-12-05/iu-ucla",
+            "starts_at": 1796518800,
+            "ends_at": 1796533200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/iu-ucla",
+            "substreams": [
+              {
+                "id": 1033146,
+                "name": "Indiana Hoosiers at UCLA Bruins",
+                "tag": "College Football",
+                "uri_name": "cfb/2026-12-05/iu-ucla_540p",
+                "source_tag": "SD | Fox",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-05/iu-ucla_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33110,
+            "name": "Detroit Lions at Atlanta Falcons",
+            "tag": "NFL",
+            "source_tag": "HD | CBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/039acca570e48a5268135cf06226cd6b-thumbnail.jpg",
+            "blurhash": "LJAJjP7%nQskkCaya|fk9Dv|ozjI",
+            "colors": [
+              "#0076b6",
+              "#a71930"
+            ],
+            "uri_name": "nfl/2026-12-06/det-atl",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/det-atl",
+            "substreams": [
+              {
+                "id": 1033110,
+                "name": "Detroit Lions at Atlanta Falcons",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/det-atl_540p",
+                "source_tag": "SD | CBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/det-atl_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33112,
+            "name": "Jacksonville Jaguars at Chicago Bears",
+            "tag": "NFL",
+            "source_tag": "HD | Fox",
+            "poster": "https://static.ppvservices.st/assets/thumb/e0f72503e8b7e7f5d9b969a200664a23-thumbnail.jpg",
+            "blurhash": "L77^[MHDIo#9$gWUj[oM00z;%MO;",
+            "colors": [
+              "#006778",
+              "#0b162a"
+            ],
+            "uri_name": "nfl/2026-12-06/jax-chi",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/jax-chi",
+            "substreams": [
+              {
+                "id": 1033112,
+                "name": "Jacksonville Jaguars at Chicago Bears",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/jax-chi_540p",
+                "source_tag": "SD | Fox",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/jax-chi_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33113,
+            "name": "Cincinnati Bengals at Cleveland Browns",
+            "tag": "NFL",
+            "source_tag": "HD | CBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/47d146eabc4beeac6678a2c261c2f6b7-thumbnail.jpg",
+            "blurhash": "L1K@Fd3L8_{gzpK%i_#S00=z?vBn",
+            "colors": [
+              "#fb4f14",
+              "#ff3c00"
+            ],
+            "uri_name": "nfl/2026-12-06/cin-cle",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/cin-cle",
+            "substreams": [
+              {
+                "id": 1033113,
+                "name": "Cincinnati Bengals at Cleveland Browns",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/cin-cle_540p",
+                "source_tag": "SD | CBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/cin-cle_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33115,
+            "name": "Washington Commanders at Tennessee Titans",
+            "tag": "NFL",
+            "source_tag": "HD | CBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/9c57e358fa5e48e31307cb3d43de1b2a-thumbnail.jpg",
+            "blurhash": "LDAdA?L#NgyEoLjZj[fR00u6xZR5",
+            "colors": [
+              "#5a1414",
+              "#4b92db"
+            ],
+            "uri_name": "nfl/2026-12-06/wsh-ten",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/wsh-ten",
+            "substreams": [
+              {
+                "id": 1033115,
+                "name": "Washington Commanders at Tennessee Titans",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/wsh-ten_540p",
+                "source_tag": "SD | CBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/wsh-ten_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33117,
+            "name": "Green Bay Packers at New Orleans Saints",
+            "tag": "NFL",
+            "source_tag": "HD | Fox",
+            "poster": "https://static.ppvservices.st/assets/thumb/6a40966e60dad3a609f89fb6b444455d-thumbnail.jpg",
+            "blurhash": "L3DJ3600=WH=s.R*j[oe00^FpJ~q",
+            "colors": [
+              "#203731",
+              "#d3bc8d"
+            ],
+            "uri_name": "nfl/2026-12-06/gb-no",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/gb-no",
+            "substreams": [
+              {
+                "id": 1033117,
+                "name": "Green Bay Packers at New Orleans Saints",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/gb-no_540p",
+                "source_tag": "SD | Fox",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/gb-no_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33118,
+            "name": "San Francisco 49ers at New York Giants",
+            "tag": "NFL",
+            "source_tag": "HD | Fox",
+            "poster": "https://static.ppvservices.st/assets/thumb/a27e0556ca9a127f10bfc5b4bb2609c5-thumbnail.jpg",
+            "blurhash": "L7CrE7_Ov$?boLj[ayj[00%~o}9Z",
+            "colors": [
+              "#aa0000",
+              "#0b2265"
+            ],
+            "uri_name": "nfl/2026-12-06/sf-nyg",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/sf-nyg",
+            "substreams": [
+              {
+                "id": 1033118,
+                "name": "San Francisco 49ers at New York Giants",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/sf-nyg_540p",
+                "source_tag": "SD | Fox",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/sf-nyg_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33120,
+            "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
+            "tag": "NFL",
+            "source_tag": "HD | CBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/2ae42616d5905d59fa994ba0f17b138c-thumbnail.jpg",
+            "blurhash": "LOCOtr3ssEr=j[fQj[a}55#Qf*oK",
+            "colors": [
+              "#0080c6",
+              "#d50a0a"
+            ],
+            "uri_name": "nfl/2026-12-06/lac-tb",
+            "starts_at": 1796580000,
+            "ends_at": 1796594400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/lac-tb",
+            "substreams": [
+              {
+                "id": 1033120,
+                "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/lac-tb_540p",
+                "source_tag": "SD | CBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/lac-tb_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33121,
+            "name": "Miami Dolphins at Denver Broncos",
+            "tag": "NFL",
+            "source_tag": "HD | Fox",
+            "poster": "https://static.ppvservices.st/assets/thumb/b2b9b181865bc00e4f7f68452826c6f6-thumbnail.jpg",
+            "blurhash": "LCF4+h3?+yv~oLbHjtf600[BXSw{",
+            "colors": [
+              "#008e97",
+              "#fb4f14"
+            ],
+            "uri_name": "nfl/2026-12-06/mia-den",
+            "starts_at": 1796591100,
+            "ends_at": 1796605500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/mia-den",
+            "substreams": [
+              {
+                "id": 1033121,
+                "name": "Miami Dolphins at Denver Broncos",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/mia-den_540p",
+                "source_tag": "SD | Fox",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/mia-den_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33125,
+            "name": "Philadelphia Eagles at Arizona Cardinals",
+            "tag": "NFL",
+            "source_tag": "HD | Fox",
+            "poster": "https://static.ppvservices.st/assets/thumb/111cc6cfb650bab2c485a837fed9a22e-thumbnail.jpg",
+            "blurhash": "L3A05w4SmRvNt7baV[ay00@Z%#x]",
+            "colors": [
+              "#004c54",
+              "#97233f"
+            ],
+            "uri_name": "nfl/2026-12-06/phi-ari",
+            "starts_at": 1796591100,
+            "ends_at": 1796605500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/phi-ari",
+            "substreams": [
+              {
+                "id": 1033125,
+                "name": "Philadelphia Eagles at Arizona Cardinals",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/phi-ari_540p",
+                "source_tag": "SD | Fox",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/phi-ari_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33127,
+            "name": "Carolina Panthers at Minnesota Vikings",
+            "tag": "NFL",
+            "source_tag": "HD | CBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/0ee969bb5c93e64f8f20ff2a1b75c0b4-thumbnail.jpg",
+            "blurhash": "LD6[zkCTR*%0j]ayfQj]8^$dt7M{",
+            "colors": [
+              "#0085ca",
+              "#4f2683"
+            ],
+            "uri_name": "nfl/2026-12-06/car-min",
+            "starts_at": 1796592300,
+            "ends_at": 1796606700,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/car-min",
+            "substreams": [
+              {
+                "id": 1033127,
+                "name": "Carolina Panthers at Minnesota Vikings",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/car-min_540p",
+                "source_tag": "SD | CBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/car-min_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33129,
+            "name": "Buffalo Bills at New England Patriots",
+            "tag": "NFL",
+            "source_tag": "HD | CBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/969d72fe77e303e6481d185c40f0c886-thumbnail.jpg",
+            "blurhash": "L95hl+s^M{avoMayayj[0JSHxujv",
+            "colors": [
+              "#00338d",
+              "#002244"
+            ],
+            "uri_name": "nfl/2026-12-06/buf-ne",
+            "starts_at": 1796592300,
+            "ends_at": 1796606700,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/buf-ne",
+            "substreams": [
+              {
+                "id": 1033129,
+                "name": "Buffalo Bills at New England Patriots",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/buf-ne_540p",
+                "source_tag": "SD | CBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/buf-ne_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33132,
+            "name": "Houston Texans at Pittsburgh Steelers",
+            "tag": "NFL",
+            "source_tag": "HD | NBC",
+            "poster": "https://static.ppvservices.st/assets/thumb/798f649f7957236ff0571eacb66bca48-thumbnail.jpg",
+            "blurhash": "LBFE+902,-yYodWWj[oL00~VbwrB",
+            "colors": [
+              "#03202f",
+              "#ffb612"
+            ],
+            "uri_name": "nfl/2026-12-06/hou-pit",
+            "starts_at": 1796606400,
+            "ends_at": 1796620800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/hou-pit",
+            "substreams": [
+              {
+                "id": 1033132,
+                "name": "Houston Texans at Pittsburgh Steelers",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-06/hou-pit_540p",
+                "source_tag": "SD | NBC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-06/hou-pit_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33133,
+            "name": "Dallas Cowboys at Seattle Seahawks",
+            "tag": "NFL",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/2e07f2ca7e8a41ac55f45afcb215f596-thumbnail.jpg",
+            "blurhash": "LA7yOd8]Swo[a#azj[j[00yMxabW",
+            "colors": [
+              "#003594",
+              "#69be28"
+            ],
+            "uri_name": "nfl/2026-12-07/dal-sea",
+            "starts_at": 1796692500,
+            "ends_at": 1796706900,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-07/dal-sea",
+            "substreams": [
+              {
+                "id": 1033133,
+                "name": "Dallas Cowboys at Seattle Seahawks",
+                "tag": "NFL",
+                "uri_name": "nfl/2026-12-07/dal-sea_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-07/dal-sea_540p"
               }
             ],
             "viewers": "0"
@@ -268,7 +725,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-footy_540p"
               }
             ],
-            "viewers": "3"
+            "viewers": "1"
           }
         ]
       },
@@ -277,442 +734,6 @@
         "id": 37,
         "always_live": false,
         "streams": [
-          {
-            "id": 33064,
-            "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/83aaa97845449755481889c3826c1413-thumbnail.jpg",
-            "blurhash": "L59G,*_~In0%a~ayf6j[000*%M^$",
-            "colors": [
-              "#552583",
-              "#5d76a9"
-            ],
-            "uri_name": "nba/2026-11-29/lal-mem",
-            "starts_at": 1795986000,
-            "ends_at": 1795996800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lal-mem",
-            "substreams": [
-              {
-                "id": 1033064,
-                "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/lal-mem_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lal-mem_540p"
-              },
-              {
-                "id": 33065,
-                "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/lal-mem/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lal-mem/away"
-              },
-              {
-                "id": 1033065,
-                "name": "Los Angeles Lakers vs. Memphis Grizzlies",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/lal-mem/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lal-mem/away_540p"
-              }
-            ],
-            "viewers": "848"
-          },
-          {
-            "id": 33066,
-            "name": "Boston Celtics vs. San Antonio Spurs",
-            "tag": "NBA",
-            "source_tag": "HD | NBA TV",
-            "poster": "https://static.ppvservices.st/assets/thumb/d6d8d669397891478cf14725c21de54d-thumbnail.jpg",
-            "blurhash": "LE69O5*GSwMxbFayj[j[8xIBs;xu",
-            "colors": [
-              "#008348",
-              "#000000"
-            ],
-            "uri_name": "nba/2026-11-29/bos-sa",
-            "starts_at": 1795986000,
-            "ends_at": 1795996800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/bos-sa",
-            "substreams": [
-              {
-                "id": 1033066,
-                "name": "Boston Celtics vs. San Antonio Spurs",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/bos-sa_540p",
-                "source_tag": "SD | NBA TV",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/bos-sa_540p"
-              },
-              {
-                "id": 33067,
-                "name": "Boston Celtics vs. San Antonio Spurs",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/bos-sa/home",
-                "source_tag": "HD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/bos-sa/home"
-              },
-              {
-                "id": 1033067,
-                "name": "Boston Celtics vs. San Antonio Spurs",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/bos-sa/home_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/bos-sa/home_540p"
-              },
-              {
-                "id": 33068,
-                "name": "Boston Celtics vs. San Antonio Spurs",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/bos-sa/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/bos-sa/away"
-              },
-              {
-                "id": 1033068,
-                "name": "Boston Celtics vs. San Antonio Spurs",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/bos-sa/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/bos-sa/away_540p"
-              }
-            ],
-            "viewers": "836"
-          },
-          {
-            "id": 33101,
-            "name": "Queens University Royals at Houston Cougars",
-            "tag": "College Basketball",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/cb2e07645094b5c1c3bfb3c38b76cfa4-thumbnail.jpg",
-            "blurhash": "L6DHUE3s;Q:koLbHayoL00{1OWXm",
-            "colors": [
-              "#192c66",
-              "#c8102e"
-            ],
-            "uri_name": "cbb/2026-11-29/quc-hou",
-            "starts_at": 1795986000,
-            "ends_at": 1795996800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/cbb/2026-11-29/quc-hou",
-            "substreams": [
-              {
-                "id": 1033101,
-                "name": "Queens University Royals at Houston Cougars",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-11-29/quc-hou_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/cbb/2026-11-29/quc-hou_540p"
-              }
-            ],
-            "viewers": "1"
-          },
-          {
-            "id": 33069,
-            "name": "Phoenix Suns vs. Utah Jazz",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/e2030521e5976b30f09613cf0150a2ef-thumbnail.jpg",
-            "blurhash": "L59PmnVBE2GwxaRjozR+00PX-o+E",
-            "colors": [
-              "#29127a",
-              "#4e008e"
-            ],
-            "uri_name": "nba/2026-11-29/phx-utah",
-            "starts_at": 1795989600,
-            "ends_at": 1796000400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/phx-utah",
-            "substreams": [
-              {
-                "id": 1033069,
-                "name": "Phoenix Suns vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/phx-utah_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/phx-utah_540p"
-              },
-              {
-                "id": 33070,
-                "name": "Phoenix Suns vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/phx-utah/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/phx-utah/away"
-              },
-              {
-                "id": 1033070,
-                "name": "Phoenix Suns vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/phx-utah/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/phx-utah/away_540p"
-              }
-            ],
-            "viewers": "680"
-          },
-          {
-            "id": 33071,
-            "name": "Orlando Magic vs. Detroit Pistons",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg",
-            "blurhash": "L88;NE2NIp|Ff9ayj[j[00|;xt6*",
-            "colors": [
-              "#0150b5",
-              "#1d428a"
-            ],
-            "uri_name": "nba/2026-11-29/orl-det",
-            "starts_at": 1795993200,
-            "ends_at": 1796004000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/orl-det",
-            "substreams": [
-              {
-                "id": 1033071,
-                "name": "Orlando Magic vs. Detroit Pistons",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/orl-det_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/orl-det_540p"
-              }
-            ],
-            "viewers": "422"
-          },
-          {
-            "id": 33072,
-            "name": "Atlanta Hawks vs. New York Knicks",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/35cb7ccd2d6f6a4e50afc63579f4f923-thumbnail.jpg",
-            "blurhash": "LUEKi_}UsWNFoLfQfkj[0eELa{t8",
-            "colors": [
-              "#c8102e",
-              "#1d428a"
-            ],
-            "uri_name": "nba/2026-11-29/atl-ny",
-            "starts_at": 1795993200,
-            "ends_at": 1796004000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/atl-ny",
-            "substreams": [
-              {
-                "id": 1033072,
-                "name": "Atlanta Hawks vs. New York Knicks",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/atl-ny_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/atl-ny_540p"
-              }
-            ],
-            "viewers": "1250"
-          },
-          {
-            "id": 33073,
-            "name": "Denver Nuggets vs. Toronto Raptors",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/ec36f5f2255e910a778045fdf9453d5d-thumbnail.jpg",
-            "blurhash": "L9EUDq0J+^.9s:fPj[bH00~DS#VD",
-            "colors": [
-              "#0e2240",
-              "#d91244"
-            ],
-            "uri_name": "nba/2026-11-29/den-tor",
-            "starts_at": 1795993200,
-            "ends_at": 1796004000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/den-tor",
-            "substreams": [
-              {
-                "id": 1033073,
-                "name": "Denver Nuggets vs. Toronto Raptors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/den-tor_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/den-tor_540p"
-              }
-            ],
-            "viewers": "1515"
-          },
-          {
-            "id": 33074,
-            "name": "New Orleans Pelicans vs. Portland Trail Blazers",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/b44fcf923812794460f23ec64270882e-thumbnail.jpg",
-            "blurhash": "L8Cg_r0z;3$*nObbbHjF0K}ZS#r=",
-            "colors": [
-              "#0a2240",
-              "#e03a3e"
-            ],
-            "uri_name": "nba/2026-11-29/no-por",
-            "starts_at": 1795993200,
-            "ends_at": 1796004000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/no-por",
-            "substreams": [
-              {
-                "id": 1033074,
-                "name": "New Orleans Pelicans vs. Portland Trail Blazers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/no-por_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/no-por_540p"
-              },
-              {
-                "id": 33075,
-                "name": "New Orleans Pelicans vs. Portland Trail Blazers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/no-por/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/no-por/away"
-              },
-              {
-                "id": 1033075,
-                "name": "New Orleans Pelicans vs. Portland Trail Blazers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/no-por/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/no-por/away_540p"
-              }
-            ],
-            "viewers": "742"
-          },
-          {
-            "id": 33076,
-            "name": "LA Clippers vs. Golden State Warriors",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/49c621f724464cf50e272747685375ba-thumbnail.jpg",
-            "blurhash": "L8EU_T0H=q4oWrocj[WE00rCS%~U",
-            "colors": [
-              "#12173f",
-              "#fdb927"
-            ],
-            "uri_name": "nba/2026-11-29/lac-gs",
-            "starts_at": 1796002200,
-            "ends_at": 1796013000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lac-gs",
-            "substreams": [
-              {
-                "id": 1033076,
-                "name": "LA Clippers vs. Golden State Warriors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/lac-gs_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lac-gs_540p"
-              },
-              {
-                "id": 33077,
-                "name": "LA Clippers vs. Golden State Warriors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/lac-gs/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lac-gs/away"
-              },
-              {
-                "id": 1033077,
-                "name": "LA Clippers vs. Golden State Warriors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/lac-gs/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/lac-gs/away_540p"
-              }
-            ],
-            "viewers": "2"
-          },
-          {
-            "id": 33078,
-            "name": "Minnesota Timberwolves vs. Sacramento Kings",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/0713a76772e7a8f47e31133b1ece30d4-thumbnail.jpg",
-            "blurhash": "L3A10V4QE1v-s=oxj[V[00z=-:kU",
-            "colors": [
-              "#266092",
-              "#5a2d81"
-            ],
-            "uri_name": "nba/2026-11-29/min-sac",
-            "starts_at": 1796004000,
-            "ends_at": 1796014800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/min-sac",
-            "substreams": [
-              {
-                "id": 1033078,
-                "name": "Minnesota Timberwolves vs. Sacramento Kings",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/min-sac_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/min-sac_540p"
-              },
-              {
-                "id": 33079,
-                "name": "Minnesota Timberwolves vs. Sacramento Kings",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/min-sac/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/min-sac/away"
-              },
-              {
-                "id": 1033079,
-                "name": "Minnesota Timberwolves vs. Sacramento Kings",
-                "tag": "NBA",
-                "uri_name": "nba/2026-11-29/min-sac/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nba/2026-11-29/min-sac/away_540p"
-              }
-            ],
-            "viewers": "1"
-          },
           {
             "id": 33102,
             "name": "Rider Broncs at UConn Huskies",
@@ -871,7 +892,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-11-30/okc-bkn/away_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33094,
@@ -933,7 +954,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-11-30/bos-dal_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "2"
           },
           {
             "id": 33096,
@@ -982,7 +1003,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-11-30/sa-mil/away_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33098,
@@ -1029,6 +1050,623 @@
                 "source_tag": "SD | Away",
                 "locale": "en",
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-11-30/no-sac/away_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33147,
+            "name": "Columbia Lions at St. John's Red Storm",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/9326518e2c6b043da47d69d977e0148b-thumbnail.jpg",
+            "blurhash": "LOEd[53skX$*j]a}a|j@0w+[f5Rj",
+            "colors": [
+              "#7ba4db",
+              "#d10000"
+            ],
+            "uri_name": "cbb/2026-12-01/colu-sju",
+            "starts_at": 1796167800,
+            "ends_at": 1796178600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/colu-sju",
+            "substreams": [
+              {
+                "id": 1033147,
+                "name": "Columbia Lions at St. John's Red Storm",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/colu-sju_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/colu-sju_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33122,
+            "name": "Indiana Pacers vs. Cleveland Cavaliers",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/2fa44c939705107d594694add94d4e17-thumbnail.jpg",
+            "blurhash": "L29~jN4OHtQZ$}xWo2E400@e?a?l",
+            "colors": [
+              "#0c2340",
+              "#860038"
+            ],
+            "uri_name": "nba/2026-12-01/ind-cle",
+            "starts_at": 1796169600,
+            "ends_at": 1796180400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/ind-cle",
+            "substreams": [
+              {
+                "id": 1033122,
+                "name": "Indiana Pacers vs. Cleveland Cavaliers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/ind-cle_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/ind-cle_540p"
+              },
+              {
+                "id": 33123,
+                "name": "Indiana Pacers vs. Cleveland Cavaliers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/ind-cle/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/ind-cle/away"
+              },
+              {
+                "id": 1033123,
+                "name": "Indiana Pacers vs. Cleveland Cavaliers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/ind-cle/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/ind-cle/away_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33124,
+            "name": "Memphis Grizzlies vs. Philadelphia 76ers",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/c95a7c1c0764cade7a1cd39762679d59-thumbnail.jpg",
+            "blurhash": "L58N@jBCXn}[Ip%2aeNb00^jrq56",
+            "colors": [
+              "#5d76a9",
+              "#1d428a"
+            ],
+            "uri_name": "nba/2026-12-01/mem-phi",
+            "starts_at": 1796169600,
+            "ends_at": 1796180400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/mem-phi",
+            "substreams": [
+              {
+                "id": 1033124,
+                "name": "Memphis Grizzlies vs. Philadelphia 76ers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/mem-phi_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/mem-phi_540p"
+              },
+              {
+                "id": 33126,
+                "name": "Memphis Grizzlies vs. Philadelphia 76ers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/mem-phi/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/mem-phi/away"
+              },
+              {
+                "id": 1033126,
+                "name": "Memphis Grizzlies vs. Philadelphia 76ers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/mem-phi/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/mem-phi/away_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33148,
+            "name": "Florida State Seminoles at Tennessee Volunteers",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN2",
+            "poster": "https://static.ppvservices.st/assets/thumb/bf6532e8cfbe56d7ec808023612eb6d6-thumbnail.jpg",
+            "blurhash": "LCHc+U04wI-;tRRja|oz00}?X9V?",
+            "colors": [
+              "#782f40",
+              "#ff8200"
+            ],
+            "uri_name": "cbb/2026-12-01/fsu-tenn",
+            "starts_at": 1796169600,
+            "ends_at": 1796180400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/fsu-tenn",
+            "substreams": [
+              {
+                "id": 1033148,
+                "name": "Florida State Seminoles at Tennessee Volunteers",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/fsu-tenn_540p",
+                "source_tag": "SD | ESPN2",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/fsu-tenn_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33128,
+            "name": "Atlanta Hawks vs. Miami Heat",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/699ef457173bd534733a1d8582e4cdcf-thumbnail.jpg",
+            "blurhash": "LKGPds}[jZE1off6j[fk0KE1j[%2",
+            "colors": [
+              "#c8102e",
+              "#98002e"
+            ],
+            "uri_name": "nba/2026-12-01/atl-mia",
+            "starts_at": 1796171400,
+            "ends_at": 1796182200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/atl-mia",
+            "substreams": [
+              {
+                "id": 1033128,
+                "name": "Atlanta Hawks vs. Miami Heat",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/atl-mia_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/atl-mia_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33130,
+            "name": "New York Knicks vs. Chicago Bulls",
+            "tag": "NBA",
+            "source_tag": "HD | NBC",
+            "poster": "https://static.ppvservices.st/assets/thumb/f229ea09ea10c7dc17403f8bc6eaacee-thumbnail.jpg",
+            "blurhash": "L8DH5i3s#Tn5t7jZj[bH0J:*XSxW",
+            "colors": [
+              "#1d428a",
+              "#ce1141"
+            ],
+            "uri_name": "nba/2026-12-01/ny-chi",
+            "starts_at": 1796173200,
+            "ends_at": 1796184000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/ny-chi",
+            "substreams": [
+              {
+                "id": 1033130,
+                "name": "New York Knicks vs. Chicago Bulls",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/ny-chi_540p",
+                "source_tag": "SD | NBC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/ny-chi_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33149,
+            "name": "Northern Iowa Panthers at Kansas Jayhawks",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/b777d7c4c8b99781179cb6edd7f602ed-thumbnail.jpg",
+            "blurhash": "L48D}2u%VtXXwcS5s,jF00cItQsh",
+            "colors": [
+              "#473282",
+              "#0051ba"
+            ],
+            "uri_name": "cbb/2026-12-01/uni-ku",
+            "starts_at": 1796173200,
+            "ends_at": 1796184000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/uni-ku",
+            "substreams": [
+              {
+                "id": 1033149,
+                "name": "Northern Iowa Panthers at Kansas Jayhawks",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/uni-ku_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/uni-ku_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33150,
+            "name": "Rutgers Scarlet Knights at Indiana Hoosiers",
+            "tag": "College Basketball",
+            "source_tag": "HD | FS1",
+            "poster": "https://static.ppvservices.st/assets/thumb/481ffeda4c4d95151761926c92f7f606-thumbnail.jpg",
+            "blurhash": "L9GY~I_jnOyrs:aej[kC00PobvH?",
+            "colors": [
+              "#ce0e2d",
+              "#970310"
+            ],
+            "uri_name": "cbb/2026-12-01/rutg-iu",
+            "starts_at": 1796173200,
+            "ends_at": 1796184000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/rutg-iu",
+            "substreams": [
+              {
+                "id": 1033150,
+                "name": "Rutgers Scarlet Knights at Indiana Hoosiers",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/rutg-iu_540p",
+                "source_tag": "SD | FS1",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/rutg-iu_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33131,
+            "name": "Toronto Raptors vs. Houston Rockets",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/f50870fb55a1aaed6c5a513aa6b42683-thumbnail.jpg",
+            "blurhash": "LCIBvB?wa0HroLj[j[f600H=kq%#",
+            "colors": [
+              "#d91244",
+              "#ce0e2d"
+            ],
+            "uri_name": "nba/2026-12-01/tor-hou",
+            "starts_at": 1796175000,
+            "ends_at": 1796185800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/tor-hou",
+            "substreams": [
+              {
+                "id": 1033131,
+                "name": "Toronto Raptors vs. Houston Rockets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/tor-hou_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/tor-hou_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33134,
+            "name": "LA Clippers vs. Phoenix Suns",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/a6f8e8d82351ac43d8465b4658bd9029-thumbnail.jpg",
+            "blurhash": "L69ZpHqCRPHXoMW;oJay00hztRyZ",
+            "colors": [
+              "#12173f",
+              "#29127a"
+            ],
+            "uri_name": "nba/2026-12-01/lac-phx",
+            "starts_at": 1796176800,
+            "ends_at": 1796187600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/lac-phx",
+            "substreams": [
+              {
+                "id": 1033134,
+                "name": "LA Clippers vs. Phoenix Suns",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/lac-phx_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/lac-phx_540p"
+              },
+              {
+                "id": 33135,
+                "name": "LA Clippers vs. Phoenix Suns",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/lac-phx/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/lac-phx/away"
+              },
+              {
+                "id": 1033135,
+                "name": "LA Clippers vs. Phoenix Suns",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/lac-phx/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/lac-phx/away_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33151,
+            "name": "Texas Longhorns at Louisville Cardinals",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN2",
+            "poster": "https://static.ppvservices.st/assets/thumb/c2a1d4138807f1fdb3fa5b666a70438a-thumbnail.jpg",
+            "blurhash": "L5F:4D8sbWQ.spbbjZay00iIkD%M",
+            "colors": [
+              "#af5c37",
+              "#c9001f"
+            ],
+            "uri_name": "cbb/2026-12-01/tex-lou",
+            "starts_at": 1796176800,
+            "ends_at": 1796187600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/tex-lou",
+            "substreams": [
+              {
+                "id": 1033151,
+                "name": "Texas Longhorns at Louisville Cardinals",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/tex-lou_540p",
+                "source_tag": "SD | ESPN2",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/tex-lou_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33152,
+            "name": "LSU New Orleans Privateers at Arizona Wildcats",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/f7f26827fbc23c528b086854cf480a93-thumbnail.jpg",
+            "blurhash": "L6DQ~B0q#U.8i{kWj[WA00}?S~Zh",
+            "colors": [
+              "#461d7c",
+              "#cc0033"
+            ],
+            "uri_name": "cbb/2026-12-01/nola-ariz",
+            "starts_at": 1796176800,
+            "ends_at": 1796187600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/nola-ariz",
+            "substreams": [
+              {
+                "id": 1033152,
+                "name": "LSU New Orleans Privateers at Arizona Wildcats",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/nola-ariz_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/nola-ariz_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33154,
+            "name": "Wake Forest Demon Deacons at LSU Tigers",
+            "tag": "College Basketball",
+            "source_tag": "HD | SEC Network",
+            "poster": "https://static.ppvservices.st/assets/thumb/aee00293e11f92d7b433e4a7da40c3ff-thumbnail.jpg",
+            "blurhash": "LLDlK9~St3WBj[j@j@fQ0MM|WER.",
+            "colors": [
+              "#ceb888",
+              "#461d76"
+            ],
+            "uri_name": "cbb/2026-12-01/wake-lsu",
+            "starts_at": 1796176800,
+            "ends_at": 1796187600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/wake-lsu",
+            "substreams": [
+              {
+                "id": 1033154,
+                "name": "Wake Forest Demon Deacons at LSU Tigers",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/wake-lsu_540p",
+                "source_tag": "SD | SEC Network",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/wake-lsu_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33156,
+            "name": "Duke Blue Devils at Florida Gators",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/585c5580097f7c9eaf93c5165f95339a-thumbnail.jpg",
+            "blurhash": "LF9tf:_LRk8{j]j[fjay009Gt6.7",
+            "colors": [
+              "#00539b",
+              "#0021a5"
+            ],
+            "uri_name": "cbb/2026-12-01/duke-fla",
+            "starts_at": 1796178600,
+            "ends_at": 1796189400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/duke-fla",
+            "substreams": [
+              {
+                "id": 1033156,
+                "name": "Duke Blue Devils at Florida Gators",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/duke-fla_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/duke-fla_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33136,
+            "name": "Utah Jazz vs. Golden State Warriors",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/a98e4b8039185eee90dc9b9ad4e9a5ac-thumbnail.jpg",
+            "blurhash": "LCExCg0I%0IokCoKWBRk00w?WE-m",
+            "colors": [
+              "#4e008e",
+              "#fdb927"
+            ],
+            "uri_name": "nba/2026-12-01/utah-gs",
+            "starts_at": 1796180400,
+            "ends_at": 1796191200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/utah-gs",
+            "substreams": [
+              {
+                "id": 1033136,
+                "name": "Utah Jazz vs. Golden State Warriors",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/utah-gs_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/utah-gs_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33158,
+            "name": "Oregon Ducks at UCLA Bruins",
+            "tag": "College Basketball",
+            "source_tag": "HD | FS1",
+            "poster": "https://static.ppvservices.st/assets/thumb/d586ca9366f9348698612f1d75fa2f53-thumbnail.jpg",
+            "blurhash": "LB7yUx?xWYD@kBj?fRaz00Dvoe%F",
+            "colors": [
+              "#00934b",
+              "#2774ae"
+            ],
+            "uri_name": "cbb/2026-12-01/ore-ucla",
+            "starts_at": 1796180400,
+            "ends_at": 1796191200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/ore-ucla",
+            "substreams": [
+              {
+                "id": 1033158,
+                "name": "Oregon Ducks at UCLA Bruins",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-01/ore-ucla_540p",
+                "source_tag": "SD | FS1",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-01/ore-ucla_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33139,
+            "name": "Minnesota Timberwolves vs. Portland Trail Blazers",
+            "tag": "NBA",
+            "source_tag": "HD | NBC",
+            "poster": "https://static.ppvservices.st/assets/thumb/7880a80e56e10fbedecf078c7891217a-thumbnail.jpg",
+            "blurhash": "LDDuDZ3s#pMxn$kCbHae00z:X7%L",
+            "colors": [
+              "#266092",
+              "#e03a3e"
+            ],
+            "uri_name": "nba/2026-12-01/min-por",
+            "starts_at": 1796184000,
+            "ends_at": 1796194800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/min-por",
+            "substreams": [
+              {
+                "id": 1033139,
+                "name": "Minnesota Timberwolves vs. Portland Trail Blazers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/min-por_540p",
+                "source_tag": "SD | NBC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/min-por_540p"
+              },
+              {
+                "id": 33140,
+                "name": "Minnesota Timberwolves vs. Portland Trail Blazers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/min-por/home",
+                "source_tag": "HD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/min-por/home"
+              },
+              {
+                "id": 1033140,
+                "name": "Minnesota Timberwolves vs. Portland Trail Blazers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/min-por/home_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/min-por/home_540p"
+              },
+              {
+                "id": 33143,
+                "name": "Minnesota Timberwolves vs. Portland Trail Blazers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/min-por/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/min-por/away"
+              },
+              {
+                "id": 1033143,
+                "name": "Minnesota Timberwolves vs. Portland Trail Blazers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-01/min-por/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nba/2026-12-01/min-por/away_540p"
               }
             ],
             "viewers": "0"
@@ -1105,7 +1743,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "205"
+            "viewers": "141"
           },
           {
             "id": 27496,
@@ -1136,7 +1774,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "21"
+            "viewers": "17"
           }
         ]
       },
@@ -1237,6 +1875,2269 @@
               }
             ],
             "viewers": "0"
+          },
+          {
+            "id": 33177,
+            "name": "Coventry City vs. Ipswich Town",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg",
+            "blurhash": "LDA1*a.lWYWGs:WVayoe00RQs,V?",
+            "colors": [
+              "#6bb1e0",
+              "#0e63ad"
+            ],
+            "uri_name": "pl/2026-12-01/cov-ips",
+            "starts_at": 1796155200,
+            "ends_at": 1796164200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-01/cov-ips",
+            "substreams": [
+              {
+                "id": 1033177,
+                "name": "Coventry City vs. Ipswich Town",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-01/cov-ips_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-01/cov-ips_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33153,
+            "name": "Real Sociedad vs. Real Madrid",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/1a290c2123db8e54f18bfd0579fee777-thumbnail.jpg",
+            "blurhash": "LDE_gW0I=Lt5n$WWjsj[00^HOXxB",
+            "colors": [
+              "#0033a0",
+              "#ffb300"
+            ],
+            "uri_name": "laliga/2026-12-02/rso-rma",
+            "starts_at": 1796234400,
+            "ends_at": 1796243400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-02/rso-rma",
+            "substreams": [
+              {
+                "id": 1033153,
+                "name": "Real Sociedad vs. Real Madrid",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-02/rso-rma_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-02/rso-rma_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33178,
+            "name": "Chelsea vs. Crystal Palace",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/5711b5072387209ac8f9897aa982c1e8-thumbnail.jpg",
+            "blurhash": "L48EfL~pIV4pS5xZayRk000L%L?a",
+            "colors": [
+              "#034694",
+              "#1b458f"
+            ],
+            "uri_name": "pl/2026-12-02/che-cry",
+            "starts_at": 1796239800,
+            "ends_at": 1796248800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/che-cry",
+            "substreams": [
+              {
+                "id": 1033178,
+                "name": "Chelsea vs. Crystal Palace",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/che-cry_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/che-cry_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33179,
+            "name": "Hull City vs. Nottingham Forest",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/53f79c769e6935f893ec572ec72df1a8-thumbnail.jpg",
+            "blurhash": "LCJOY2yyt1xbnjbbf6jF02nBW?M{",
+            "colors": [
+              "#f5a11e",
+              "#e30613"
+            ],
+            "uri_name": "pl/2026-12-02/hul-nfo",
+            "starts_at": 1796239800,
+            "ends_at": 1796248800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/hul-nfo",
+            "substreams": [
+              {
+                "id": 1033179,
+                "name": "Hull City vs. Nottingham Forest",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/hul-nfo_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/hul-nfo_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33180,
+            "name": "Liverpool vs. Sunderland",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/b8b8019daf56975b24830d01aaaa69d8-thumbnail.jpg",
+            "blurhash": "L1H[2M3?zBDh,HkpaeRP00veP:}v",
+            "colors": [
+              "#c8102e",
+              "#eb172b"
+            ],
+            "uri_name": "pl/2026-12-02/liv-sun",
+            "starts_at": 1796239800,
+            "ends_at": 1796248800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/liv-sun",
+            "substreams": [
+              {
+                "id": 1033180,
+                "name": "Liverpool vs. Sunderland",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/liv-sun_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/liv-sun_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33181,
+            "name": "Manchester City vs. Leeds United",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/3fb0d36d657b0a5e979c6bf6112dfebc-thumbnail.jpg",
+            "blurhash": "LMAd$i.TW=Rijuj[fQaz00MxoJs:",
+            "colors": [
+              "#6cabdd",
+              "#1d428a"
+            ],
+            "uri_name": "pl/2026-12-02/mci-lee",
+            "starts_at": 1796239800,
+            "ends_at": 1796248800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/mci-lee",
+            "substreams": [
+              {
+                "id": 1033181,
+                "name": "Manchester City vs. Leeds United",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/mci-lee_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/mci-lee_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33182,
+            "name": "AFC Bournemouth vs. Brighton & Hove Albion",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/2142c3b580bb09936d8e33e9dac6bb71-thumbnail.jpg",
+            "blurhash": "LMDk+T{H#rxvazf6f6jt0JO[X7NG",
+            "colors": [
+              "#da291c",
+              "#0057b7"
+            ],
+            "uri_name": "pl/2026-12-02/bou-bha",
+            "starts_at": 1796242500,
+            "ends_at": 1796251500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/bou-bha",
+            "substreams": [
+              {
+                "id": 1033182,
+                "name": "AFC Bournemouth vs. Brighton & Hove Albion",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/bou-bha_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/bou-bha_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33183,
+            "name": "Aston Villa vs. Everton",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/c6b79026c0477d6fd1e77cc87bc6d2dd-thumbnail.jpg",
+            "blurhash": "L98ggt}yVvD;t6oeayWC00D@t7%d",
+            "colors": [
+              "#670e36",
+              "#003399"
+            ],
+            "uri_name": "pl/2026-12-02/avl-eve",
+            "starts_at": 1796242500,
+            "ends_at": 1796251500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/avl-eve",
+            "substreams": [
+              {
+                "id": 1033183,
+                "name": "Aston Villa vs. Everton",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/avl-eve_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/avl-eve_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33184,
+            "name": "Brentford vs. Arsenal",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/84607faafa1dee1783eda98160360aab-thumbnail.jpg",
+            "blurhash": "L2Jq1-_3v2MI%2V@ayt600DhPoyX",
+            "colors": [
+              "#ef0107",
+              "#ef0107"
+            ],
+            "uri_name": "pl/2026-12-02/bre-ars",
+            "starts_at": 1796242500,
+            "ends_at": 1796251500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/bre-ars",
+            "substreams": [
+              {
+                "id": 1033184,
+                "name": "Brentford vs. Arsenal",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/bre-ars_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/bre-ars_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33185,
+            "name": "Newcastle United vs. Manchester United",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg",
+            "blurhash": "LFDQya2z#Y,.jFaff7kC0e;^XQR-",
+            "colors": [
+              "#0033a0",
+              "#da020e"
+            ],
+            "uri_name": "pl/2026-12-02/new-mun",
+            "starts_at": 1796242500,
+            "ends_at": 1796251500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/new-mun",
+            "substreams": [
+              {
+                "id": 1033185,
+                "name": "Newcastle United vs. Manchester United",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-02/new-mun_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-02/new-mun_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33155,
+            "name": "Barcelona vs. Atlético Madrid",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/eb66c50fa7390e7accdafe75a72f24ba-thumbnail.jpg",
+            "blurhash": "L2G69l0fZNTO%L-6jGE+00^Apw+p",
+            "colors": [
+              "#a50044",
+              "#ce3524"
+            ],
+            "uri_name": "laliga/2026-12-02/bar-atm",
+            "starts_at": 1796243400,
+            "ends_at": 1796252400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-02/bar-atm",
+            "substreams": [
+              {
+                "id": 1033155,
+                "name": "Barcelona vs. Atlético Madrid",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-02/bar-atm_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-02/bar-atm_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33216,
+            "name": "New England Revolution vs. Philadelphia Union",
+            "tag": "MLS",
+            "source_tag": "HD | Apple TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/92b4fce7b6c33b137c08c2f2b9699255-thumbnail.jpg",
+            "blurhash": "LC7d@D%jRlIUj]fQayfk00ITt6xu",
+            "colors": [
+              "#003087",
+              "#071b2c"
+            ],
+            "uri_name": "mls/2026-12-02/ne-phi",
+            "starts_at": 1796256000,
+            "ends_at": 1796266800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/ne-phi",
+            "substreams": [
+              {
+                "id": 1033216,
+                "name": "New England Revolution vs. Philadelphia Union",
+                "tag": "MLS",
+                "uri_name": "mls/2026-12-02/ne-phi_540p",
+                "source_tag": "SD | Apple TV",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/ne-phi_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33217,
+            "name": "FC Dallas vs. Portland Timbers",
+            "tag": "MLS",
+            "source_tag": "HD | Apple TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/5793d1aefa9075b1fafae3a5b31bdb24-thumbnail.jpg",
+            "blurhash": "LMC5bp{,wJj=kCWVayoL4.J%X8SO",
+            "colors": [
+              "#c8102e",
+              "#004c2f"
+            ],
+            "uri_name": "mls/2026-12-02/dal-por",
+            "starts_at": 1796259600,
+            "ends_at": 1796270400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/dal-por",
+            "substreams": [
+              {
+                "id": 1033217,
+                "name": "FC Dallas vs. Portland Timbers",
+                "tag": "MLS",
+                "uri_name": "mls/2026-12-02/dal-por_540p",
+                "source_tag": "SD | Apple TV",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/dal-por_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33218,
+            "name": "St. Louis CITY SC vs. LAFC",
+            "tag": "MLS",
+            "source_tag": "HD | Apple TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/dd3e757b37471d7e0a4738249ea695c8-thumbnail.jpg",
+            "blurhash": "L9GsM{_UbpI.oLjuayay0KGSkDxu",
+            "colors": [
+              "#dd004a",
+              "#c39e6d"
+            ],
+            "uri_name": "mls/2026-12-02/stl-lafc",
+            "starts_at": 1796259600,
+            "ends_at": 1796270400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/stl-lafc",
+            "substreams": [
+              {
+                "id": 1033218,
+                "name": "St. Louis CITY SC vs. LAFC",
+                "tag": "MLS",
+                "uri_name": "mls/2026-12-02/stl-lafc_540p",
+                "source_tag": "SD | Apple TV",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/stl-lafc_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33219,
+            "name": "San Jose Earthquakes vs. Houston Dynamo FC",
+            "tag": "MLS",
+            "source_tag": "HD | Apple TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/1c99693508949832fc71a5df384583ec-thumbnail.jpg",
+            "blurhash": "LACX8a3Z;8RiofkCayaf0w;1Oq$%",
+            "colors": [
+              "#003087",
+              "#e30613"
+            ],
+            "uri_name": "mls/2026-12-02/sj-hou",
+            "starts_at": 1796266800,
+            "ends_at": 1796277600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/sj-hou",
+            "substreams": [
+              {
+                "id": 1033219,
+                "name": "San Jose Earthquakes vs. Houston Dynamo FC",
+                "tag": "MLS",
+                "uri_name": "mls/2026-12-02/sj-hou_540p",
+                "source_tag": "SD | Apple TV",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/mls/2026-12-02/sj-hou_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33186,
+            "name": "Tottenham Hotspur vs. Fulham",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/9253c50455f9223a9ec0c8334c82e3b7-thumbnail.jpg",
+            "blurhash": "L57_4}00IW~Vt6WCayoe00^,%L58",
+            "colors": [
+              "#132257",
+              "#0033a0"
+            ],
+            "uri_name": "pl/2026-12-03/tot-ful",
+            "starts_at": 1796328000,
+            "ends_at": 1796337000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-03/tot-ful",
+            "substreams": [
+              {
+                "id": 1033186,
+                "name": "Tottenham Hotspur vs. Fulham",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-03/tot-ful_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-03/tot-ful_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33220,
+            "name": "Telstar vs. FC Groningen",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/e200ce2632a70f28e02ca98d468c4062-thumbnail.jpg",
+            "blurhash": "L88$2GL?EfuOWUoMf6ay00y:-VVC",
+            "colors": [
+              "#1d3c8c",
+              "#00a94f"
+            ],
+            "uri_name": "eredivisie/2026-12-04/tel-gro",
+            "starts_at": 1796410800,
+            "ends_at": 1796419800,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-04/tel-gro",
+            "substreams": [
+              {
+                "id": 1033220,
+                "name": "Telstar vs. FC Groningen",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-04/tel-gro_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-04/tel-gro_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33168,
+            "name": "Bayern Munich vs. SC Paderborn 07",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/2053ea9d677bb58d8cc6b417962ba103-thumbnail.jpg",
+            "blurhash": "LVDagC}4rdR*j[ayfQj@53JCoykD",
+            "colors": [
+              "#dc052d",
+              "#0000dd"
+            ],
+            "uri_name": "bundesliga/2026-12-04/bay-scp",
+            "starts_at": 1796412600,
+            "ends_at": 1796421600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-04/bay-scp",
+            "substreams": [
+              {
+                "id": 1033168,
+                "name": "Bayern Munich vs. SC Paderborn 07",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-04/bay-scp_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-04/bay-scp_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33197,
+            "name": "Bologna vs. AS Roma",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/bedf7631f51f3562da6653e22d54fed3-thumbnail.jpg",
+            "blurhash": "L6A]5C3ED4v{t6WEf5od00;K?wkF",
+            "colors": [
+              "#1a2f48",
+              "#970a2c"
+            ],
+            "uri_name": "seriea/2026-12-04/bol-roma",
+            "starts_at": 1796413500,
+            "ends_at": 1796422500,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-04/bol-roma",
+            "substreams": [
+              {
+                "id": 1033197,
+                "name": "Bologna vs. AS Roma",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-04/bol-roma_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-04/bol-roma_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33207,
+            "name": "Toulouse vs. Paris Saint-Germain",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/3aa480b33d8995092bb6142833b67a16-thumbnail.jpg",
+            "blurhash": "L58Dr5_}MgXnj]WBj[of00Km%LV[",
+            "colors": [
+              "#670e36",
+              "#0033a0"
+            ],
+            "uri_name": "ligue1/2026-12-04/tou-psg",
+            "starts_at": 1796413500,
+            "ends_at": 1796422500,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-04/tou-psg",
+            "substreams": [
+              {
+                "id": 1033207,
+                "name": "Toulouse vs. Paris Saint-Germain",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-04/tou-psg_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-04/tou-psg_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33157,
+            "name": "Alavés vs. Espanyol",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/e812cf2fbdd1cdde74250678001dc7a7-thumbnail.jpg",
+            "blurhash": "L47nz}YkD*mjbbofayWU00Zf-.ca",
+            "colors": [
+              "#004fa3",
+              "#0044a6"
+            ],
+            "uri_name": "laliga/2026-12-04/ala-esp",
+            "starts_at": 1796414400,
+            "ends_at": 1796423400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-04/ala-esp",
+            "substreams": [
+              {
+                "id": 1033157,
+                "name": "Alavés vs. Espanyol",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-04/ala-esp_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-04/ala-esp_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33187,
+            "name": "Chelsea vs. Liverpool",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/84c9da9953e0f36486ca09573b558b21-thumbnail.jpg",
+            "blurhash": "LEDH:d3s#URPofa|fQay00vfXRxt",
+            "colors": [
+              "#034694",
+              "#c8102e"
+            ],
+            "uri_name": "pl/2026-12-05/che-liv",
+            "starts_at": 1796473800,
+            "ends_at": 1796482800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/che-liv",
+            "substreams": [
+              {
+                "id": 1033187,
+                "name": "Chelsea vs. Liverpool",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/che-liv_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/che-liv_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33159,
+            "name": "Racing Santander vs. Deportivo",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/f8e5690ee34e02ee9edfb59b95eb4efe-thumbnail.jpg",
+            "blurhash": "L47VMxCB9c^lRjbYayaf00,}?G9b",
+            "colors": [
+              "#007a33",
+              "#0055a5"
+            ],
+            "uri_name": "laliga/2026-12-05/rac-dep",
+            "starts_at": 1796475600,
+            "ends_at": 1796484600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/rac-dep",
+            "substreams": [
+              {
+                "id": 1033159,
+                "name": "Racing Santander vs. Deportivo",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-05/rac-dep_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/rac-dep_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33198,
+            "name": "Monza vs. Como",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/5cb2778a2c043909292dbcb738dbc36f-thumbnail.jpg",
+            "blurhash": "LWEm@V{drXXSoff6f6j@0wKPkqV[",
+            "colors": [
+              "#e4002b",
+              "#0033a0"
+            ],
+            "uri_name": "seriea/2026-12-05/mon-como",
+            "starts_at": 1796479200,
+            "ends_at": 1796488200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-05/mon-como",
+            "substreams": [
+              {
+                "id": 1033198,
+                "name": "Monza vs. Como",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-05/mon-como_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-05/mon-como_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33169,
+            "name": "1. FC Union Berlin vs. Hamburg SV",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/d0b33ec7042cb518e5fa49b575776c36-thumbnail.jpg",
+            "blurhash": "LZEdJM{wrrS$j[jsfQfQ56K6kWad",
+            "colors": [
+              "#eb1923",
+              "#0a3f86"
+            ],
+            "uri_name": "bundesliga/2026-12-05/fcu-hsv",
+            "starts_at": 1796481000,
+            "ends_at": 1796490000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/fcu-hsv",
+            "substreams": [
+              {
+                "id": 1033169,
+                "name": "1. FC Union Berlin vs. Hamburg SV",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-05/fcu-hsv_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/fcu-hsv_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33170,
+            "name": "Bayer Leverkusen vs. Borussia Mönchengladbach",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/da11f767c1c01acbfcd623000077349a-thumbnail.jpg",
+            "blurhash": "LYDb1p|2rrR*jujafQfQ9ZJ7ozkV",
+            "colors": [
+              "#e32221",
+              "#006633"
+            ],
+            "uri_name": "bundesliga/2026-12-05/b04-bmg",
+            "starts_at": 1796481000,
+            "ends_at": 1796490000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/b04-bmg",
+            "substreams": [
+              {
+                "id": 1033170,
+                "name": "Bayer Leverkusen vs. Borussia Mönchengladbach",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-05/b04-bmg_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/b04-bmg_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33171,
+            "name": "FC Augsburg vs. FC Cologne",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/7738f914e3fdb273fe5868adb2491323-thumbnail.jpg",
+            "blurhash": "L5J|^k3TQ8MKxaozj[V@00v$ui%f",
+            "colors": [
+              "#e30613",
+              "#fd1220"
+            ],
+            "uri_name": "bundesliga/2026-12-05/fca-koe",
+            "starts_at": 1796481000,
+            "ends_at": 1796490000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/fca-koe",
+            "substreams": [
+              {
+                "id": 1033171,
+                "name": "FC Augsburg vs. FC Cologne",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-05/fca-koe_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/fca-koe_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33172,
+            "name": "RB Leipzig vs. Mainz",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/eaf70ec74cb0b487f6989539269de9ff-thumbnail.jpg",
+            "blurhash": "L9H[8a}uQ-VXsofkfQjZ00ITt,X-",
+            "colors": [
+              "#e30613",
+              "#c3141e"
+            ],
+            "uri_name": "bundesliga/2026-12-05/rbl-m05",
+            "starts_at": 1796481000,
+            "ends_at": 1796490000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/rbl-m05",
+            "substreams": [
+              {
+                "id": 1033172,
+                "name": "RB Leipzig vs. Mainz",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-05/rbl-m05_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/rbl-m05_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33173,
+            "name": "SC Freiburg vs. TSG Hoffenheim",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/4f4b5d2ba7a5305d3a0fbc2051b30cd0-thumbnail.jpg",
+            "blurhash": "LZE^v+{cwMogazoLfQay55OsXRS1",
+            "colors": [
+              "#fd1220",
+              "#1961b5"
+            ],
+            "uri_name": "bundesliga/2026-12-05/scf-tsg",
+            "starts_at": 1796481000,
+            "ends_at": 1796490000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/scf-tsg",
+            "substreams": [
+              {
+                "id": 1033173,
+                "name": "SC Freiburg vs. TSG Hoffenheim",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-05/scf-tsg_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/scf-tsg_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33188,
+            "name": "AFC Bournemouth vs. Hull City",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
+            "blurhash": "L2Iog{0I-K*^WqV@WBoM00-bKkp_",
+            "colors": [
+              "#da291c",
+              "#f5a11e"
+            ],
+            "uri_name": "pl/2026-12-05/bou-hul",
+            "starts_at": 1796482800,
+            "ends_at": 1796491800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/bou-hul",
+            "substreams": [
+              {
+                "id": 1033188,
+                "name": "AFC Bournemouth vs. Hull City",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/bou-hul_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/bou-hul_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33189,
+            "name": "Aston Villa vs. Crystal Palace",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg",
+            "blurhash": "L79G,r}fRRIDoexZayRk00D?xtyB",
+            "colors": [
+              "#670e36",
+              "#1b458f"
+            ],
+            "uri_name": "pl/2026-12-05/avl-cry",
+            "starts_at": 1796482800,
+            "ends_at": 1796491800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/avl-cry",
+            "substreams": [
+              {
+                "id": 1033189,
+                "name": "Aston Villa vs. Crystal Palace",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/avl-cry_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/avl-cry_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33190,
+            "name": "Leeds United vs. Ipswich Town",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/e4495cefe2cf53084972cee05e682376-thumbnail.jpg",
+            "blurhash": "L38EfIR1D+vs$kNHWVxZ00nt-.Xc",
+            "colors": [
+              "#1d428a",
+              "#0e63ad"
+            ],
+            "uri_name": "pl/2026-12-05/lee-ips",
+            "starts_at": 1796482800,
+            "ends_at": 1796491800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/lee-ips",
+            "substreams": [
+              {
+                "id": 1033190,
+                "name": "Leeds United vs. Ipswich Town",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/lee-ips_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/lee-ips_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33191,
+            "name": "Manchester United vs. Coventry City",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
+            "blurhash": "LMFXVn_ho#XAj[j?a|f60LKka_f*",
+            "colors": [
+              "#da020e",
+              "#6bb1e0"
+            ],
+            "uri_name": "pl/2026-12-05/mun-cov",
+            "starts_at": 1796482800,
+            "ends_at": 1796491800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/mun-cov",
+            "substreams": [
+              {
+                "id": 1033191,
+                "name": "Manchester United vs. Coventry City",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/mun-cov_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/mun-cov_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33160,
+            "name": "Rayo Vallecano vs. Levante",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/ec007181a6b116ae57ec68869aeea0d2-thumbnail.jpg",
+            "blurhash": "LSC=46}Qr@M|oej[f6ay4.Iqbbo}",
+            "colors": [
+              "#c8102e",
+              "#0033a0"
+            ],
+            "uri_name": "laliga/2026-12-05/ray-lev",
+            "starts_at": 1796483700,
+            "ends_at": 1796492700,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/ray-lev",
+            "substreams": [
+              {
+                "id": 1033160,
+                "name": "Rayo Vallecano vs. Levante",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-05/ray-lev_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/ray-lev_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33221,
+            "name": "Willem II vs. Feyenoord Rotterdam",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/326102f58a867f8c0f603d2c4eeddd2b-thumbnail.jpg",
+            "blurhash": "L4D*Fu1S@^E*$*s:f6R*00}sX-[.",
+            "colors": [
+              "#0e2c6b",
+              "#e30613"
+            ],
+            "uri_name": "eredivisie/2026-12-05/wil-fey",
+            "starts_at": 1796484600,
+            "ends_at": 1796493600,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/wil-fey",
+            "substreams": [
+              {
+                "id": 1033221,
+                "name": "Willem II vs. Feyenoord Rotterdam",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-05/wil-fey_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/wil-fey_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33208,
+            "name": "Lille vs. AJ Auxerre",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/1b63b57d13168f75ddbb71e1ec63b064-thumbnail.jpg",
+            "blurhash": "LWDton|AwPW=j[ayfQj[53JXX4WZ",
+            "colors": [
+              "#e30613",
+              "#0000ff"
+            ],
+            "uri_name": "ligue1/2026-12-05/lill-aux",
+            "starts_at": 1796487300,
+            "ends_at": 1796496300,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/lill-aux",
+            "substreams": [
+              {
+                "id": 1033208,
+                "name": "Lille vs. AJ Auxerre",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-05/lill-aux_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/lill-aux_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33199,
+            "name": "Frosinone vs. Inter Milan",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/fb7fac195a0f8929331f8bdaea670237-thumbnail.jpg",
+            "blurhash": "LWF5~H~KxAxbj]a}f6j?4nRpf-M|",
+            "colors": [
+              "#ffed00",
+              "#0a2540"
+            ],
+            "uri_name": "seriea/2026-12-05/fro-int",
+            "starts_at": 1796490000,
+            "ends_at": 1796499000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-05/fro-int",
+            "substreams": [
+              {
+                "id": 1033199,
+                "name": "Frosinone vs. Inter Milan",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-05/fro-int_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-05/fro-int_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33161,
+            "name": "Villarreal vs. Real Sociedad",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/05beb6af531c6a76c1cdd58458ad66f1-thumbnail.jpg",
+            "blurhash": "LYEC2e}~xFoMj?j[f7ay9aNMW;Rn",
+            "colors": [
+              "#f4c300",
+              "#0033a0"
+            ],
+            "uri_name": "laliga/2026-12-05/vil-rso",
+            "starts_at": 1796491800,
+            "ends_at": 1796500800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/vil-rso",
+            "substreams": [
+              {
+                "id": 1033161,
+                "name": "Villarreal vs. Real Sociedad",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-05/vil-rso_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/vil-rso_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33174,
+            "name": "Eintracht Frankfurt vs. Werder Bremen",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/67152e23b56f43b1f416ab4ef492d3ca-thumbnail.jpg",
+            "blurhash": "LaE28={Pr=Ntj[jtfQfQ4:K0ozof",
+            "colors": [
+              "#e1000f",
+              "#009655"
+            ],
+            "uri_name": "bundesliga/2026-12-05/sge-svw",
+            "starts_at": 1796491800,
+            "ends_at": 1796500800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/sge-svw",
+            "substreams": [
+              {
+                "id": 1033174,
+                "name": "Eintracht Frankfurt vs. Werder Bremen",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-05/sge-svw_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-05/sge-svw_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33192,
+            "name": "Nottingham Forest vs. Brighton & Hove Albion",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/faf2cc2691170ec6587d74cb57c3e75c-thumbnail.jpg",
+            "blurhash": "LREdxq{HwNo}jZjZfQbH0dO@X7Rj",
+            "colors": [
+              "#e30613",
+              "#0057b7"
+            ],
+            "uri_name": "pl/2026-12-05/nfo-bha",
+            "starts_at": 1796491800,
+            "ends_at": 1796500800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/nfo-bha",
+            "substreams": [
+              {
+                "id": 1033192,
+                "name": "Nottingham Forest vs. Brighton & Hove Albion",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/nfo-bha_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/nfo-bha_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33222,
+            "name": "Sparta Rotterdam vs. NEC Nijmegen",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/8a3c8b1b8d50d644530be64e92db8ed8-thumbnail.jpg",
+            "blurhash": "L9G%J+*JMxDOnit7ayV@00DOx].8",
+            "colors": [
+              "#af1e2d",
+              "#c8102e"
+            ],
+            "uri_name": "eredivisie/2026-12-05/spa-nec",
+            "starts_at": 1796492700,
+            "ends_at": 1796501700,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/spa-nec",
+            "substreams": [
+              {
+                "id": 1033222,
+                "name": "Sparta Rotterdam vs. NEC Nijmegen",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-05/spa-nec_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/spa-nec_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33223,
+            "name": "AZ Alkmaar vs. PSV Eindhoven",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/565c1d73da57f74744fdb3ccc5964567-thumbnail.jpg",
+            "blurhash": "L4J4*$01m7_2rXkBf6WC00~pYj9G",
+            "colors": [
+              "#e4002b",
+              "#ed1c24"
+            ],
+            "uri_name": "eredivisie/2026-12-05/az-psv",
+            "starts_at": 1796497200,
+            "ends_at": 1796506200,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/az-psv",
+            "substreams": [
+              {
+                "id": 1033223,
+                "name": "AZ Alkmaar vs. PSV Eindhoven",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-05/az-psv_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/az-psv_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33200,
+            "name": "Napoli vs. Lecce",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/730ad9b586d9449ef2858c88247762c0-thumbnail.jpg",
+            "blurhash": "LYELgY3Zw4adbHj[f6a|9E#Qbvs.",
+            "colors": [
+              "#00a1e6",
+              "#ff6600"
+            ],
+            "uri_name": "seriea/2026-12-05/nap-lec",
+            "starts_at": 1796499900,
+            "ends_at": 1796508900,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-05/nap-lec",
+            "substreams": [
+              {
+                "id": 1033200,
+                "name": "Napoli vs. Lecce",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-05/nap-lec_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-05/nap-lec_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33209,
+            "name": "AS Monaco vs. Angers",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/ab59d36c1e8568c59cb7eee0ec775271-thumbnail.jpg",
+            "blurhash": "L6Ip6s?_pBTxs;V@bHoz00LyXAsj",
+            "colors": [
+              "#e51b22",
+              "#d9c395"
+            ],
+            "uri_name": "ligue1/2026-12-05/mon-ang",
+            "starts_at": 1796499900,
+            "ends_at": 1796508900,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/mon-ang",
+            "substreams": [
+              {
+                "id": 1033209,
+                "name": "AS Monaco vs. Angers",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-05/mon-ang_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/mon-ang_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33210,
+            "name": "Lens vs. Le Havre AC",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/1d526b873a45c7f940ddc0fc9bf687c4-thumbnail.jpg",
+            "blurhash": "LZDtbd|sw0R.j[j[j[f69tJBXRk8",
+            "colors": [
+              "#e30613",
+              "#003259"
+            ],
+            "uri_name": "ligue1/2026-12-05/rcl-hac",
+            "starts_at": 1796499900,
+            "ends_at": 1796508900,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/rcl-hac",
+            "substreams": [
+              {
+                "id": 1033210,
+                "name": "Lens vs. Le Havre AC",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-05/rcl-hac_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/rcl-hac_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33211,
+            "name": "Paris FC vs. Le Mans",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/7816cce0610c8f2b733399183d07e16c-thumbnail.jpg",
+            "blurhash": "LFCEV52|v,wbkCfRfkfk0x+@g2a{",
+            "colors": [
+              "#0033a0",
+              "#d42a1c"
+            ],
+            "uri_name": "ligue1/2026-12-05/par-mns",
+            "starts_at": 1796499900,
+            "ends_at": 1796508900,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/par-mns",
+            "substreams": [
+              {
+                "id": 1033211,
+                "name": "Paris FC vs. Le Mans",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-05/par-mns_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/par-mns_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33212,
+            "name": "Strasbourg vs. Lorient",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/491afdf963c3042edfa8b00a09060da3-thumbnail.jpg",
+            "blurhash": "LLF4c?2|+#VrkCayjZjt0J#6S}xu",
+            "colors": [
+              "#0033a0",
+              "#ff6600"
+            ],
+            "uri_name": "ligue1/2026-12-05/str-lor",
+            "starts_at": 1796499900,
+            "ends_at": 1796508900,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/str-lor",
+            "substreams": [
+              {
+                "id": 1033212,
+                "name": "Strasbourg vs. Lorient",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-05/str-lor_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-05/str-lor_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33162,
+            "name": "Barcelona vs. Celta Vigo",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/baab0ccac534acf1c57f3f86328a796b-thumbnail.jpg",
+            "blurhash": "LIAw3@_hs;OHs.oJazaz0JKlocob",
+            "colors": [
+              "#a50044",
+              "#00a1e6"
+            ],
+            "uri_name": "laliga/2026-12-05/bar-cel",
+            "starts_at": 1796500800,
+            "ends_at": 1796509800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/bar-cel",
+            "substreams": [
+              {
+                "id": 1033162,
+                "name": "Barcelona vs. Celta Vigo",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-05/bar-cel_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-05/bar-cel_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33193,
+            "name": "Brentford vs. Manchester City",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/23489b01a62172fa035abc096808c8ed-thumbnail.jpg",
+            "blurhash": "LPGaLq_hs=ozj[jtfQjs00O@bES5",
+            "colors": [
+              "#ef0107",
+              "#6cabdd"
+            ],
+            "uri_name": "pl/2026-12-05/bre-mci",
+            "starts_at": 1796500800,
+            "ends_at": 1796509800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/bre-mci",
+            "substreams": [
+              {
+                "id": 1033193,
+                "name": "Brentford vs. Manchester City",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-05/bre-mci_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-05/bre-mci_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33224,
+            "name": "Fortuna Sittard vs. PEC Zwolle",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/b1db4901e269be6d2cb3c9f067b5937a-thumbnail.jpg",
+            "blurhash": "LaEo#j~IxDjujZWWjtoK4.N3bIR.",
+            "colors": [
+              "#ffe500",
+              "#0033a0"
+            ],
+            "uri_name": "eredivisie/2026-12-05/for-pec",
+            "starts_at": 1796500800,
+            "ends_at": 1796509800,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/for-pec",
+            "substreams": [
+              {
+                "id": 1033224,
+                "name": "Fortuna Sittard vs. PEC Zwolle",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-05/for-pec_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-05/for-pec_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33225,
+            "name": "Heerenveen vs. SC Cambuur",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/4eea98ffffd1ebca0006cc3282f3b0ea-thumbnail.jpg",
+            "blurhash": "LIFFHK0I$joZfljsfQa#00=.X8t7",
+            "colors": [
+              "#003da5",
+              "#ffd100"
+            ],
+            "uri_name": "eredivisie/2026-12-06/hee-cam",
+            "starts_at": 1796555700,
+            "ends_at": 1796564700,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/hee-cam",
+            "substreams": [
+              {
+                "id": 1033225,
+                "name": "Heerenveen vs. SC Cambuur",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-06/hee-cam_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/hee-cam_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33201,
+            "name": "Genoa vs. Torino",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/5f86cb256d6c03567a9946bb9f5a7cc5-thumbnail.jpg",
+            "blurhash": "LAAS=WKUH@bJxuj]ayay00bD%gng",
+            "colors": [
+              "#0033a0",
+              "#670e36"
+            ],
+            "uri_name": "seriea/2026-12-06/gen-tor",
+            "starts_at": 1796556600,
+            "ends_at": 1796565600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/gen-tor",
+            "substreams": [
+              {
+                "id": 1033201,
+                "name": "Genoa vs. Torino",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-06/gen-tor_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/gen-tor_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33163,
+            "name": "Osasuna vs. Elche",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/62d143162cb32f64ef3a7a32d3e4c448-thumbnail.jpg",
+            "blurhash": "L4K+PZY=w=%J%1Rkf6of00q7O[P6",
+            "colors": [
+              "#ff6600",
+              "#ffcc00"
+            ],
+            "uri_name": "laliga/2026-12-06/osa-elc",
+            "starts_at": 1796562000,
+            "ends_at": 1796571000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/osa-elc",
+            "substreams": [
+              {
+                "id": 1033163,
+                "name": "Osasuna vs. Elche",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-06/osa-elc_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/osa-elc_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33226,
+            "name": "Ajax Amsterdam vs. FC Utrecht",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/c794558347821583934588431288be2e-thumbnail.jpg",
+            "blurhash": "L5HSsV_4Qmvg%gVsWBtR00L~u4O?",
+            "colors": [
+              "#d2122e",
+              "#c1121f"
+            ],
+            "uri_name": "eredivisie/2026-12-06/aja-utr",
+            "starts_at": 1796563800,
+            "ends_at": 1796572800,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/aja-utr",
+            "substreams": [
+              {
+                "id": 1033226,
+                "name": "Ajax Amsterdam vs. FC Utrecht",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-06/aja-utr_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/aja-utr_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33227,
+            "name": "Go Ahead Eagles vs. FC Twente",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/038fa5fedfe335c22776379075a8617b-thumbnail.jpg",
+            "blurhash": "L4IxEx3eZN{V%0WAf6oN00[LlTBg",
+            "colors": [
+              "#d81e05",
+              "#e1001a"
+            ],
+            "uri_name": "eredivisie/2026-12-06/gae-twe",
+            "starts_at": 1796563800,
+            "ends_at": 1796572800,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/gae-twe",
+            "substreams": [
+              {
+                "id": 1033227,
+                "name": "Go Ahead Eagles vs. FC Twente",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-06/gae-twe_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/gae-twe_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33194,
+            "name": "Everton vs. Fulham",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/67286dc502b5b295229d77bae58166c7-thumbnail.jpg",
+            "blurhash": "L67nhb0PIW~Rs:WEayod00^vxt4^",
+            "colors": [
+              "#003399",
+              "#0033a0"
+            ],
+            "uri_name": "pl/2026-12-06/eve-ful",
+            "starts_at": 1796565600,
+            "ends_at": 1796574600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-06/eve-ful",
+            "substreams": [
+              {
+                "id": 1033194,
+                "name": "Everton vs. Fulham",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-06/eve-ful_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-06/eve-ful_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33195,
+            "name": "Newcastle United vs. Sunderland",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/e4c48d036032e5e3a0d32f1e8a59e7f4-thumbnail.jpg",
+            "blurhash": "LDDaA;2|+#wJjFayf7bH0d;LS}sk",
+            "colors": [
+              "#0033a0",
+              "#eb172b"
+            ],
+            "uri_name": "pl/2026-12-06/new-sun",
+            "starts_at": 1796565600,
+            "ends_at": 1796574600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-06/new-sun",
+            "substreams": [
+              {
+                "id": 1033195,
+                "name": "Newcastle United vs. Sunderland",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-06/new-sun_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-06/new-sun_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33202,
+            "name": "Lazio vs. Atalanta",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/c9f86946f6d7ca5411f95a912de91567-thumbnail.jpg",
+            "blurhash": "LLAU%T.lNZafkCjsf6bH4TR6xaae",
+            "colors": [
+              "#87ceeb",
+              "#2d5cae"
+            ],
+            "uri_name": "seriea/2026-12-06/laz-ata",
+            "starts_at": 1796565600,
+            "ends_at": 1796574600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/laz-ata",
+            "substreams": [
+              {
+                "id": 1033202,
+                "name": "Lazio vs. Atalanta",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-06/laz-ata_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/laz-ata_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33213,
+            "name": "Troyes vs. Lyon",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/e89d9253b6d06e5482836400981022b2-thumbnail.jpg",
+            "blurhash": "LJDQyy1-#YxYsoW;j[n*0c,-XQad",
+            "colors": [
+              "#0000bf",
+              "#e30613"
+            ],
+            "uri_name": "ligue1/2026-12-06/try-lyon",
+            "starts_at": 1796565600,
+            "ends_at": 1796574600,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-06/try-lyon",
+            "substreams": [
+              {
+                "id": 1033213,
+                "name": "Troyes vs. Lyon",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-06/try-lyon_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-06/try-lyon_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33175,
+            "name": "Schalke 04 vs. Borussia Dortmund",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/6ca8941af601eb90529367d8f6cbdaa4-thumbnail.jpg",
+            "blurhash": "LGEVo^0I$2$^j[a#jtfQ01^ZkXW=",
+            "colors": [
+              "#004d9d",
+              "#fde100"
+            ],
+            "uri_name": "bundesliga/2026-12-06/s04-dor",
+            "starts_at": 1796567400,
+            "ends_at": 1796576400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/s04-dor",
+            "substreams": [
+              {
+                "id": 1033175,
+                "name": "Schalke 04 vs. Borussia Dortmund",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-06/s04-dor_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/s04-dor_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33164,
+            "name": "Athletic Club vs. Real Madrid",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/43831e45d98f3b66c849afaa9cd7012b-thumbnail.jpg",
+            "blurhash": "L3J~AF0IpPI8%Lb_jZZ~00yIXW?u",
+            "colors": [
+              "#e30613",
+              "#ffb300"
+            ],
+            "uri_name": "laliga/2026-12-06/ath-rma",
+            "starts_at": 1796570100,
+            "ends_at": 1796579100,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/ath-rma",
+            "substreams": [
+              {
+                "id": 1033164,
+                "name": "Athletic Club vs. Real Madrid",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-06/ath-rma_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/ath-rma_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33228,
+            "name": "ADO Den Haag vs. Excelsior",
+            "tag": "Eredivisie",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/250ad548b452e1a4d0ccc7b382f9c81c-thumbnail.jpg",
+            "blurhash": "L6CPkX3am+?KxtxZazNH00}dx^I9",
+            "colors": [
+              "#007a33",
+              "#a6192e"
+            ],
+            "uri_name": "eredivisie/2026-12-06/ado-exc",
+            "starts_at": 1796571900,
+            "ends_at": 1796580900,
+            "always_live": 0,
+            "locale": "nl",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/ado-exc",
+            "substreams": [
+              {
+                "id": 1033228,
+                "name": "ADO Den Haag vs. Excelsior",
+                "tag": "Eredivisie",
+                "uri_name": "eredivisie/2026-12-06/ado-exc_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "nl",
+                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-06/ado-exc_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33214,
+            "name": "Stade Rennais vs. Brest",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/ef2834dc94e1befd6796a5f0b8a3d091-thumbnail.jpg",
+            "blurhash": "L2JDU_1FL~=M,sbvX8i_00}GyrJ5",
+            "colors": [
+              "#e30613",
+              "#ed1c24"
+            ],
+            "uri_name": "ligue1/2026-12-06/ren-bre",
+            "starts_at": 1796573700,
+            "ends_at": 1796582700,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-06/ren-bre",
+            "substreams": [
+              {
+                "id": 1033214,
+                "name": "Stade Rennais vs. Brest",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-06/ren-bre_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-06/ren-bre_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33176,
+            "name": "SV Elversberg vs. VfB Stuttgart",
+            "tag": "Bundesliga",
+            "source_tag": "HD | Bundesliga",
+            "poster": "https://static.ppvservices.st/assets/thumb/1cd6e2a53faa927b67b75c3761fd65af-thumbnail.jpg",
+            "blurhash": "L7Ewn53C*yvzxbRjf6s;00{eu4%3",
+            "colors": [
+              "#000000",
+              "#e30613"
+            ],
+            "uri_name": "bundesliga/2026-12-06/elv-vfb",
+            "starts_at": 1796574600,
+            "ends_at": 1796583600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/elv-vfb",
+            "substreams": [
+              {
+                "id": 1033176,
+                "name": "SV Elversberg vs. VfB Stuttgart",
+                "tag": "Bundesliga",
+                "uri_name": "bundesliga/2026-12-06/elv-vfb_540p",
+                "source_tag": "SD | Bundesliga",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-06/elv-vfb_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33196,
+            "name": "Tottenham Hotspur vs. Arsenal",
+            "tag": "Premier League",
+            "source_tag": "HD | Premier League",
+            "poster": "https://static.ppvservices.st/assets/thumb/d3a1dbf18001545c2133d62ed3029266-thumbnail.jpg",
+            "blurhash": "LAE0pU2d+c$fofWBayoe0J|?TInk",
+            "colors": [
+              "#132257",
+              "#ef0107"
+            ],
+            "uri_name": "pl/2026-12-06/tot-ars",
+            "starts_at": 1796574600,
+            "ends_at": 1796583600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-06/tot-ars",
+            "substreams": [
+              {
+                "id": 1033196,
+                "name": "Tottenham Hotspur vs. Arsenal",
+                "tag": "Premier League",
+                "uri_name": "pl/2026-12-06/tot-ars_540p",
+                "source_tag": "SD | Premier League",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-06/tot-ars_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33203,
+            "name": "Juventus vs. Udinese",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/f9054bf685c130edfc2e52da6cae980b-thumbnail.jpg",
+            "blurhash": "L57ne0$=01D#ozofaeWB00N2~q%i",
+            "colors": [
+              "#000000",
+              "#0033a0"
+            ],
+            "uri_name": "seriea/2026-12-06/juv-udi",
+            "starts_at": 1796576400,
+            "ends_at": 1796585400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/juv-udi",
+            "substreams": [
+              {
+                "id": 1033203,
+                "name": "Juventus vs. Udinese",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-06/juv-udi_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/juv-udi_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33165,
+            "name": "Getafe vs. Valencia",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/8e9c3bb9a1c5a83e941600fb761aa354-thumbnail.jpg",
+            "blurhash": "LOE^mg1U#snibIjZf7bH0d,TSxs+",
+            "colors": [
+              "#0000cc",
+              "#ff6600"
+            ],
+            "uri_name": "laliga/2026-12-06/get-val",
+            "starts_at": 1796578200,
+            "ends_at": 1796587200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/get-val",
+            "substreams": [
+              {
+                "id": 1033165,
+                "name": "Getafe vs. Valencia",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-06/get-val_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/get-val_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33204,
+            "name": "AC Milan vs. Parma",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/01b40f30c8197afa0f210f57aaa27012-thumbnail.jpg",
+            "blurhash": "LSD@%v{wrXoyoLa#f6j?0eOro}Rl",
+            "colors": [
+              "#e21c2a",
+              "#0033a0"
+            ],
+            "uri_name": "seriea/2026-12-06/mil-par",
+            "starts_at": 1796586300,
+            "ends_at": 1796595300,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/mil-par",
+            "substreams": [
+              {
+                "id": 1033204,
+                "name": "AC Milan vs. Parma",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-06/mil-par_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-06/mil-par_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33215,
+            "name": "Marseille vs. Nice",
+            "tag": "Ligue 1",
+            "source_tag": "HD | Ligue 1+",
+            "poster": "https://static.ppvservices.st/assets/thumb/1b75af9a792a6fa6a2895ce88014f1e4-thumbnail.jpg",
+            "blurhash": "LKDai?3Z#XROjZbHj[f60cvyXRxu",
+            "colors": [
+              "#0033a0",
+              "#e30613"
+            ],
+            "uri_name": "ligue1/2026-12-06/olm-nice",
+            "starts_at": 1796586300,
+            "ends_at": 1796595300,
+            "always_live": 0,
+            "locale": "fr",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-06/olm-nice",
+            "substreams": [
+              {
+                "id": 1033215,
+                "name": "Marseille vs. Nice",
+                "tag": "Ligue 1",
+                "uri_name": "ligue1/2026-12-06/olm-nice_540p",
+                "source_tag": "SD | Ligue 1+",
+                "locale": "fr",
+                "iframe": "https://taifood-blog.asia/embed/ligue1/2026-12-06/olm-nice_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33166,
+            "name": "Atlético Madrid vs. Real Betis",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/176b2bd2bb4d721911a734ac71d53e07-thumbnail.jpg",
+            "blurhash": "LRCY:R{Rr?SJbHbHa|jZ4:KJkCof",
+            "colors": [
+              "#ce3524",
+              "#00954c"
+            ],
+            "uri_name": "laliga/2026-12-06/atm-bet",
+            "starts_at": 1796587200,
+            "ends_at": 1796596200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/atm-bet",
+            "substreams": [
+              {
+                "id": 1033166,
+                "name": "Atlético Madrid vs. Real Betis",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-06/atm-bet_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-06/atm-bet_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33205,
+            "name": "Venezia vs. Sassuolo",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/44fe214676e46a65cede595424be2c3d-thumbnail.jpg",
+            "blurhash": "L7C;t+1G*dXms:f6jYj[00=yuP+b",
+            "colors": [
+              "#000000",
+              "#e30613"
+            ],
+            "uri_name": "seriea/2026-12-07/ven-sas",
+            "starts_at": 1796664600,
+            "ends_at": 1796673600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-07/ven-sas",
+            "substreams": [
+              {
+                "id": 1033205,
+                "name": "Venezia vs. Sassuolo",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-07/ven-sas_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-07/ven-sas_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33206,
+            "name": "Fiorentina vs. Cagliari",
+            "tag": "Serie A",
+            "source_tag": "HD | Paramount+",
+            "poster": "https://static.ppvservices.st/assets/thumb/5634eb7152dd24c941b46b56e64dd163-thumbnail.jpg",
+            "blurhash": "L59Zvh+U00xt%2ofaxWB00S]_NNF",
+            "colors": [
+              "#4b0082",
+              "#002350"
+            ],
+            "uri_name": "seriea/2026-12-07/fio-cag",
+            "starts_at": 1796672700,
+            "ends_at": 1796681700,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-07/fio-cag",
+            "substreams": [
+              {
+                "id": 1033206,
+                "name": "Fiorentina vs. Cagliari",
+                "tag": "Serie A",
+                "uri_name": "seriea/2026-12-07/fio-cag_540p",
+                "source_tag": "SD | Paramount+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-07/fio-cag_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33167,
+            "name": "Sevilla vs. Málaga",
+            "tag": "LaLiga",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/19151fa4bd44effda1cd8c21b7bf97db-thumbnail.jpg",
+            "blurhash": "LXD*xJ{JwhR*oeazayj?55K5baf,",
+            "colors": [
+              "#e30613",
+              "#0088ce"
+            ],
+            "uri_name": "laliga/2026-12-07/sev-mcf",
+            "starts_at": 1796673600,
+            "ends_at": 1796682600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-07/sev-mcf",
+            "substreams": [
+              {
+                "id": 1033167,
+                "name": "Sevilla vs. Málaga",
+                "tag": "LaLiga",
+                "uri_name": "laliga/2026-12-07/sev-mcf_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-07/sev-mcf_540p"
+              }
+            ],
+            "viewers": "0"
           }
         ]
       },
@@ -1274,38 +4175,193 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
-            "id": 33088,
-            "name": "Vancouver Canucks vs. Boston Bruins",
+            "id": 33107,
+            "name": "Ottawa Senators vs. Nashville Predators",
             "tag": "NHL",
-            "source_tag": "HD | NESN",
-            "poster": "https://static.ppvservices.st/assets/thumb/8e25bfa56111f15a4dd42cc2044a1a8f-thumbnail.jpg",
-            "blurhash": "L78;P+1BM}}=RjRjayt600^Hxt58",
+            "source_tag": "HD | Scripps Sports",
+            "poster": "https://static.ppvservices.st/assets/thumb/0c5ee16141d4191481c0be4d09f9f011-thumbnail.jpg",
+            "blurhash": "L6JO;805$]%Ks.jZj?W;00.hOaSc",
             "colors": [
-              "#003e7e",
-              "#231f20"
+              "#dd1a32",
+              "#fdba31"
             ],
-            "uri_name": "nhl/2026-11-29/van-bos",
-            "starts_at": 1795989600,
-            "ends_at": 1796000400,
+            "uri_name": "nhl/2026-11-30/ott-nsh",
+            "starts_at": 1796061600,
+            "ends_at": 1796072400,
             "always_live": 0,
             "locale": "en",
             "category_name": "Ice Hockey",
-            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-29/van-bos",
+            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/ott-nsh",
             "substreams": [
               {
-                "id": 1033088,
-                "name": "Vancouver Canucks vs. Boston Bruins",
+                "id": 1033107,
+                "name": "Ottawa Senators vs. Nashville Predators",
                 "tag": "NHL",
-                "uri_name": "nhl/2026-11-29/van-bos_540p",
-                "source_tag": "SD | NESN",
+                "uri_name": "nhl/2026-11-30/ott-nsh_540p",
+                "source_tag": "SD | Scripps Sports",
                 "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-29/van-bos_540p"
+                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/ott-nsh_540p"
               }
             ],
-            "viewers": "333"
+            "viewers": "1"
+          },
+          {
+            "id": 33109,
+            "name": "Carolina Hurricanes vs. New York Rangers",
+            "tag": "NHL",
+            "source_tag": "HD | MSG",
+            "poster": "https://static.ppvservices.st/assets/thumb/40e2ec2a8323dc09937350322ae0a0f7-thumbnail.jpg",
+            "blurhash": "LTD*J5{cwMbwjbjtjtay55OsbuR*",
+            "colors": [
+              "#e30426",
+              "#0056ae"
+            ],
+            "uri_name": "nhl/2026-11-30/car-nyr",
+            "starts_at": 1796083200,
+            "ends_at": 1796094000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/car-nyr",
+            "substreams": [
+              {
+                "id": 1033109,
+                "name": "Carolina Hurricanes vs. New York Rangers",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-11-30/car-nyr_540p",
+                "source_tag": "SD | MSG",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/car-nyr_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33111,
+            "name": "Columbus Blue Jackets vs. Pittsburgh Penguins",
+            "tag": "NHL",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/651f94c3870052c609f5f4151f87c1ee-thumbnail.jpg",
+            "blurhash": "L46kP6NSD+?Ft7WBayof00x-%fD+",
+            "colors": [
+              "#002d62",
+              "#000000"
+            ],
+            "uri_name": "nhl/2026-11-30/cbj-pit",
+            "starts_at": 1796083200,
+            "ends_at": 1796094000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/cbj-pit",
+            "substreams": [
+              {
+                "id": 1033111,
+                "name": "Columbus Blue Jackets vs. Pittsburgh Penguins",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-11-30/cbj-pit_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/cbj-pit_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33114,
+            "name": "Philadelphia Flyers vs. Toronto Maple Leafs",
+            "tag": "NHL",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/d14d959aa88867773d456b34716b7528-thumbnail.jpg",
+            "blurhash": "LWEn9u{wwJt8azj[fQf656T0X8NG",
+            "colors": [
+              "#fe5823",
+              "#003e7e"
+            ],
+            "uri_name": "nhl/2026-11-30/phi-tor",
+            "starts_at": 1796085000,
+            "ends_at": 1796095800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/phi-tor",
+            "substreams": [
+              {
+                "id": 1033114,
+                "name": "Philadelphia Flyers vs. Toronto Maple Leafs",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-11-30/phi-tor_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/phi-tor_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33116,
+            "name": "Chicago Blackhawks vs. Winnipeg Jets",
+            "tag": "NHL",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/2ebe21556a991ec93938080000f4fa69-thumbnail.jpg",
+            "blurhash": "LRDaQ8{xw0o#juayfQj@56OsX8NG",
+            "colors": [
+              "#e31937",
+              "#002d62"
+            ],
+            "uri_name": "nhl/2026-11-30/chi-wpg",
+            "starts_at": 1796085000,
+            "ends_at": 1796095800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/chi-wpg",
+            "substreams": [
+              {
+                "id": 1033116,
+                "name": "Chicago Blackhawks vs. Winnipeg Jets",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-11-30/chi-wpg_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/chi-wpg_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33119,
+            "name": "Montreal Canadiens vs. Utah Mammoth",
+            "tag": "NHL",
+            "source_tag": "HD | Utah 16",
+            "poster": "https://static.ppvservices.st/assets/thumb/8e1636c51c19a10a3a39d0b9a775bee1-thumbnail.jpg",
+            "blurhash": "LOBxHA|{wJR*j[jtf6j[5PJ7bbof",
+            "colors": [
+              "#c41230",
+              "#000000"
+            ],
+            "uri_name": "nhl/2026-11-30/mtl-uta",
+            "starts_at": 1796092200,
+            "ends_at": 1796103000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/mtl-uta",
+            "substreams": [
+              {
+                "id": 1033119,
+                "name": "Montreal Canadiens vs. Utah Mammoth",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-11-30/mtl-uta_540p",
+                "source_tag": "SD | Utah 16",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/nhl/2026-11-30/mtl-uta_540p"
+              }
+            ],
+            "viewers": "0"
           }
         ]
       },
@@ -1343,7 +4399,7 @@
                 "iframe": "https://taifood-blog.asia/embed/kill-tony-live-new-years-eve-2026-33049_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "0"
           }
         ]
       },
@@ -1381,7 +4437,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-league_540p"
               }
             ],
-            "viewers": "4"
+            "viewers": "6"
           }
         ]
       },
@@ -1419,7 +4475,169 @@
                 "iframe": "https://taifood-blog.asia/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "30"
+            "viewers": "19"
+          }
+        ]
+      },
+      {
+        "category": "Wrestling",
+        "id": 38,
+        "always_live": false,
+        "streams": [
+          {
+            "id": 33229,
+            "name": "WWE NXT",
+            "tag": "Wrestling",
+            "source_tag": "HD | CW on ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
+            "blurhash": "LLGSDh4n00RjD%~qof4nD%%MWBj[",
+            "colors": [
+              "#030303",
+              "#040404"
+            ],
+            "uri_name": "wwe/2026-12-01",
+            "starts_at": 1796173200,
+            "ends_at": 1796184000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Wrestling",
+            "iframe": "https://taifood-blog.asia/embed/wwe/2026-12-01",
+            "substreams": [
+              {
+                "id": 1033229,
+                "name": "WWE NXT",
+                "tag": "Wrestling",
+                "uri_name": "wwe/2026-12-01_540p",
+                "source_tag": "SD | CW on ESPN",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/wwe/2026-12-01_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33230,
+            "name": "AEW Wednesday Night Dynamite",
+            "tag": "Wrestling",
+            "source_tag": "HD | TBS",
+            "poster": "https://static.ppvservices.st/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg",
+            "blurhash": "LHExeyNWV6M|$dbtRir?ZtWZ~Bwg",
+            "colors": [
+              "#152441",
+              "#9c4ec5"
+            ],
+            "uri_name": "aew/2026-12-02",
+            "starts_at": 1796259600,
+            "ends_at": 1796270400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Wrestling",
+            "iframe": "https://taifood-blog.asia/embed/aew/2026-12-02",
+            "substreams": [
+              {
+                "id": 1033230,
+                "name": "AEW Wednesday Night Dynamite",
+                "tag": "Wrestling",
+                "uri_name": "aew/2026-12-02_540p",
+                "source_tag": "SD | TBS",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/aew/2026-12-02_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33231,
+            "name": "TNA Impact",
+            "tag": "Wrestling",
+            "source_tag": "HD | AMC",
+            "poster": "https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg",
+            "blurhash": "L6GFdr].0|t700EfGZR*3;J-{gt6",
+            "colors": [
+              "#030303",
+              "#050505"
+            ],
+            "uri_name": "tna/2026-12-03",
+            "starts_at": 1796349600,
+            "ends_at": 1796360400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Wrestling",
+            "iframe": "https://taifood-blog.asia/embed/tna/2026-12-03",
+            "substreams": [
+              {
+                "id": 1033231,
+                "name": "TNA Impact",
+                "tag": "Wrestling",
+                "uri_name": "tna/2026-12-03_540p",
+                "source_tag": "SD | AMC",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/tna/2026-12-03_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33232,
+            "name": "WWE Friday Night Smackdown",
+            "tag": "Wrestling",
+            "source_tag": "HD | USA",
+            "poster": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
+            "blurhash": "LF4ezej]M?s{kFkDf2fKIUWGxsfT",
+            "colors": [
+              "#001b65",
+              "#0001b4"
+            ],
+            "uri_name": "wwe/2026-12-04",
+            "starts_at": 1796432400,
+            "ends_at": 1796443200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Wrestling",
+            "iframe": "https://taifood-blog.asia/embed/wwe/2026-12-04",
+            "substreams": [
+              {
+                "id": 1033232,
+                "name": "WWE Friday Night Smackdown",
+                "tag": "Wrestling",
+                "uri_name": "wwe/2026-12-04_540p",
+                "source_tag": "SD | USA",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/wwe/2026-12-04_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 33233,
+            "name": "AEW Saturday Night Collision",
+            "tag": "Wrestling",
+            "source_tag": "HD | TNT",
+            "poster": "https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg",
+            "blurhash": "LDDk_9Na01of}mNwNMbF0TS#^cae",
+            "colors": [
+              "#210e10",
+              "#160c0a"
+            ],
+            "uri_name": "aew/2026-12-05",
+            "starts_at": 1796518800,
+            "ends_at": 1796529600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Wrestling",
+            "iframe": "https://taifood-blog.asia/embed/aew/2026-12-05",
+            "substreams": [
+              {
+                "id": 1033233,
+                "name": "AEW Saturday Night Collision",
+                "tag": "Wrestling",
+                "uri_name": "aew/2026-12-05_540p",
+                "source_tag": "SD | TNT",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/aew/2026-12-05_540p"
+              }
+            ],
+            "viewers": "0"
           }
         ]
       },
@@ -1457,7 +4675,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-south-park_540p"
               }
             ],
-            "viewers": "10"
+            "viewers": "24"
           },
           {
             "id": 3663,
@@ -1488,7 +4706,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-cows_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "0"
           },
           {
             "id": 8008,
@@ -1519,7 +4737,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "25"
+            "viewers": "38"
           },
           {
             "id": 5191,
@@ -1550,7 +4768,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "7"
+            "viewers": "5"
           },
           {
             "id": 16623,
@@ -1581,7 +4799,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "3"
           },
           {
             "id": 17270,
@@ -1633,7 +4851,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "6"
+            "viewers": "5"
           },
           {
             "id": 31730,
