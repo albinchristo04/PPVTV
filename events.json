@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-09T09:14:09.979428+00:00",
+    "fetched_at": "2026-12-10T02:13:57.199476+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1796807650,
+    "timestamp": 1796868840,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.05733489990234375,
+    "performance": 0.057830095291137695,
     "streams": [
       {
         "category": "American Football",
@@ -44,7 +44,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl-network_540p"
               }
             ],
-            "viewers": "3"
+            "viewers": "13"
           },
           {
             "id": 33429,
@@ -106,7 +106,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-13/kc-cin_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33433,
@@ -137,7 +137,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-13/atl-cle_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33435,
@@ -168,7 +168,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-13/ten-det_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "0"
           },
           {
             "id": 33436,
@@ -199,7 +199,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-13/chi-mia_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33438,
@@ -547,7 +547,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-footy_540p"
               }
             ],
-            "viewers": "7"
+            "viewers": "1"
           }
         ]
       },
@@ -556,68 +556,6 @@
         "id": 37,
         "always_live": false,
         "streams": [
-          {
-            "id": 33585,
-            "name": "Cairns Taipans vs. Adelaide 36ers",
-            "tag": "NBL",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/91d2063ecc386b8017d6c3f948b1e351-thumbnail.jpg",
-            "blurhash": "LCI.T..iwuM{X8sAfQSg01MyOYt8",
-            "colors": [
-              "#f69138",
-              "#ed302e"
-            ],
-            "uri_name": "nbl/2026-12-09/cns-adl",
-            "starts_at": 1796805000,
-            "ends_at": 1796815800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nbl/2026-12-09/cns-adl",
-            "substreams": [
-              {
-                "id": 1033585,
-                "name": "Cairns Taipans vs. Adelaide 36ers",
-                "tag": "NBL",
-                "uri_name": "nbl/2026-12-09/cns-adl_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nbl/2026-12-09/cns-adl_540p"
-              }
-            ],
-            "viewers": "46"
-          },
-          {
-            "id": 33586,
-            "name": "West Virginia Mountaineers at Pittsburgh Panthers",
-            "tag": "College Basketball",
-            "source_tag": "HD | ESPN2",
-            "poster": "https://static.ppvservices.st/assets/thumb/c1642483f0bc8b88c09d23e16055a9b2-thumbnail.jpg",
-            "blurhash": "LXF5Qz~2w{Vsofofa}ay0LM|W=XA",
-            "colors": [
-              "#eaaa00",
-              "#003594"
-            ],
-            "uri_name": "cbb/2026-12-09/wvu-pitt",
-            "starts_at": 1796857200,
-            "ends_at": 1796868000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-09/wvu-pitt",
-            "substreams": [
-              {
-                "id": 1033586,
-                "name": "West Virginia Mountaineers at Pittsburgh Panthers",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-09/wvu-pitt_540p",
-                "source_tag": "SD | ESPN2",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-09/wvu-pitt_540p"
-              }
-            ],
-            "viewers": "0"
-          },
           {
             "id": 33587,
             "name": "Michigan State Spartans at Maryland Terrapins",
@@ -647,7 +585,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-09/msu-md_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "396"
           },
           {
             "id": 33588,
@@ -678,7 +616,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-09/usu-byu_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "2"
           },
           {
             "id": 33613,
@@ -740,7 +678,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/ny-cha_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "5"
           },
           {
             "id": 33594,
@@ -820,7 +758,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/ind-wsh/away_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33597,
@@ -851,7 +789,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/det-phi_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "3"
           },
           {
             "id": 33598,
@@ -949,7 +887,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/cle-mia/away_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "2"
           },
           {
             "id": 33602,
@@ -980,7 +918,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/tor-mil_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33603,
@@ -1029,7 +967,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/por-dal/away_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "3"
           },
           {
             "id": 33605,
@@ -1078,7 +1016,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/okc-phx/away_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33607,
@@ -1109,7 +1047,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/den-gs_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33608,
@@ -1238,7 +1176,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-10/hou-lac_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           }
         ]
       },
@@ -1312,7 +1250,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "83"
+            "viewers": "11"
           },
           {
             "id": 27496,
@@ -1343,7 +1281,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "317"
+            "viewers": "109"
           }
         ]
       },
@@ -1352,316 +1290,6 @@
         "id": 34,
         "always_live": false,
         "streams": [
-          {
-            "id": 33517,
-            "name": "Real Betis vs. Como",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/f5e0c98440746db1f99f41684cf3b7cc-thumbnail.jpg",
-            "blurhash": "L76l*=HEOU-rofWAa{oy00#wxGIB",
-            "colors": [
-              "#00954c",
-              "#0033a0"
-            ],
-            "uri_name": "ucl/2026-12-09/bet-como",
-            "starts_at": 1796838300,
-            "ends_at": 1796847300,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/bet-como",
-            "substreams": [
-              {
-                "id": 1033517,
-                "name": "Real Betis vs. Como",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/bet-como_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/bet-como_540p"
-              }
-            ],
-            "viewers": "1"
-          },
-          {
-            "id": 33518,
-            "name": "Slovan Bratislava vs. Shakhtar Donetsk",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/bd27e17b730f136c0b9176907aad9416-thumbnail.jpg",
-            "blurhash": "L6J;uj2zrrvew^ayfQfk00z.T0pJ",
-            "colors": [
-              "#e83030",
-              "#ff5900"
-            ],
-            "uri_name": "ucl/2026-12-09/slb-shk",
-            "starts_at": 1796838300,
-            "ends_at": 1796847300,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/slb-shk",
-            "substreams": [
-              {
-                "id": 1033518,
-                "name": "Slovan Bratislava vs. Shakhtar Donetsk",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/slb-shk_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/slb-shk_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33459,
-            "name": "Rayo Vallecano vs. Athletic Club",
-            "tag": "LaLiga",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/df166518fbec47c5160ad7a27aea398b-thumbnail.jpg",
-            "blurhash": "L1IU|=3,Q8EB_Mn3adXm00qeui~8",
-            "colors": [
-              "#c8102e",
-              "#e30613"
-            ],
-            "uri_name": "laliga/2026-12-09/ray-ath",
-            "starts_at": 1796842800,
-            "ends_at": 1796851800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-09/ray-ath",
-            "substreams": [
-              {
-                "id": 1033459,
-                "name": "Rayo Vallecano vs. Athletic Club",
-                "tag": "LaLiga",
-                "uri_name": "laliga/2026-12-09/ray-ath_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-09/ray-ath_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33519,
-            "name": "Arsenal vs. Real Madrid",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/3a4973e58d96b26d93d4a1e2dc3ea7b4-thumbnail.jpg",
-            "blurhash": "L5K8O+4Zy3tjxCbcj@ad00y,NNoa",
-            "colors": [
-              "#ef0107",
-              "#ffb300"
-            ],
-            "uri_name": "ucl/2026-12-09/ars-rma",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/ars-rma",
-            "substreams": [
-              {
-                "id": 1033519,
-                "name": "Arsenal vs. Real Madrid",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/ars-rma_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/ars-rma_540p"
-              }
-            ],
-            "viewers": "1"
-          },
-          {
-            "id": 33520,
-            "name": "Borussia Dortmund vs. Inter Milan",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/4c30f0f4718a1fa7848c5d3a8077cc95-thumbnail.jpg",
-            "blurhash": "LZFFN4~0xVo$j[jsfQfQ4pNNWFRP",
-            "colors": [
-              "#fde100",
-              "#0a2540"
-            ],
-            "uri_name": "ucl/2026-12-09/dor-int",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/dor-int",
-            "substreams": [
-              {
-                "id": 1033520,
-                "name": "Borussia Dortmund vs. Inter Milan",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/dor-int_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/dor-int_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33521,
-            "name": "LASK Linz vs. Fenerbahce",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/0153baa6276029199df66fe2b8336d45-thumbnail.jpg",
-            "blurhash": "LdK-mqo,ohWCoej[fQay01W8WTob",
-            "colors": [
-              "#ffffff",
-              "#ffff00"
-            ],
-            "uri_name": "ucl/2026-12-09/las-fen",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/las-fen",
-            "substreams": [
-              {
-                "id": 1033521,
-                "name": "LASK Linz vs. Fenerbahce",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/las-fen_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/las-fen_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33522,
-            "name": "Lens vs. Bodo/Glimt",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/bd1a73acb0309af1cfd9d92fd8e29695-thumbnail.jpg",
-            "blurhash": "L4JiBrDKyf4:tkkWazaK01CXNg~m",
-            "colors": [
-              "#e30613",
-              "#ffcc00"
-            ],
-            "uri_name": "ucl/2026-12-09/rcl-bodo",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/rcl-bodo",
-            "substreams": [
-              {
-                "id": 1033522,
-                "name": "Lens vs. Bodo/Glimt",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/rcl-bodo_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/rcl-bodo_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33523,
-            "name": "Liverpool vs. FC Porto",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/fc8e38392837120b06bdfaa71975d2a8-thumbnail.jpg",
-            "blurhash": "LOC4*v{@wPX9o2fjf7jZ5NJ;X4ai",
-            "colors": [
-              "#c8102e",
-              "#0000dd"
-            ],
-            "uri_name": "ucl/2026-12-09/liv-fcp",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/liv-fcp",
-            "substreams": [
-              {
-                "id": 1033523,
-                "name": "Liverpool vs. FC Porto",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/liv-fcp_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/liv-fcp_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33524,
-            "name": "PSV Eindhoven vs. Atlético Madrid",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/272f79db517610e89b21aa3064404bea-thumbnail.jpg",
-            "blurhash": "LAIeCm}ErrNIa#nijZX800IqS~o{",
-            "colors": [
-              "#ed1c24",
-              "#ce3524"
-            ],
-            "uri_name": "ucl/2026-12-09/psv-atm",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/psv-atm",
-            "substreams": [
-              {
-                "id": 1033524,
-                "name": "PSV Eindhoven vs. Atlético Madrid",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/psv-atm_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/psv-atm_540p"
-              }
-            ],
-            "viewers": "0"
-          },
-          {
-            "id": 33525,
-            "name": "VfB Stuttgart vs. Lille",
-            "tag": "Champions League",
-            "source_tag": "HD | Champions League",
-            "poster": "https://static.ppvservices.st/assets/thumb/f94705f09a69310b6c387c6aedcc588d-thumbnail.jpg",
-            "blurhash": "L2J4rV]}ZhS8=}%Mj[M_00Adl8nL",
-            "colors": [
-              "#e30613",
-              "#e30613"
-            ],
-            "uri_name": "ucl/2026-12-09/vfb-lill",
-            "starts_at": 1796846400,
-            "ends_at": 1796855400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/vfb-lill",
-            "substreams": [
-              {
-                "id": 1033525,
-                "name": "VfB Stuttgart vs. Lille",
-                "tag": "Champions League",
-                "uri_name": "ucl/2026-12-09/vfb-lill_540p",
-                "source_tag": "SD | Champions League",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/ucl/2026-12-09/vfb-lill_540p"
-              }
-            ],
-            "viewers": "0"
-          },
           {
             "id": 33544,
             "name": "Kairat Almaty vs. Universitatea Craiova",
@@ -1722,7 +1350,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uel/2026-12-10/and-tsg_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "1"
           },
           {
             "id": 33527,
@@ -4581,7 +4209,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-09/det-nj_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "58"
           },
           {
             "id": 33591,
@@ -4612,7 +4240,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-09/tor-dal_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "699"
           },
           {
             "id": 33592,
@@ -4643,7 +4271,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-09/sj-la_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "2"
           }
         ]
       },
@@ -4719,7 +4347,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-league_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "2"
           }
         ]
       },
@@ -4757,7 +4385,7 @@
                 "iframe": "https://taifood-blog.asia/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "4"
+            "viewers": "5"
           }
         ]
       },
@@ -4795,7 +4423,7 @@
                 "iframe": "https://taifood-blog.asia/embed/aew/2026-12-09_540p"
               }
             ],
-            "viewers": "0"
+            "viewers": "250"
           },
           {
             "id": 33572,
@@ -4926,7 +4554,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-south-park_540p"
               }
             ],
-            "viewers": "11"
+            "viewers": "15"
           },
           {
             "id": 3663,
@@ -4988,7 +4616,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "21"
+            "viewers": "25"
           },
           {
             "id": 5191,
@@ -5019,7 +4647,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "2"
           },
           {
             "id": 16623,
@@ -5050,7 +4678,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "5"
+            "viewers": "1"
           },
           {
             "id": 17270,
@@ -5071,7 +4699,7 @@
             "category_name": "24/7 Streams",
             "iframe": "https://taifood-blog.asia/embed/rally-tv",
             "substreams": [],
-            "viewers": "4"
+            "viewers": "2"
           },
           {
             "id": 31729,
@@ -5102,7 +4730,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "2"
+            "viewers": "5"
           },
           {
             "id": 31730,
