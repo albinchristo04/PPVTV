@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-16T08:19:33.956597+00:00",
+    "fetched_at": "2026-12-16T20:43:28.630428+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1797409180,
+    "timestamp": 1797453810,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.05655097961425781,
+    "performance": 0.0723879337310791,
     "streams": [
       {
         "category": "American Football",
@@ -44,7 +44,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl-network_540p"
               }
             ],
-            "viewers": "8",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1068,7 +1068,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-footy_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -1079,39 +1079,6 @@
         "id": 37,
         "always_live": false,
         "streams": [
-          {
-            "id": 33884,
-            "name": "Perth Wildcats vs. Melbourne United",
-            "tag": "NBL",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/b37ba2908cd852ea5df2dff56f1dcb54-thumbnail.jpg",
-            "blurhash": "LUETx+{IsDbwjujsfQfR5PKQX5R*",
-            "colors": [
-              "#ec1c23",
-              "#4370b7"
-            ],
-            "uri_name": "nbl/2026-12-16/per-mel",
-            "starts_at": 1797417000,
-            "ends_at": 1797427800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/nbl/2026-12-16/per-mel",
-            "substreams": [
-              {
-                "id": 1033884,
-                "name": "Perth Wildcats vs. Melbourne United",
-                "tag": "NBL",
-                "uri_name": "nbl/2026-12-16/per-mel_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nbl/2026-12-16/per-mel_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 33861,
             "name": "Washington Wizards vs. Boston Celtics",
@@ -1159,7 +1126,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-16/wsh-bos/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1261,7 +1228,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-16/phx-det/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1849,7 +1816,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-16/lal-min/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1882,7 +1849,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nbl/2026-12-17/syd-cns_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2192,7 +2159,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "273",
+            "viewers": "32",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2225,7 +2192,47 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "80",
+            "viewers": "9",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          }
+        ]
+      },
+      {
+        "category": "Darts",
+        "id": 32,
+        "always_live": false,
+        "streams": [
+          {
+            "id": 33911,
+            "name": "World Darts Championship - Day 6 Evening",
+            "tag": "Darts",
+            "source_tag": "HD | PDC.TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg",
+            "blurhash": "L19RzAKS03}F009ZIp,H08S|~d%I",
+            "colors": [
+              "#2d5032",
+              "#345c37"
+            ],
+            "uri_name": "world-darts-championship---day-6-evening-33911",
+            "starts_at": 1797447600,
+            "ends_at": 1797462000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Darts",
+            "iframe": "https://taifood-blog.asia/embed/world-darts-championship---day-6-evening-33911",
+            "substreams": [
+              {
+                "id": 1033911,
+                "name": "World Darts Championship - Day 6 Evening",
+                "tag": "Darts",
+                "uri_name": "world-darts-championship---day-6-evening-33911_540p",
+                "source_tag": "SD | PDC.TV",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/world-darts-championship---day-6-evening-33911_540p"
+              }
+            ],
+            "viewers": "1810",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2236,6 +2243,72 @@
         "id": 34,
         "always_live": false,
         "streams": [
+          {
+            "id": 33912,
+            "name": "Crystal Palace vs. Sunderland",
+            "tag": "Carabao Cup",
+            "source_tag": "HD | Sky Sports+",
+            "poster": "https://static.ppvservices.st/assets/thumb/c7660adc4b99d964698152722452c8f4-thumbnail.jpg",
+            "blurhash": "LCDjxk3G+hwHe:WXfRj@0c[UO:s:",
+            "colors": [
+              "#1b458f",
+              "#e8172c"
+            ],
+            "uri_name": "carabao-cup/2026-12-16/cry-sun",
+            "starts_at": 1797449400,
+            "ends_at": 1797458400,
+            "always_live": 0,
+            "locale": "en-gb",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/carabao-cup/2026-12-16/cry-sun",
+            "substreams": [
+              {
+                "id": 1033912,
+                "name": "Crystal Palace vs. Sunderland",
+                "tag": "Carabao Cup",
+                "uri_name": "carabao-cup/2026-12-16/cry-sun_540p",
+                "source_tag": "SD | Sky Sports+",
+                "locale": "en-gb",
+                "iframe": "https://taifood-blog.asia/embed/carabao-cup/2026-12-16/cry-sun_540p"
+              }
+            ],
+            "viewers": "735",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 33913,
+            "name": "Liverpool vs. AFC Bournemouth",
+            "tag": "Carabao Cup",
+            "source_tag": "HD | Sky Sports Football",
+            "poster": "https://static.ppvservices.st/assets/thumb/924c5c1252ce09c46aa7e22c354b6f09-thumbnail.jpg",
+            "blurhash": "L2H8jU5F@GPAsos:jaRj00TH8az;",
+            "colors": [
+              "#c7102e",
+              "#d9291c"
+            ],
+            "uri_name": "carabao-cup/2026-12-16/liv-bou",
+            "starts_at": 1797451200,
+            "ends_at": 1797460200,
+            "always_live": 0,
+            "locale": "en-gb",
+            "category_name": "Football",
+            "iframe": "https://taifood-blog.asia/embed/carabao-cup/2026-12-16/liv-bou",
+            "substreams": [
+              {
+                "id": 1033913,
+                "name": "Liverpool vs. AFC Bournemouth",
+                "tag": "Carabao Cup",
+                "uri_name": "carabao-cup/2026-12-16/liv-bou_540p",
+                "source_tag": "SD | Sky Sports Football",
+                "locale": "en-gb",
+                "iframe": "https://taifood-blog.asia/embed/carabao-cup/2026-12-16/liv-bou_540p"
+              }
+            ],
+            "viewers": "6578",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
           {
             "id": 33813,
             "name": "Ajax Amsterdam vs. Getafe",
@@ -2298,7 +2371,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/mon-lri_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3618,7 +3691,7 @@
                 "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-19/bar-rso_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3783,7 +3856,7 @@
                 "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-20/fey-twe_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4047,7 +4120,7 @@
                 "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-20/cel-atm_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4311,7 +4384,7 @@
                 "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-20/psv-pec_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4483,7 +4556,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4695,7 +4768,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-league_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4735,7 +4808,7 @@
                 "iframe": "https://taifood-blog.asia/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4914,7 +4987,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-south-park_540p"
               }
             ],
-            "viewers": "12",
+            "viewers": "16",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4980,7 +5053,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "19",
+            "viewers": "14",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5046,7 +5119,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "6",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5069,7 +5142,7 @@
             "category_name": "24/7 Streams",
             "iframe": "https://taifood-blog.asia/embed/rally-tv",
             "substreams": [],
-            "viewers": "2",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5102,7 +5175,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "7",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5135,7 +5208,7 @@
                 "iframe": "https://taifood-blog.asia/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "5",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -5144,11 +5217,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-16T08:26:20.840404+00:00",
+    "extracted_at": "2026-12-16T20:50:21.328289+00:00",
     "source_file": "events.json",
-    "total_streams": 142,
+    "total_streams": 144,
     "found": 0,
-    "not_found": 142,
+    "not_found": 144,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
