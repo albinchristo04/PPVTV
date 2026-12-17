@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-17T12:16:05.318569+00:00",
+    "fetched_at": "2026-12-17T21:44:20.935077+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1797509770,
+    "timestamp": 1797543860,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.037631988525390625,
+    "performance": 0.06952500343322754,
     "streams": [
       {
         "category": "American Football",
@@ -44,7 +44,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl-network_540p"
               }
             ],
-            "viewers": "6",
+            "viewers": "12",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1177,7 +1177,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-17/dal-phi/away_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1276,7 +1276,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-17/gram-duke_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1886,7 +1886,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "267",
+            "viewers": "27",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1919,7 +1919,47 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "36",
+            "viewers": "12",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          }
+        ]
+      },
+      {
+        "category": "Darts",
+        "id": 32,
+        "always_live": false,
+        "streams": [
+          {
+            "id": 33944,
+            "name": "Sky Sports Darts",
+            "tag": "24/7 channel",
+            "source_tag": "HD | Sky Sports Darts",
+            "poster": "https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg",
+            "blurhash": "L868HoRj00%Mj[fQayfQ00t7~qIU",
+            "colors": [
+              "#010208",
+              "#010208"
+            ],
+            "uri_name": "sky-sports-darts-33944",
+            "starts_at": 1796947200,
+            "ends_at": 1799539200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Darts",
+            "iframe": "https://taifood-blog.asia/embed/sky-sports-darts-33944",
+            "substreams": [
+              {
+                "id": 1033944,
+                "name": "Sky Sports Darts",
+                "tag": "24/7 channel",
+                "uri_name": "sky-sports-darts-33944_540p",
+                "source_tag": "SD | Sky Sports Darts",
+                "locale": "en",
+                "iframe": "https://taifood-blog.asia/embed/sky-sports-darts-33944_540p"
+              }
+            ],
+            "viewers": "1544",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -1930,72 +1970,6 @@
         "id": 34,
         "always_live": false,
         "streams": [
-          {
-            "id": 33940,
-            "name": "Cádiz vs. Sporting Gijón",
-            "tag": "Copa del Rey",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/905da8a0371717924d01634d046f8049-thumbnail.jpg",
-            "blurhash": "LfI:$t*8pDnljtazfQj@0%VeV_R+",
-            "colors": [
-              "#ffff01",
-              "#c8142f"
-            ],
-            "uri_name": "copa-del-rey/2026-12-17/cad-rsg",
-            "starts_at": 1797530400,
-            "ends_at": 1797539400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/cad-rsg",
-            "substreams": [
-              {
-                "id": 1033940,
-                "name": "Cádiz vs. Sporting Gijón",
-                "tag": "Copa del Rey",
-                "uri_name": "copa-del-rey/2026-12-17/cad-rsg_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/cad-rsg_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33941,
-            "name": "FC Andorra vs. Tenerife",
-            "tag": "Copa del Rey",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/b916b4e4d62ffa03e414b0c28c3e71e7-thumbnail.jpg",
-            "blurhash": "LUDkl${JxHobj[f6fQjt9YOrWUOF",
-            "colors": [
-              "#ec2021",
-              "#0189c3"
-            ],
-            "uri_name": "copa-del-rey/2026-12-17/and-ten",
-            "starts_at": 1797530400,
-            "ends_at": 1797539400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/and-ten",
-            "substreams": [
-              {
-                "id": 1033941,
-                "name": "FC Andorra vs. Tenerife",
-                "tag": "Copa del Rey",
-                "uri_name": "copa-del-rey/2026-12-17/and-ten_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/and-ten_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 33813,
             "name": "Ajax Amsterdam vs. Getafe",
@@ -2025,7 +1999,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/aja-get_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "399",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2058,7 +2032,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/mon-lri_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "47",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2091,7 +2065,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/ata-mja_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "45",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2124,7 +2098,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/bbl-rig_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "28",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2157,7 +2131,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/scb-egn_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "22",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2190,7 +2164,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/cska-thun_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "20",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2223,7 +2197,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/lug-stvv_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "27",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2256,7 +2230,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/mid-haj_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "165",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2289,7 +2263,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/fcn-kups_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "14",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2322,7 +2296,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/twe-kai_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "31",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2355,7 +2329,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/ide-agf_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "38",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2388,7 +2362,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/jabl-ibe_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "52",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2421,7 +2395,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/gent-skbr_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "55",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2454,7 +2428,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/zal-scf_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "76",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2487,7 +2461,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/paf-hom_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "61",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2520,7 +2494,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/pao-bha_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "570",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2553,7 +2527,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/rsb-trab_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "161",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2586,7 +2560,7 @@
                 "iframe": "https://taifood-blog.asia/embed/uecl/2026-12-17/cra-kbh_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "37",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2619,7 +2593,7 @@
                 "iframe": "https://taifood-blog.asia/embed/carabao-cup/2026-12-17/fle-eve_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "368",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2652,7 +2626,7 @@
                 "iframe": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/gra-ath_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "23",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2685,7 +2659,7 @@
                 "iframe": "https://taifood-blog.asia/embed/copa-del-rey/2026-12-17/avi-rma_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "3654",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2718,7 +2692,7 @@
                 "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-18/fro-laz_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3642,7 +3616,7 @@
                 "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-20/fey-twe_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3741,7 +3715,7 @@
                 "iframe": "https://taifood-blog.asia/embed/pl/2026-12-20/nfo-eve_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4375,7 +4349,7 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-17/stl-bos_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4726,7 +4700,7 @@
                 "iframe": "https://taifood-blog.asia/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "5",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4872,7 +4846,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-south-park_540p"
               }
             ],
-            "viewers": "9",
+            "viewers": "8",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4938,7 +4912,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "15",
+            "viewers": "18",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4971,7 +4945,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "5",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5004,7 +4978,7 @@
                 "iframe": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "4",
+            "viewers": "6",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5027,7 +5001,7 @@
             "category_name": "24/7 Streams",
             "iframe": "https://taifood-blog.asia/embed/rally-tv",
             "substreams": [],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5060,7 +5034,7 @@
                 "iframe": "https://taifood-blog.asia/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "4",
+            "viewers": "6",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -5093,7 +5067,7 @@
                 "iframe": "https://taifood-blog.asia/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -5102,11 +5076,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-17T12:22:51.149849+00:00",
+    "extracted_at": "2026-12-17T21:51:37.183279+00:00",
     "source_file": "events.json",
-    "total_streams": 144,
+    "total_streams": 143,
     "found": 0,
-    "not_found": 144,
+    "not_found": 143,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
