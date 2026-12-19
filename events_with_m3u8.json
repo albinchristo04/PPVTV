@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-19T16:26:52.456081+00:00",
+    "fetched_at": "2026-12-19T20:49:51.095246+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1797697620,
+    "timestamp": 1797713390,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.06651496887207031,
+    "performance": 0.05882000923156738,
     "streams": [
       {
         "category": "American Football",
@@ -44,9 +44,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl-network_540p"
               }
             ],
-            "viewers": "9",
+            "viewers": "8",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl-network\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl-network\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33760,
@@ -77,9 +78,10 @@
                 "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-19/iowa-tenn_540p"
               }
             ],
-            "viewers": "71",
+            "viewers": "762",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-19/iowa-tenn\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-19/iowa-tenn\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33762,
@@ -110,9 +112,10 @@
                 "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-19/bois-tex_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "445",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-19/bois-tex\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-19/bois-tex\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33730,
@@ -143,9 +146,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-19/sea-phi_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "8",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-19/sea-phi\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-19/sea-phi\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33763,
@@ -176,9 +180,10 @@
                 "iframe": "https://taifood-blog.asia/embed/cfb/2026-12-19/ttu-mia_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-19/ttu-mia\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-19/ttu-mia\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33732,
@@ -209,9 +214,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-19/chi-buf_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-19/chi-buf\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-19/chi-buf\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33734,
@@ -244,7 +250,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/mia-gb\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/mia-gb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33735,
@@ -275,9 +282,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-20/ind-ten_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/ind-ten\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/ind-ten\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33737,
@@ -310,7 +318,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/cle-nyg\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/cle-nyg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33739,
@@ -343,7 +352,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/bal-pit\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/bal-pit\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33740,
@@ -376,7 +386,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/no-tb\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/no-tb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33742,
@@ -407,9 +418,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-20/atl-wsh_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/atl-wsh\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/atl-wsh\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33744,
@@ -442,7 +454,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/cin-car\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/cin-car\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33745,
@@ -473,9 +486,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nfl/2026-12-20/jax-hou_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/jax-hou\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/jax-hou\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33746,
@@ -508,7 +522,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/nyj-ari\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/nyj-ari\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33747,
@@ -541,7 +556,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/den-lv\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/den-lv\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33749,
@@ -574,7 +590,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/dal-lar\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/dal-lar\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33751,
@@ -607,7 +624,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-20/det-min\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-20/det-min\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33753,
@@ -640,7 +658,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nfl/2026-12-21/ne-kc\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nfl/2026-12-21/ne-kc\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33764,
@@ -691,7 +710,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-22/asu-wash\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-22/asu-wash\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33766,
@@ -724,7 +744,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-28/duke-ariz\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-28/duke-ariz\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33767,
@@ -775,7 +796,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-29/hou-ore\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-29/hou-ore\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33769,
@@ -826,7 +848,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-30/lou-aub\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-30/lou-aub\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33771,
@@ -877,7 +900,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cfb/2026-12-30/psu-uk\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cfb/2026-12-30/psu-uk\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -917,7 +941,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-fox-footy\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-fox-footy\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -926,39 +951,6 @@
         "id": 37,
         "always_live": false,
         "streams": [
-          {
-            "id": 33993,
-            "name": "Kansas Jayhawks at Ohio State Buckeyes",
-            "tag": "College Basketball",
-            "source_tag": "HD | CBS",
-            "poster": "https://static.ppvservices.st/assets/thumb/0620a6d8839dfc74ecaf8600d6801c41-thumbnail.jpg",
-            "blurhash": "LGC5iK2|wPkDn$j@a#WE0J$dbXrq",
-            "colors": [
-              "#0051ba",
-              "#ba0c2f"
-            ],
-            "uri_name": "cbb/2026-12-19/ku-osu",
-            "starts_at": 1797699600,
-            "ends_at": 1797710400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-19/ku-osu",
-            "substreams": [
-              {
-                "id": 1033993,
-                "name": "Kansas Jayhawks at Ohio State Buckeyes",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-19/ku-osu_540p",
-                "source_tag": "SD | CBS",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-19/ku-osu_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 33994,
             "name": "West Virginia Mountaineers at Wake Forest Demon Deacons",
@@ -988,9 +980,10 @@
                 "iframe": "https://taifood-blog.asia/embed/cbb/2026-12-19/wvu-wake_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "4",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/wvu-wake\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/wvu-wake\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33995,
@@ -1023,7 +1016,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/quin-ucla\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/quin-ucla\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33996,
@@ -1056,7 +1050,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/jax-usc\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/jax-usc\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33997,
@@ -1089,7 +1084,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/gonz-msu\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/gonz-msu\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33953,
@@ -1140,7 +1136,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-19/por-cha\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-19/por-cha\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33998,
@@ -1173,7 +1170,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/ark-ariz\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/ark-ariz\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33955,
@@ -1204,9 +1202,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-19/orl-atl_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-19/orl-atl\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-19/orl-atl\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33999,
@@ -1239,7 +1238,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/ncsu-miss\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/ncsu-miss\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33956,
@@ -1270,9 +1270,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-19/chi-dal_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-19/chi-dal\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-19/chi-dal\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34000,
@@ -1305,7 +1306,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/dep-sju\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/dep-sju\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34001,
@@ -1338,7 +1340,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/usu-tlsa\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/usu-tlsa\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33957,
@@ -1387,9 +1390,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nba/2026-12-19/lal-den/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-19/lal-den\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-19/lal-den\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34002,
@@ -1422,7 +1426,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-19/byu-sdsu\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-19/byu-sdsu\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33961,
@@ -1455,7 +1460,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nbl/2026-12-20/hwk-mel\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nbl/2026-12-20/hwk-mel\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33992,
@@ -1486,9 +1492,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nbl/2026-12-20/cns-per_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nbl/2026-12-20/cns-per\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nbl/2026-12-20/cns-per\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34003,
@@ -1521,7 +1528,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-20/hou-fsu\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-20/hou-fsu\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33972,
@@ -1572,7 +1580,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/wsh-bkn\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/wsh-bkn\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34004,
@@ -1605,7 +1614,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-20/conn-uva\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-20/conn-uva\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33974,
@@ -1656,7 +1666,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/hou-tor\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/hou-tor\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33976,
@@ -1707,7 +1718,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/phx-mem\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/phx-mem\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34005,
@@ -1740,7 +1752,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-20/fdu-neb\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-20/fdu-neb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34006,
@@ -1773,7 +1786,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-20/mrst-tenn\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-20/mrst-tenn\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33978,
@@ -1824,7 +1838,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/utah-cle\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/utah-cle\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33980,
@@ -1875,7 +1890,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/sac-mia\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/sac-mia\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33982,
@@ -1926,7 +1942,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/okc-atl\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/okc-atl\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33984,
@@ -1977,7 +1994,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/sa-no\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/sa-no\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34007,
@@ -2010,7 +2028,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cbb/2026-12-20/ill-miz\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cbb/2026-12-20/ill-miz\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33986,
@@ -2061,7 +2080,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/det-bos\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/det-bos\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33988,
@@ -2112,7 +2132,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/gs-mil\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/gs-mil\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33990,
@@ -2163,7 +2184,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nba/2026-12-20/ind-lac\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nba/2026-12-20/ind-lac\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2201,9 +2223,10 @@
                 "iframe": "https://taifood-blog.asia/embed/pfl-lyon-34009_540p"
               }
             ],
-            "viewers": "233",
+            "viewers": "333",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/pfl-lyon-34009\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/pfl-lyon-34009\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2277,9 +2300,10 @@
                 "iframe": "https://taifood-blog.asia/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "133",
+            "viewers": "41",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-willow\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-willow\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 27496,
@@ -2310,9 +2334,10 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "35",
+            "viewers": "25",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-fox-cricket\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-fox-cricket\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2350,9 +2375,10 @@
                 "iframe": "https://taifood-blog.asia/embed/sky-sports-darts-33944_540p"
               }
             ],
-            "viewers": "310",
+            "viewers": "449",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/sky-sports-darts-33944\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/sky-sports-darts-33944\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2361,501 +2387,6 @@
         "id": 34,
         "always_live": false,
         "streams": [
-          {
-            "id": 33804,
-            "name": "Sassuolo vs. Parma",
-            "tag": "Serie A",
-            "source_tag": "HD | Paramount+",
-            "poster": "https://static.ppvservices.st/assets/thumb/9b726440995d25108e03faa143e4b1f4-thumbnail.jpg",
-            "blurhash": "LODa$W{vrExaoea#jZj?0dS%o}J8",
-            "colors": [
-              "#e30613",
-              "#0033a0"
-            ],
-            "uri_name": "seriea/2026-12-19/sas-par",
-            "starts_at": 1797688800,
-            "ends_at": 1797697800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-19/sas-par",
-            "substreams": [
-              {
-                "id": 1033804,
-                "name": "Sassuolo vs. Parma",
-                "tag": "Serie A",
-                "uri_name": "seriea/2026-12-19/sas-par_540p",
-                "source_tag": "SD | Paramount+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-19/sas-par_540p"
-              }
-            ],
-            "viewers": "7",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33784,
-            "name": "Bayer Leverkusen vs. Eintracht Frankfurt",
-            "tag": "Bundesliga",
-            "source_tag": "HD | Fandango",
-            "poster": "https://static.ppvservices.st/assets/thumb/ad27feecae153ec519adf8731b74c48b-thumbnail.jpg",
-            "blurhash": "L4JEbwF;Q8]qw|agfQkB00,0uiAn",
-            "colors": [
-              "#e32221",
-              "#e1000f"
-            ],
-            "uri_name": "bundesliga/2026-12-19/b04-sge",
-            "starts_at": 1797690600,
-            "ends_at": 1797699600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/b04-sge",
-            "substreams": [
-              {
-                "id": 1033784,
-                "name": "Bayer Leverkusen vs. Eintracht Frankfurt",
-                "tag": "Bundesliga",
-                "uri_name": "bundesliga/2026-12-19/b04-sge_540p",
-                "source_tag": "SD | Fandango",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/b04-sge_540p"
-              }
-            ],
-            "viewers": "391",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33785,
-            "name": "FC Augsburg vs. SC Paderborn 07",
-            "tag": "Bundesliga",
-            "source_tag": "HD | Fandango",
-            "poster": "https://static.ppvservices.st/assets/thumb/f6c4185f9206d99b63b329d2574d0f1d-thumbnail.jpg",
-            "blurhash": "LYD@qp}4rcRkofj[fRf654JDo{kW",
-            "colors": [
-              "#e30613",
-              "#0000dd"
-            ],
-            "uri_name": "bundesliga/2026-12-19/fca-scp",
-            "starts_at": 1797690600,
-            "ends_at": 1797699600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/fca-scp",
-            "substreams": [
-              {
-                "id": 1033785,
-                "name": "FC Augsburg vs. SC Paderborn 07",
-                "tag": "Bundesliga",
-                "uri_name": "bundesliga/2026-12-19/fca-scp_540p",
-                "source_tag": "SD | Fandango",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/fca-scp_540p"
-              }
-            ],
-            "viewers": "34",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33786,
-            "name": "Mainz vs. FC Cologne",
-            "tag": "Bundesliga",
-            "source_tag": "HD | Fandango",
-            "poster": "https://static.ppvservices.st/assets/thumb/fba5eebfe050740a63e8282c12ac4b7a-thumbnail.jpg",
-            "blurhash": "L4I-HD0KQ8yXwJbbjZWU00^+uiv2",
-            "colors": [
-              "#c3141e",
-              "#fd1220"
-            ],
-            "uri_name": "bundesliga/2026-12-19/m05-koe",
-            "starts_at": 1797690600,
-            "ends_at": 1797699600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/m05-koe",
-            "substreams": [
-              {
-                "id": 1033786,
-                "name": "Mainz vs. FC Cologne",
-                "tag": "Bundesliga",
-                "uri_name": "bundesliga/2026-12-19/m05-koe_540p",
-                "source_tag": "SD | Fandango",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/m05-koe_540p"
-              }
-            ],
-            "viewers": "93",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33787,
-            "name": "SV Elversberg vs. Hamburg SV",
-            "tag": "Bundesliga",
-            "source_tag": "HD | Fandango",
-            "poster": "https://static.ppvservices.st/assets/thumb/db182a9969f88b8df8b87316d41f85ff-thumbnail.jpg",
-            "blurhash": "L48qdG=l029boff6a|fR009j~p?G",
-            "colors": [
-              "#000000",
-              "#0a3f86"
-            ],
-            "uri_name": "bundesliga/2026-12-19/elv-hsv",
-            "starts_at": 1797690600,
-            "ends_at": 1797699600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/elv-hsv",
-            "substreams": [
-              {
-                "id": 1033787,
-                "name": "SV Elversberg vs. Hamburg SV",
-                "tag": "Bundesliga",
-                "uri_name": "bundesliga/2026-12-19/elv-hsv_540p",
-                "source_tag": "SD | Fandango",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/elv-hsv_540p"
-              }
-            ],
-            "viewers": "287",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33793,
-            "name": "AFC Bournemouth vs. Coventry City",
-            "tag": "Premier League",
-            "source_tag": "HD | Stan Sport",
-            "poster": "https://static.ppvservices.st/assets/thumb/503ac4f87874782f4bd7cf7b1280a11c-thumbnail.jpg",
-            "blurhash": "LIE.0C_hs=s,f7ayayjZ00O@W-OZ",
-            "colors": [
-              "#da291c",
-              "#6bb1e0"
-            ],
-            "uri_name": "pl/2026-12-19/bou-cov",
-            "starts_at": 1797692400,
-            "ends_at": 1797701400,
-            "always_live": 0,
-            "locale": "en-au",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/bou-cov",
-            "substreams": [
-              {
-                "id": 1033793,
-                "name": "AFC Bournemouth vs. Coventry City",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-19/bou-cov_540p",
-                "source_tag": "SD | Stan Sport",
-                "locale": "en-au",
-                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/bou-cov_540p"
-              }
-            ],
-            "viewers": "650",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33794,
-            "name": "Leeds United vs. Fulham",
-            "tag": "Premier League",
-            "source_tag": "HD | Stan Sport",
-            "poster": "https://static.ppvservices.st/assets/thumb/759929073742531abf42d13f3ceb52ca-thumbnail.jpg",
-            "blurhash": "L38;it53D*~ExGRlayt500-t-.9r",
-            "colors": [
-              "#1d428a",
-              "#0033a0"
-            ],
-            "uri_name": "pl/2026-12-19/lee-ful",
-            "starts_at": 1797692400,
-            "ends_at": 1797701400,
-            "always_live": 0,
-            "locale": "en-au",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/lee-ful",
-            "substreams": [
-              {
-                "id": 1033794,
-                "name": "Leeds United vs. Fulham",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-19/lee-ful_540p",
-                "source_tag": "SD | Stan Sport",
-                "locale": "en-au",
-                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/lee-ful_540p"
-              }
-            ],
-            "viewers": "1226",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33795,
-            "name": "Manchester City vs. Hull City",
-            "tag": "Premier League",
-            "source_tag": "HD | Stan Sport",
-            "poster": "https://static.ppvservices.st/assets/thumb/5a15e66df8fb8f9526458b203dd926ef-thumbnail.jpg",
-            "blurhash": "LXGRh$7jn-Rij[jtfQa}0LrWbFxZ",
-            "colors": [
-              "#6cabdd",
-              "#f5a11e"
-            ],
-            "uri_name": "pl/2026-12-19/mci-hul",
-            "starts_at": 1797692400,
-            "ends_at": 1797701400,
-            "always_live": 0,
-            "locale": "en-au",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/mci-hul",
-            "substreams": [
-              {
-                "id": 1033795,
-                "name": "Manchester City vs. Hull City",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-19/mci-hul_540p",
-                "source_tag": "SD | Stan Sport",
-                "locale": "en-au",
-                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/mci-hul_540p"
-              }
-            ],
-            "viewers": "6595",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33774,
-            "name": "Valencia vs. Espanyol",
-            "tag": "LaLiga",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/a2d71f16655336636a973dbcf938161f-thumbnail.jpg",
-            "blurhash": "LdF4E5}6wNe=bHfkfQjZ5QJCX7Sh",
-            "colors": [
-              "#ff6600",
-              "#0044a6"
-            ],
-            "uri_name": "laliga/2026-12-19/val-esp",
-            "starts_at": 1797693300,
-            "ends_at": 1797702300,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-19/val-esp",
-            "substreams": [
-              {
-                "id": 1033774,
-                "name": "Valencia vs. Espanyol",
-                "tag": "LaLiga",
-                "uri_name": "laliga/2026-12-19/val-esp_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-19/val-esp_540p"
-              }
-            ],
-            "viewers": "85",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33833,
-            "name": "Excelsior vs. AZ Alkmaar",
-            "tag": "Eredivisie",
-            "source_tag": "HD | ESPN2",
-            "poster": "https://static.ppvservices.st/assets/thumb/2ccacab1065284870edda0c6053e82eb-thumbnail.jpg",
-            "blurhash": "L7H9OT4Sic8xjFX8f6jF00Qmk=^+",
-            "colors": [
-              "#a6192e",
-              "#e4002b"
-            ],
-            "uri_name": "eredivisie/2026-12-19/exc-az",
-            "starts_at": 1797694200,
-            "ends_at": 1797703200,
-            "always_live": 0,
-            "locale": "nl",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-19/exc-az",
-            "substreams": [
-              {
-                "id": 1033833,
-                "name": "Excelsior vs. AZ Alkmaar",
-                "tag": "Eredivisie",
-                "uri_name": "eredivisie/2026-12-19/exc-az_540p",
-                "source_tag": "SD | ESPN2",
-                "locale": "nl",
-                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-19/exc-az_540p"
-              }
-            ],
-            "viewers": "29",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33805,
-            "name": "AC Milan vs. Como",
-            "tag": "Serie A",
-            "source_tag": "HD | Paramount+",
-            "poster": "https://static.ppvservices.st/assets/thumb/47c50cf02aca77cb0bbe1e6db5f3bbbb-thumbnail.jpg",
-            "blurhash": "LSD@:[{crXozofayf6j[0dOso}Rk",
-            "colors": [
-              "#e21c2a",
-              "#0033a0"
-            ],
-            "uri_name": "seriea/2026-12-19/mil-como",
-            "starts_at": 1797699600,
-            "ends_at": 1797708600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-19/mil-como",
-            "substreams": [
-              {
-                "id": 1033805,
-                "name": "AC Milan vs. Como",
-                "tag": "Serie A",
-                "uri_name": "seriea/2026-12-19/mil-como_540p",
-                "source_tag": "SD | Paramount+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-19/mil-como_540p"
-              }
-            ],
-            "viewers": "9",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33775,
-            "name": "Osasuna vs. Villarreal",
-            "tag": "LaLiga",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/c67c37cd0b18a538b0f4195c46a3cb73-thumbnail.jpg",
-            "blurhash": "L5KIg^_XwFSdxWWEf6j?00G+O[ti",
-            "colors": [
-              "#ff6600",
-              "#f4c300"
-            ],
-            "uri_name": "laliga/2026-12-19/osa-vil",
-            "starts_at": 1797701400,
-            "ends_at": 1797710400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-19/osa-vil",
-            "substreams": [
-              {
-                "id": 1033775,
-                "name": "Osasuna vs. Villarreal",
-                "tag": "LaLiga",
-                "uri_name": "laliga/2026-12-19/osa-vil_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-19/osa-vil_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33788,
-            "name": "RB Leipzig vs. Borussia Dortmund",
-            "tag": "Bundesliga",
-            "source_tag": "HD | Sky Sports Football",
-            "poster": "https://static.ppvservices.st/assets/thumb/b5e4a3f17f6d91d0c29470d6204989a7-thumbnail.jpg",
-            "blurhash": "L5J$p60HcKW$xZjbj@ay00uRku%#",
-            "colors": [
-              "#e30613",
-              "#fde100"
-            ],
-            "uri_name": "bundesliga/2026-12-19/rbl-dor",
-            "starts_at": 1797701400,
-            "ends_at": 1797710400,
-            "always_live": 0,
-            "locale": "en-gb",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/rbl-dor",
-            "substreams": [
-              {
-                "id": 1033788,
-                "name": "RB Leipzig vs. Borussia Dortmund",
-                "tag": "Bundesliga",
-                "uri_name": "bundesliga/2026-12-19/rbl-dor_540p",
-                "source_tag": "SD | Sky Sports Football",
-                "locale": "en-gb",
-                "iframe": "https://taifood-blog.asia/embed/bundesliga/2026-12-19/rbl-dor_540p"
-              }
-            ],
-            "viewers": "5",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33796,
-            "name": "Liverpool vs. Tottenham Hotspur",
-            "tag": "Premier League",
-            "source_tag": "HD | Sky Sports Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/32645d61f85d6f550e7a1927f60b184a-thumbnail.jpg",
-            "blurhash": "LPCN{t|sr?S2j[j[f6ay5PJTbbj[",
-            "colors": [
-              "#c8102e",
-              "#132257"
-            ],
-            "uri_name": "pl/2026-12-19/liv-tot",
-            "starts_at": 1797701400,
-            "ends_at": 1797710400,
-            "always_live": 0,
-            "locale": "en-gb",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/liv-tot",
-            "substreams": [
-              {
-                "id": 1033796,
-                "name": "Liverpool vs. Tottenham Hotspur",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-19/liv-tot_540p",
-                "source_tag": "SD | Sky Sports Premier League",
-                "locale": "en-gb",
-                "iframe": "https://taifood-blog.asia/embed/pl/2026-12-19/liv-tot_540p"
-              }
-            ],
-            "viewers": "19",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33834,
-            "name": "Fortuna Sittard vs. Sparta Rotterdam",
-            "tag": "Eredivisie",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/1e48e85c266f6509226e5c8a48ecd114-thumbnail.jpg",
-            "blurhash": "LJIgiM?#o?%fj@WUj?oe00oPj_IC",
-            "colors": [
-              "#ffe500",
-              "#af1e2d"
-            ],
-            "uri_name": "eredivisie/2026-12-19/for-spa",
-            "starts_at": 1797702300,
-            "ends_at": 1797711300,
-            "always_live": 0,
-            "locale": "nl",
-            "category_name": "Football",
-            "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-19/for-spa",
-            "substreams": [
-              {
-                "id": 1033834,
-                "name": "Fortuna Sittard vs. Sparta Rotterdam",
-                "tag": "Eredivisie",
-                "uri_name": "eredivisie/2026-12-19/for-spa_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "nl",
-                "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-19/for-spa_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 33806,
             "name": "AS Roma vs. Juventus",
@@ -2885,9 +2416,10 @@
                 "iframe": "https://taifood-blog.asia/embed/seriea/2026-12-19/roma-juv_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "236",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/seriea/2026-12-19/roma-juv\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/seriea/2026-12-19/roma-juv\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33776,
@@ -2918,9 +2450,10 @@
                 "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-19/bar-rso_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "2522",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-19/bar-rso\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-19/bar-rso\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33835,
@@ -2951,9 +2484,10 @@
                 "iframe": "https://taifood-blog.asia/embed/eredivisie/2026-12-19/utr-hee_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "25",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/eredivisie/2026-12-19/utr-hee\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/eredivisie/2026-12-19/utr-hee\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33836,
@@ -2986,7 +2520,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/eredivisie/2026-12-20/nec-ado\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/eredivisie/2026-12-20/nec-ado\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33807,
@@ -3019,7 +2554,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/seriea/2026-12-20/fio-bol\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/seriea/2026-12-20/fio-bol\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33777,
@@ -3050,9 +2586,10 @@
                 "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-20/ray-mcf_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-20/ray-mcf\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-20/ray-mcf\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33837,
@@ -3085,7 +2622,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/eredivisie/2026-12-20/fey-twe\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/eredivisie/2026-12-20/fey-twe\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33838,
@@ -3118,7 +2656,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/eredivisie/2026-12-20/cam-gro\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/eredivisie/2026-12-20/cam-gro\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33797,
@@ -3149,9 +2688,10 @@
                 "iframe": "https://taifood-blog.asia/embed/pl/2026-12-20/bha-ips_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/pl/2026-12-20/bha-ips\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/pl/2026-12-20/bha-ips\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33798,
@@ -3184,7 +2724,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/pl/2026-12-20/nfo-eve\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/pl/2026-12-20/nfo-eve\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33799,
@@ -3217,7 +2758,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/pl/2026-12-20/sun-cry\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/pl/2026-12-20/sun-cry\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33808,
@@ -3250,7 +2792,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/seriea/2026-12-20/tor-cag\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/seriea/2026-12-20/tor-cag\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33809,
@@ -3283,7 +2826,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/seriea/2026-12-20/ven-mon\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/seriea/2026-12-20/ven-mon\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33789,
@@ -3316,7 +2860,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/bundesliga/2026-12-20/scf-vfb\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/bundesliga/2026-12-20/scf-vfb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33778,
@@ -3349,7 +2894,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-20/cel-atm\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-20/cel-atm\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33839,
@@ -3382,7 +2928,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/eredivisie/2026-12-20/gae-aja\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/eredivisie/2026-12-20/gae-aja\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33790,
@@ -3415,7 +2962,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/bundesliga/2026-12-20/fcu-tsg\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/bundesliga/2026-12-20/fcu-tsg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33800,
@@ -3446,9 +2994,10 @@
                 "iframe": "https://taifood-blog.asia/embed/pl/2026-12-20/ars-mun_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "2",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/pl/2026-12-20/ars-mun\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/pl/2026-12-20/ars-mun\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33810,
@@ -3481,7 +3030,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/seriea/2026-12-20/gen-udi\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/seriea/2026-12-20/gen-udi\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33779,
@@ -3514,7 +3064,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-20/ala-elc\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-20/ala-elc\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33780,
@@ -3547,7 +3098,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-20/get-lev\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-20/get-lev\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33791,
@@ -3580,7 +3132,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/bundesliga/2026-12-20/s04-bmg\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/bundesliga/2026-12-20/s04-bmg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33840,
@@ -3613,7 +3166,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/eredivisie/2026-12-20/psv-pec\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/eredivisie/2026-12-20/psv-pec\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33811,
@@ -3646,7 +3200,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/seriea/2026-12-20/ata-nap\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/seriea/2026-12-20/ata-nap\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33781,
@@ -3677,9 +3232,10 @@
                 "iframe": "https://taifood-blog.asia/embed/laliga/2026-12-20/dep-rma_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-20/dep-rma\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-20/dep-rma\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33782,
@@ -3712,7 +3268,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/laliga/2026-12-21/ath-bet\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/laliga/2026-12-21/ath-bet\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33801,
@@ -3745,7 +3302,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/pl/2026-12-21/che-avl\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/pl/2026-12-21/che-avl\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -3783,42 +3341,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "6",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33963,
-            "name": "Boston Bruins vs. New Jersey Devils",
-            "tag": "NHL",
-            "source_tag": "HD | MSGSN",
-            "poster": "https://static.ppvservices.st/assets/thumb/c41166fa1e8137a82a93d921ea471b5e-thumbnail.jpg",
-            "blurhash": "L4E^QZ4M@t8~t6WVjZj]00@cPB~9",
-            "colors": [
-              "#231f20",
-              "#e30b2b"
-            ],
-            "uri_name": "nhl/2026-12-19/bos-nj",
-            "starts_at": 1797699600,
-            "ends_at": 1797710400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-19/bos-nj",
-            "substreams": [
-              {
-                "id": 1033963,
-                "name": "Boston Bruins vs. New Jersey Devils",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-19/bos-nj_540p",
-                "source_tag": "SD | MSGSN",
-                "locale": "en",
-                "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-19/bos-nj_540p"
-              }
-            ],
             "viewers": "2",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl-network-29780\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl-network-29780\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33964,
@@ -3849,9 +3375,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-19/cgy-fla_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "17",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/cgy-fla\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/cgy-fla\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33965,
@@ -3882,9 +3409,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-19/uta-edm_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "66",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/uta-edm\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/uta-edm\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33966,
@@ -3917,7 +3445,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/tb-tor\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/tb-tor\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33967,
@@ -3950,7 +3479,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/stl-wsh\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/stl-wsh\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33968,
@@ -3981,9 +3511,10 @@
                 "iframe": "https://taifood-blog.asia/embed/nhl/2026-12-19/la-cbj_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/la-cbj\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/la-cbj\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33969,
@@ -4016,7 +3547,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/mtl-min\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/mtl-min\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33970,
@@ -4049,7 +3581,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/dal-wpg\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/dal-wpg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33971,
@@ -4082,7 +3615,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/nhl/2026-12-19/sj-van\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/nhl/2026-12-19/sj-van\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -4120,9 +3654,10 @@
                 "iframe": "https://taifood-blog.asia/embed/kill-tony-live-new-years-eve-2026-33049_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/kill-tony-live-new-years-eve-2026-33049\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/kill-tony-live-new-years-eve-2026-33049\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -4160,9 +3695,10 @@
                 "iframe": "https://taifood-blog.asia/embed/247-fox-league_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-fox-league\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-fox-league\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -4200,9 +3736,10 @@
                 "iframe": "https://taifood-blog.asia/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/tennis-channel\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/tennis-channel\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -4242,7 +3779,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/aew/2026-12-19\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/aew/2026-12-19\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -4280,9 +3818,10 @@
                 "iframe": "https://taifood-blog.asia/embed/247-south-park_540p"
               }
             ],
-            "viewers": "10",
+            "viewers": "6",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-south-park\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-south-park\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 3663,
@@ -4313,9 +3852,10 @@
                 "iframe": "https://taifood-blog.asia/embed/247-cows_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "3",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-cows\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-cows\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 8008,
@@ -4346,9 +3886,10 @@
                 "iframe": "https://taifood-blog.asia/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "14",
+            "viewers": "10",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-family-guy\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-family-guy\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 5191,
@@ -4381,7 +3922,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-the-simpsons\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-the-simpsons\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 16623,
@@ -4414,7 +3956,8 @@
             ],
             "viewers": "2",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/247-spongebob-squarepants\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/247-spongebob-squarepants\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 17270,
@@ -4435,9 +3978,10 @@
             "category_name": "24/7 Streams",
             "iframe": "https://taifood-blog.asia/embed/rally-tv",
             "substreams": [],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/rally-tv\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/rally-tv\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 31729,
@@ -4468,9 +4012,10 @@
                 "iframe": "https://taifood-blog.asia/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "6",
+            "viewers": "2",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/cnn-31729\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/cnn-31729\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 31730,
@@ -4501,20 +4046,21 @@
                 "iframe": "https://taifood-blog.asia/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://taifood-blog.asia/embed/fox-news-31730\nCall log:\n  - navigating to \"https://taifood-blog.asia/embed/fox-news-31730\", waiting until \"domcontentloaded\"\n"
           }
         ]
       }
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-19T16:33:18.876246+00:00",
+    "extracted_at": "2026-12-19T20:51:08.567712+00:00",
     "source_file": "events.json",
-    "total_streams": 124,
+    "total_streams": 107,
     "found": 0,
-    "not_found": 124,
+    "not_found": 107,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
