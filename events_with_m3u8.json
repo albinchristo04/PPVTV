@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-20T03:23:59.307612+00:00",
+    "fetched_at": "2026-12-20T11:31:32.137233+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1797737040,
+    "timestamp": 1797766300,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.057533979415893555,
+    "performance": 0.0556490421295166,
     "streams": [
       {
         "category": "American Football",
@@ -44,75 +44,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-network_540p"
               }
             ],
-            "viewers": "7",
+            "viewers": "10",
             "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33763,
-            "name": "Texas Tech Red Raiders at Miami Hurricanes",
-            "tag": "College Football",
-            "source_tag": "HD | TNT",
-            "poster": "https://static.ppvservices.st/assets/thumb/c7b3e83512563e239c0db8eb2b4dc9a9-thumbnail.jpg",
-            "blurhash": "L1JO0B0H1F;@=eogbHad00L8^kKS",
-            "colors": [
-              "#da291c",
-              "#f47423"
-            ],
-            "uri_name": "cfb/2026-12-19/ttu-mia",
-            "starts_at": 1797726600,
-            "ends_at": 1797741000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-19/ttu-mia",
-            "substreams": [
-              {
-                "id": 1033763,
-                "name": "Texas Tech Red Raiders at Miami Hurricanes",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-19/ttu-mia_540p",
-                "source_tag": "SD | TNT",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-19/ttu-mia_540p"
-              }
-            ],
-            "viewers": "2896",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33732,
-            "name": "Chicago Bears at Buffalo Bills",
-            "tag": "NFL",
-            "source_tag": "HD | CBS",
-            "poster": "https://static.ppvservices.st/assets/thumb/63579771a9d888939f744a75f7814965-thumbnail.jpg",
-            "blurhash": "L47mzF{H9b74$jw^ofNb00B@-:+u",
-            "colors": [
-              "#0b162a",
-              "#00338d"
-            ],
-            "uri_name": "nfl/2026-12-19/chi-buf",
-            "starts_at": 1797729600,
-            "ends_at": 1797744000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-19/chi-buf",
-            "substreams": [
-              {
-                "id": 1033732,
-                "name": "Chicago Bears at Buffalo Bills",
-                "tag": "NFL",
-                "uri_name": "nfl/2026-12-19/chi-buf_540p",
-                "source_tag": "SD | CBS",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-19/chi-buf_540p"
-              }
-            ],
-            "viewers": "9296",
-            "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-network\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-network\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33734,
@@ -143,9 +78,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/mia-gb_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/mia-gb\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/mia-gb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33735,
@@ -178,7 +114,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/ind-ten\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/ind-ten\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33737,
@@ -211,7 +148,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/cle-nyg\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/cle-nyg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33739,
@@ -242,9 +180,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/bal-pit_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/bal-pit\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/bal-pit\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33740,
@@ -277,7 +216,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/no-tb\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/no-tb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33742,
@@ -310,7 +250,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/atl-wsh\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/atl-wsh\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33744,
@@ -343,7 +284,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/cin-car\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/cin-car\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33745,
@@ -376,7 +318,42 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/jax-hou\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/jax-hou\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34053,
+            "name": "NFL RedZone",
+            "tag": "NFL",
+            "source_tag": "HD | NFL RedZone",
+            "poster": "https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg",
+            "blurhash": "LNPnht|_0e,@i_f6oKaeQmj[pcfk",
+            "colors": [
+              "#e12424",
+              "#921717"
+            ],
+            "uri_name": "nfl-redzone-34053",
+            "starts_at": 1797789600,
+            "ends_at": 1797814800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-redzone-34053",
+            "substreams": [
+              {
+                "id": 1034053,
+                "name": "NFL RedZone",
+                "tag": "NFL",
+                "uri_name": "nfl-redzone-34053_540p",
+                "source_tag": "SD | NFL RedZone",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-redzone-34053_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-redzone-34053\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl-redzone-34053\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33746,
@@ -407,9 +384,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/nyj-ari_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/nyj-ari\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/nyj-ari\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33747,
@@ -442,7 +420,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/den-lv\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/den-lv\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33749,
@@ -475,7 +454,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/dal-lar\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/dal-lar\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33751,
@@ -508,7 +488,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/det-min\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-20/det-min\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33753,
@@ -539,9 +520,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-21/ne-kc_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-21/ne-kc\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nfl/2026-12-21/ne-kc\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33764,
@@ -592,7 +574,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-22/asu-wash\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-22/asu-wash\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33766,
@@ -625,7 +608,8 @@
             ],
             "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-28/duke-ariz\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-28/duke-ariz\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33767,
@@ -676,7 +660,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-29/hou-ore\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-29/hou-ore\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33769,
@@ -727,7 +712,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-30/lou-aub\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-30/lou-aub\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33771,
@@ -778,7 +764,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-30/psu-uk\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cfb/2026-12-30/psu-uk\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -818,7 +805,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-footy\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-footy\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -827,255 +815,6 @@
         "id": 37,
         "always_live": false,
         "streams": [
-          {
-            "id": 33956,
-            "name": "Chicago Bulls vs. Dallas Mavericks",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/a73a57f1347c47d33a65a4950114c3a9-thumbnail.jpg",
-            "blurhash": "LQCq[w{Jr[bvj[j[fRay5OKPkVV[",
-            "colors": [
-              "#ce1141",
-              "#0064b1"
-            ],
-            "uri_name": "nba/2026-12-19/chi-dal",
-            "starts_at": 1797728400,
-            "ends_at": 1797739200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-19/chi-dal",
-            "substreams": [
-              {
-                "id": 1033956,
-                "name": "Chicago Bulls vs. Dallas Mavericks",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-19/chi-dal_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-19/chi-dal_540p"
-              }
-            ],
-            "viewers": "901",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34000,
-            "name": "DePaul Blue Demons at St. John's Red Storm",
-            "tag": "College Basketball",
-            "source_tag": "HD | NBCSN",
-            "poster": "https://static.ppvservices.st/assets/thumb/5ebfce88d17da4cdfc74f23124765a7e-thumbnail.jpg",
-            "blurhash": "LBD7,i2f#??GoJf5ayj]0c}WX7IU",
-            "colors": [
-              "#2d649c",
-              "#d10000"
-            ],
-            "uri_name": "cbb/2026-12-19/dep-sju",
-            "starts_at": 1797730200,
-            "ends_at": 1797741000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-19/dep-sju",
-            "substreams": [
-              {
-                "id": 1034000,
-                "name": "DePaul Blue Demons at St. John's Red Storm",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-19/dep-sju_540p",
-                "source_tag": "SD | NBCSN",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-19/dep-sju_540p"
-              }
-            ],
-            "viewers": "25",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34001,
-            "name": "Utah State Aggies at Tulsa Golden Hurricane",
-            "tag": "College Basketball",
-            "source_tag": "HD | CBSSN",
-            "poster": "https://static.ppvservices.st/assets/thumb/f602c2b62f639245b8e4376740e9cbd7-thumbnail.jpg",
-            "blurhash": "L77x8[~cRo4na#fPfRj[004pt5?c",
-            "colors": [
-              "#0f2439",
-              "#003595"
-            ],
-            "uri_name": "cbb/2026-12-19/usu-tlsa",
-            "starts_at": 1797730200,
-            "ends_at": 1797741000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-19/usu-tlsa",
-            "substreams": [
-              {
-                "id": 1034001,
-                "name": "Utah State Aggies at Tulsa Golden Hurricane",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-19/usu-tlsa_540p",
-                "source_tag": "SD | CBSSN",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-19/usu-tlsa_540p"
-              }
-            ],
-            "viewers": "9",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33957,
-            "name": "Los Angeles Lakers vs. Denver Nuggets",
-            "tag": "NBA",
-            "source_tag": "HD | NBA TV",
-            "poster": "https://static.ppvservices.st/assets/thumb/62b401f60eeb7f322cb0f2dccaf85f94-thumbnail.jpg",
-            "blurhash": "L89j1b$qRQjDoLWWfQoK00NDtQt7",
-            "colors": [
-              "#552583",
-              "#0e2240"
-            ],
-            "uri_name": "nba/2026-12-19/lal-den",
-            "starts_at": 1797732000,
-            "ends_at": 1797742800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-19/lal-den",
-            "substreams": [
-              {
-                "id": 1033957,
-                "name": "Los Angeles Lakers vs. Denver Nuggets",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-19/lal-den_540p",
-                "source_tag": "SD | NBA TV",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-19/lal-den_540p"
-              },
-              {
-                "id": 33958,
-                "name": "Los Angeles Lakers vs. Denver Nuggets",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-19/lal-den/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-19/lal-den/away"
-              },
-              {
-                "id": 1033958,
-                "name": "Los Angeles Lakers vs. Denver Nuggets",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-19/lal-den/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-19/lal-den/away_540p"
-              }
-            ],
-            "viewers": "2975",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34002,
-            "name": "BYU Cougars at San Diego State Aztecs",
-            "tag": "College Basketball",
-            "source_tag": "HD | USA Net",
-            "poster": "https://static.ppvservices.st/assets/thumb/7a57bea266b9c602d960509f41a523fe-thumbnail.jpg",
-            "blurhash": "LPBL}JL4r_ROjua}fQfQ4-VXbYxu",
-            "colors": [
-              "#0047ba",
-              "#a6192e"
-            ],
-            "uri_name": "cbb/2026-12-19/byu-sdsu",
-            "starts_at": 1797735600,
-            "ends_at": 1797746400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-19/byu-sdsu",
-            "substreams": [
-              {
-                "id": 1034002,
-                "name": "BYU Cougars at San Diego State Aztecs",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-19/byu-sdsu_540p",
-                "source_tag": "SD | USA Net",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-19/byu-sdsu_540p"
-              }
-            ],
-            "viewers": "28",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33961,
-            "name": "Illawarra Hawks vs. Melbourne United",
-            "tag": "NBL",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/9ccd025e470603d7c6c15f7618dd2e67-thumbnail.jpg",
-            "blurhash": "LMD8Iv{Hr_XAjvjsfQa}0wKQf$Wn",
-            "colors": [
-              "#ce202f",
-              "#4370b7"
-            ],
-            "uri_name": "nbl/2026-12-20/hwk-mel",
-            "starts_at": 1797739200,
-            "ends_at": 1797750000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-20/hwk-mel",
-            "substreams": [
-              {
-                "id": 1033961,
-                "name": "Illawarra Hawks vs. Melbourne United",
-                "tag": "NBL",
-                "uri_name": "nbl/2026-12-20/hwk-mel_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-20/hwk-mel_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33992,
-            "name": "Cairns Taipans vs. Perth Wildcats",
-            "tag": "NBL",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/5ec98c78f5eef1240e83ac6667198f0c-thumbnail.jpg",
-            "blurhash": "LDJE#Hy.xBn4oej[fQay0LVFOYXT",
-            "colors": [
-              "#f69138",
-              "#ec1c23"
-            ],
-            "uri_name": "nbl/2026-12-20/cns-per",
-            "starts_at": 1797746400,
-            "ends_at": 1797757200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-20/cns-per",
-            "substreams": [
-              {
-                "id": 1033992,
-                "name": "Cairns Taipans vs. Perth Wildcats",
-                "tag": "NBL",
-                "uri_name": "nbl/2026-12-20/cns-per_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-20/cns-per_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 34003,
             "name": "Houston Cougars at Florida State Seminoles",
@@ -1107,7 +846,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/hou-fsu\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/hou-fsu\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33972,
@@ -1158,7 +898,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/wsh-bkn\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/wsh-bkn\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34004,
@@ -1191,7 +932,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/conn-uva\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/conn-uva\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33974,
@@ -1242,7 +984,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/hou-tor\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/hou-tor\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33976,
@@ -1293,7 +1036,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/phx-mem\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/phx-mem\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34005,
@@ -1324,9 +1068,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/fdu-neb_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/fdu-neb\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/fdu-neb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34006,
@@ -1359,7 +1104,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/mrst-tenn\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/mrst-tenn\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33978,
@@ -1410,7 +1156,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/utah-cle\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/utah-cle\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33980,
@@ -1461,7 +1208,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/sac-mia\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/sac-mia\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33982,
@@ -1512,7 +1260,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/okc-atl\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/okc-atl\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33984,
@@ -1561,9 +1310,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/sa-no/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/sa-no\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/sa-no\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 34007,
@@ -1596,7 +1346,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/ill-miz\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-20/ill-miz\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33986,
@@ -1647,7 +1398,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/det-bos\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/det-bos\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33988,
@@ -1698,7 +1450,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/gs-mil\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/gs-mil\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33990,
@@ -1749,7 +1502,868 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/ind-lac\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-20/ind-lac\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34043,
+            "name": "Tasmania JackJumpers vs. Adelaide 36ers",
+            "tag": "NBL",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/95f2b01cfea0c4808922bb9cb8471568-thumbnail.jpg",
+            "blurhash": "L8C#^{4M[.R-S~sCfQSe02@}T0+^",
+            "colors": [
+              "#008b45",
+              "#ed302e"
+            ],
+            "uri_name": "nbl/2026-12-21/tas-adl",
+            "starts_at": 1797841800,
+            "ends_at": 1797852600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-21/tas-adl",
+            "substreams": [
+              {
+                "id": 1034043,
+                "name": "Tasmania JackJumpers vs. Adelaide 36ers",
+                "tag": "NBL",
+                "uri_name": "nbl/2026-12-21/tas-adl_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-21/tas-adl_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-21/tas-adl\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nbl/2026-12-21/tas-adl\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34044,
+            "name": "South Carolina Upstate Spartans at Miami Hurricanes",
+            "tag": "College Basketball",
+            "source_tag": "HD | ACCNX",
+            "poster": "https://static.ppvservices.st/assets/thumb/d46123739e927f01c9c12ee7742bc11b-thumbnail.jpg",
+            "blurhash": "L9E2E,3V+^[poJW;fQjZ01{fbbOY",
+            "colors": [
+              "#008545",
+              "#f47423"
+            ],
+            "uri_name": "cbb/2026-12-21/upst-mia",
+            "starts_at": 1797876000,
+            "ends_at": 1797886800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/upst-mia",
+            "substreams": [
+              {
+                "id": 1034044,
+                "name": "South Carolina Upstate Spartans at Miami Hurricanes",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/upst-mia_540p",
+                "source_tag": "SD | ACCNX",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/upst-mia_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/upst-mia\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/upst-mia\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34045,
+            "name": "North Florida Ospreys at Texas A&M Aggies",
+            "tag": "College Basketball",
+            "source_tag": "HD | SECN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/b2522619bdc1ebb092d76db6aaf343c7-thumbnail.jpg",
+            "blurhash": "L697bT1UWH?Ht7WBj[kC00=^t3IT",
+            "colors": [
+              "#004b8d",
+              "#500000"
+            ],
+            "uri_name": "cbb/2026-12-21/unf-tam",
+            "starts_at": 1797879600,
+            "ends_at": 1797890400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/unf-tam",
+            "substreams": [
+              {
+                "id": 1034045,
+                "name": "North Florida Ospreys at Texas A&M Aggies",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/unf-tam_540p",
+                "source_tag": "SD | SECN+",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/unf-tam_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/unf-tam\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/unf-tam\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34046,
+            "name": "Milwaukee Panthers at Vanderbilt Commodores",
+            "tag": "College Basketball",
+            "source_tag": "HD | SECN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/bcd26b54426905b195158ae6bed66a24-thumbnail.jpg",
+            "blurhash": "L56axA00M{~ps:WBfQoL00~pxu0K",
+            "colors": [
+              "#000000",
+              "#000000"
+            ],
+            "uri_name": "cbb/2026-12-21/milw-van",
+            "starts_at": 1797890400,
+            "ends_at": 1797901200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/milw-van",
+            "substreams": [
+              {
+                "id": 1034046,
+                "name": "Milwaukee Panthers at Vanderbilt Commodores",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/milw-van_540p",
+                "source_tag": "SD | SECN+",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/milw-van_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/milw-van\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/milw-van\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34047,
+            "name": "Utah State Aggies at George Washington Revolutionaries",
+            "tag": "College Basketball",
+            "source_tag": "HD | CBSSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/eafa447c4855f86951ab10b5572d45fe-thumbnail.jpg",
+            "blurhash": "L68Nz+~qM|8_ayj[ayj[004nxt.8",
+            "colors": [
+              "#0f2439",
+              "#002843"
+            ],
+            "uri_name": "cbb/2026-12-21/usu-gw",
+            "starts_at": 1797895800,
+            "ends_at": 1797906600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/usu-gw",
+            "substreams": [
+              {
+                "id": 1034047,
+                "name": "Utah State Aggies at George Washington Revolutionaries",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/usu-gw_540p",
+                "source_tag": "SD | CBSSN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/usu-gw_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/usu-gw\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/usu-gw\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34023,
+            "name": "Philadelphia 76ers vs. Charlotte Hornets",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/be4944ec3ff6abe18207fc167d5e2be2-thumbnail.jpg",
+            "blurhash": "L47oM4_PD%0LIqELoz%M00B.%g?u",
+            "colors": [
+              "#1d428a",
+              "#008ca8"
+            ],
+            "uri_name": "nba/2026-12-21/phi-cha",
+            "starts_at": 1797897600,
+            "ends_at": 1797908400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phi-cha",
+            "substreams": [
+              {
+                "id": 1034023,
+                "name": "Philadelphia 76ers vs. Charlotte Hornets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/phi-cha_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phi-cha_540p"
+              },
+              {
+                "id": 34024,
+                "name": "Philadelphia 76ers vs. Charlotte Hornets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/phi-cha/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phi-cha/away"
+              },
+              {
+                "id": 1034024,
+                "name": "Philadelphia 76ers vs. Charlotte Hornets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/phi-cha/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phi-cha/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phi-cha\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phi-cha\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34025,
+            "name": "New York Knicks vs. Cleveland Cavaliers",
+            "tag": "NBA",
+            "source_tag": "HD | NBCSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/9367a07816518337387830d4dfb543fa-thumbnail.jpg",
+            "blurhash": "L9AbxJ80V[V?ofj[oLWC0JrWt7xZ",
+            "colors": [
+              "#1d428a",
+              "#860038"
+            ],
+            "uri_name": "nba/2026-12-21/ny-cle",
+            "starts_at": 1797897600,
+            "ends_at": 1797908400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ny-cle",
+            "substreams": [
+              {
+                "id": 1034025,
+                "name": "New York Knicks vs. Cleveland Cavaliers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/ny-cle_540p",
+                "source_tag": "SD | NBCSN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ny-cle_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ny-cle\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ny-cle\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34026,
+            "name": "Sacramento Kings vs. Orlando Magic",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/838716c33f25f4011d48e5c0abfeb575-thumbnail.jpg",
+            "blurhash": "L88z[_}Nnm9aaijbayfi00ERoc%M",
+            "colors": [
+              "#5a2d81",
+              "#0150b5"
+            ],
+            "uri_name": "nba/2026-12-21/sac-orl",
+            "starts_at": 1797897600,
+            "ends_at": 1797908400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/sac-orl",
+            "substreams": [
+              {
+                "id": 1034026,
+                "name": "Sacramento Kings vs. Orlando Magic",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/sac-orl_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/sac-orl_540p"
+              },
+              {
+                "id": 34027,
+                "name": "Sacramento Kings vs. Orlando Magic",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/sac-orl/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/sac-orl/away"
+              },
+              {
+                "id": 1034027,
+                "name": "Sacramento Kings vs. Orlando Magic",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/sac-orl/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/sac-orl/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/sac-orl\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/sac-orl\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34048,
+            "name": "Texas Tech Red Raiders at Duke Blue Devils",
+            "tag": "College Basketball",
+            "source_tag": "HD | Prime Video",
+            "poster": "https://static.ppvservices.st/assets/thumb/b467e7c55a41642fcc684344049b0a9d-thumbnail.jpg",
+            "blurhash": "LJFEKC_h,uyDoMjtfQbG00Y6NtIU",
+            "colors": [
+              "#da291c",
+              "#00539b"
+            ],
+            "uri_name": "cbb/2026-12-21/ttu-duke",
+            "starts_at": 1797897600,
+            "ends_at": 1797908400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/ttu-duke",
+            "substreams": [
+              {
+                "id": 1034048,
+                "name": "Texas Tech Red Raiders at Duke Blue Devils",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/ttu-duke_540p",
+                "source_tag": "SD | Prime Video",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/ttu-duke_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/ttu-duke\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/ttu-duke\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34049,
+            "name": "Florida A&M Rattlers at Florida Gators",
+            "tag": "College Basketball",
+            "source_tag": "HD | SEC Network",
+            "poster": "https://static.ppvservices.st/assets/thumb/8289a6ac5db0c918bf65edfc8c96a31d-thumbnail.jpg",
+            "blurhash": "LYDu43}i$jj]j[jtj@j@9tNfWoR,",
+            "colors": [
+              "#f89728",
+              "#0021a5"
+            ],
+            "uri_name": "cbb/2026-12-21/famu-fla",
+            "starts_at": 1797897600,
+            "ends_at": 1797908400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/famu-fla",
+            "substreams": [
+              {
+                "id": 1034049,
+                "name": "Florida A&M Rattlers at Florida Gators",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/famu-fla_540p",
+                "source_tag": "SD | SEC Network",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/famu-fla_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/famu-fla\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/famu-fla\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34050,
+            "name": "South Carolina State Bulldogs at West Virginia Mountaineers",
+            "tag": "College Basketball",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/db885b711e82799b74198c50f55883da-thumbnail.jpg",
+            "blurhash": "LAGQwY03x?-:tRV@ayoz00~UV[M{",
+            "colors": [
+              "#7d1315",
+              "#eaaa00"
+            ],
+            "uri_name": "cbb/2026-12-21/scst-wvu",
+            "starts_at": 1797897600,
+            "ends_at": 1797908400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/scst-wvu",
+            "substreams": [
+              {
+                "id": 1034050,
+                "name": "South Carolina State Bulldogs at West Virginia Mountaineers",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/scst-wvu_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/scst-wvu_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/scst-wvu\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/scst-wvu\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34028,
+            "name": "Portland Trail Blazers vs. Brooklyn Nets",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/dbf98e563d0be0cb19a0805076f523be-thumbnail.jpg",
+            "blurhash": "LKE1jr{L#S%Mn%e.jtkC0KX-XSE1",
+            "colors": [
+              "#e03a3e",
+              "#000000"
+            ],
+            "uri_name": "nba/2026-12-21/por-bkn",
+            "starts_at": 1797899400,
+            "ends_at": 1797910200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/por-bkn",
+            "substreams": [
+              {
+                "id": 1034028,
+                "name": "Portland Trail Blazers vs. Brooklyn Nets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/por-bkn_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/por-bkn_540p"
+              },
+              {
+                "id": 34029,
+                "name": "Portland Trail Blazers vs. Brooklyn Nets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/por-bkn/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/por-bkn/away"
+              },
+              {
+                "id": 1034029,
+                "name": "Portland Trail Blazers vs. Brooklyn Nets",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/por-bkn/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/por-bkn/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/por-bkn\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/por-bkn\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34030,
+            "name": "Chicago Bulls vs. Miami Heat",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/150dcb9ad7e48d6f99dbc00333dbe0cb-thumbnail.jpg",
+            "blurhash": "LDFVOK|LenSzozayj@j[0yJ*kWjG",
+            "colors": [
+              "#ce1141",
+              "#98002e"
+            ],
+            "uri_name": "nba/2026-12-21/chi-mia",
+            "starts_at": 1797899400,
+            "ends_at": 1797910200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/chi-mia",
+            "substreams": [
+              {
+                "id": 1034030,
+                "name": "Chicago Bulls vs. Miami Heat",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/chi-mia_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/chi-mia_540p"
+              },
+              {
+                "id": 34031,
+                "name": "Chicago Bulls vs. Miami Heat",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/chi-mia/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/chi-mia/away"
+              },
+              {
+                "id": 1034031,
+                "name": "Chicago Bulls vs. Miami Heat",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/chi-mia/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/chi-mia/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/chi-mia\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/chi-mia\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34032,
+            "name": "Phoenix Suns vs. Minnesota Timberwolves",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/2674c3cbe5eb3896167fd01661005f20-thumbnail.jpg",
+            "blurhash": "L68|;xl:I:LNs:afWXW=00UH$*zn",
+            "colors": [
+              "#29127a",
+              "#266092"
+            ],
+            "uri_name": "nba/2026-12-21/phx-min",
+            "starts_at": 1797901200,
+            "ends_at": 1797912000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phx-min",
+            "substreams": [
+              {
+                "id": 1034032,
+                "name": "Phoenix Suns vs. Minnesota Timberwolves",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/phx-min_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phx-min_540p"
+              },
+              {
+                "id": 34033,
+                "name": "Phoenix Suns vs. Minnesota Timberwolves",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/phx-min/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phx-min/away"
+              },
+              {
+                "id": 1034033,
+                "name": "Phoenix Suns vs. Minnesota Timberwolves",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/phx-min/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phx-min/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phx-min\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/phx-min\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34034,
+            "name": "Memphis Grizzlies vs. New Orleans Pelicans",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/70fdbb8a91c4000129944249ba58bead-thumbnail.jpg",
+            "blurhash": "LD5=kn%jWZodj[a}j[j[I8elocRj",
+            "colors": [
+              "#5d76a9",
+              "#0a2240"
+            ],
+            "uri_name": "nba/2026-12-21/mem-no",
+            "starts_at": 1797901200,
+            "ends_at": 1797912000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mem-no",
+            "substreams": [
+              {
+                "id": 1034034,
+                "name": "Memphis Grizzlies vs. New Orleans Pelicans",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/mem-no_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mem-no_540p"
+              },
+              {
+                "id": 34035,
+                "name": "Memphis Grizzlies vs. New Orleans Pelicans",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/mem-no/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mem-no/away"
+              },
+              {
+                "id": 1034035,
+                "name": "Memphis Grizzlies vs. New Orleans Pelicans",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/mem-no/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mem-no/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mem-no\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mem-no\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34036,
+            "name": "Milwaukee Bucks vs. San Antonio Spurs",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/92527f36e1c8b5b3df16039d23948e95-thumbnail.jpg",
+            "blurhash": "L34e}~ucE0RVoyayofay00RB%Mob",
+            "colors": [
+              "#00471b",
+              "#000000"
+            ],
+            "uri_name": "nba/2026-12-21/mil-sa",
+            "starts_at": 1797901200,
+            "ends_at": 1797912000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mil-sa",
+            "substreams": [
+              {
+                "id": 1034036,
+                "name": "Milwaukee Bucks vs. San Antonio Spurs",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/mil-sa_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mil-sa_540p"
+              },
+              {
+                "id": 34037,
+                "name": "Milwaukee Bucks vs. San Antonio Spurs",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/mil-sa/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mil-sa/away"
+              },
+              {
+                "id": 1034037,
+                "name": "Milwaukee Bucks vs. San Antonio Spurs",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/mil-sa/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mil-sa/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mil-sa\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/mil-sa\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34051,
+            "name": "Prairie View A&M Panthers at Texas Longhorns",
+            "tag": "College Basketball",
+            "source_tag": "HD | SECN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/4751ade3995e8a270a8caccf5c1dba3f-thumbnail.jpg",
+            "blurhash": "L6D8Oo1U$ia%j]ayoet500wIShs6",
+            "colors": [
+              "#582c83",
+              "#af5c37"
+            ],
+            "uri_name": "cbb/2026-12-21/pv-tex",
+            "starts_at": 1797901200,
+            "ends_at": 1797912000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/pv-tex",
+            "substreams": [
+              {
+                "id": 1034051,
+                "name": "Prairie View A&M Panthers at Texas Longhorns",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/pv-tex_540p",
+                "source_tag": "SD | SECN+",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/pv-tex_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/pv-tex\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/pv-tex\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34052,
+            "name": "Northern Illinois Huskies at Arizona Wildcats",
+            "tag": "College Basketball",
+            "source_tag": "HD | CBSSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/0285b4b30f7edba8e9a4af6407127cd4-thumbnail.jpg",
+            "blurhash": "L2Gr_K00Q-_4#8x]aeMx00~Wt,9Y",
+            "colors": [
+              "#c8102e",
+              "#cc0033"
+            ],
+            "uri_name": "cbb/2026-12-21/niu-ariz",
+            "starts_at": 1797904800,
+            "ends_at": 1797915600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/niu-ariz",
+            "substreams": [
+              {
+                "id": 1034052,
+                "name": "Northern Illinois Huskies at Arizona Wildcats",
+                "tag": "College Basketball",
+                "uri_name": "cbb/2026-12-21/niu-ariz_540p",
+                "source_tag": "SD | CBSSN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/niu-ariz_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/niu-ariz\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cbb/2026-12-21/niu-ariz\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34038,
+            "name": "Indiana Pacers vs. Los Angeles Lakers",
+            "tag": "NBA",
+            "source_tag": "HD | NBA TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/3b4784f14d32fc021ac87460eca7bf1b-thumbnail.jpg",
+            "blurhash": "L38|YY0]D-r}xsxWWXM~00^U--X2",
+            "colors": [
+              "#0c2340",
+              "#552583"
+            ],
+            "uri_name": "nba/2026-12-21/ind-lal",
+            "starts_at": 1797908400,
+            "ends_at": 1797919200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal",
+            "substreams": [
+              {
+                "id": 1034038,
+                "name": "Indiana Pacers vs. Los Angeles Lakers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/ind-lal_540p",
+                "source_tag": "SD | NBA TV",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal_540p"
+              },
+              {
+                "id": 34039,
+                "name": "Indiana Pacers vs. Los Angeles Lakers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/ind-lal/home",
+                "source_tag": "HD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal/home"
+              },
+              {
+                "id": 1034039,
+                "name": "Indiana Pacers vs. Los Angeles Lakers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/ind-lal/home_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal/home_540p"
+              },
+              {
+                "id": 34040,
+                "name": "Indiana Pacers vs. Los Angeles Lakers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/ind-lal/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal/away"
+              },
+              {
+                "id": 1034040,
+                "name": "Indiana Pacers vs. Los Angeles Lakers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/ind-lal/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/ind-lal\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34041,
+            "name": "Denver Nuggets vs. LA Clippers",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/e17e34175e765c260952b0f0d2c24b11-thumbnail.jpg",
+            "blurhash": "L69G:eMHM{t:s:j?j[a#00yZt7R3",
+            "colors": [
+              "#0e2240",
+              "#12173f"
+            ],
+            "uri_name": "nba/2026-12-21/den-lac",
+            "starts_at": 1797910200,
+            "ends_at": 1797921000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/den-lac",
+            "substreams": [
+              {
+                "id": 1034041,
+                "name": "Denver Nuggets vs. LA Clippers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/den-lac_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/den-lac_540p"
+              },
+              {
+                "id": 34042,
+                "name": "Denver Nuggets vs. LA Clippers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/den-lac/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/den-lac/away"
+              },
+              {
+                "id": 1034042,
+                "name": "Denver Nuggets vs. LA Clippers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-21/den-lac/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/den-lac/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/den-lac\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nba/2026-12-21/den-lac\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -1823,9 +2437,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "48",
+            "viewers": "127",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-willow\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 27496,
@@ -1856,9 +2471,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "174",
+            "viewers": "59",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-cricket\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-cricket\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -1896,9 +2512,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/sky-sports-darts-33944_540p"
               }
             ],
-            "viewers": "69",
+            "viewers": "56",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/sky-sports-darts-33944\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/sky-sports-darts-33944\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -1911,7 +2528,7 @@
             "id": 33836,
             "name": "NEC Nijmegen vs. ADO Den Haag",
             "tag": "Eredivisie",
-            "source_tag": "HD | ESPN",
+            "source_tag": "HD | ESPN2",
             "poster": "https://static.ppvservices.st/assets/thumb/26bbf5bcf3c850b39b081a14d5c6f95f-thumbnail.jpg",
             "blurhash": "LMCrv5{AwIs*ocWBjsof0MOlbvOE",
             "colors": [
@@ -1931,14 +2548,15 @@
                 "name": "NEC Nijmegen vs. ADO Den Haag",
                 "tag": "Eredivisie",
                 "uri_name": "eredivisie/2026-12-20/nec-ado_540p",
-                "source_tag": "SD | ESPN",
+                "source_tag": "SD | ESPN2",
                 "locale": "nl",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/nec-ado_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "48",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/nec-ado\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/nec-ado\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33807,
@@ -1969,9 +2587,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/fio-bol_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "33",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/fio-bol\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/fio-bol\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33777,
@@ -2004,7 +2623,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/ray-mcf\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/ray-mcf\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33837,
@@ -2035,15 +2655,16 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/fey-twe_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/fey-twe\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/fey-twe\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33838,
             "name": "SC Cambuur vs. FC Groningen",
             "tag": "Eredivisie",
-            "source_tag": "HD | ESPN",
+            "source_tag": "HD | ESPN3",
             "poster": "https://static.ppvservices.st/assets/thumb/c2e6c880b34db0acaef9547b16f6fc11-thumbnail.jpg",
             "blurhash": "LaFix0}Rwco#bHj[fQfP03OGW?Rj",
             "colors": [
@@ -2063,20 +2684,21 @@
                 "name": "SC Cambuur vs. FC Groningen",
                 "tag": "Eredivisie",
                 "uri_name": "eredivisie/2026-12-20/cam-gro_540p",
-                "source_tag": "SD | ESPN",
+                "source_tag": "SD | ESPN3",
                 "locale": "nl",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/cam-gro_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/cam-gro\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/cam-gro\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33797,
             "name": "Brighton & Hove Albion vs. Ipswich Town",
             "tag": "Premier League",
-            "source_tag": "HD | Premier League",
+            "source_tag": "HD | Sky Sports Premier League",
             "poster": "https://static.ppvservices.st/assets/thumb/06f9a83bc6c2f68752fb6a99e855590b-thumbnail.jpg",
             "blurhash": "L88}ly%%M}Q-s:R+ays.00Mcxstl",
             "colors": [
@@ -2087,7 +2709,7 @@
             "starts_at": 1797775200,
             "ends_at": 1797784200,
             "always_live": 0,
-            "locale": "en",
+            "locale": "en-gb",
             "category_name": "Football",
             "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/bha-ips",
             "substreams": [
@@ -2096,20 +2718,21 @@
                 "name": "Brighton & Hove Albion vs. Ipswich Town",
                 "tag": "Premier League",
                 "uri_name": "pl/2026-12-20/bha-ips_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
+                "source_tag": "SD | Sky Sports Premier League",
+                "locale": "en-gb",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/bha-ips_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/bha-ips\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/bha-ips\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33798,
             "name": "Nottingham Forest vs. Everton",
             "tag": "Premier League",
-            "source_tag": "HD | Premier League",
+            "source_tag": "HD | Sky Sports Main Event",
             "poster": "https://static.ppvservices.st/assets/thumb/57cd6d215cb72c11d1d39a32d68c863e-thumbnail.jpg",
             "blurhash": "LYDa7.|pwMR:jZjZfQfk9?JCX7k9",
             "colors": [
@@ -2120,7 +2743,7 @@
             "starts_at": 1797775200,
             "ends_at": 1797784200,
             "always_live": 0,
-            "locale": "en",
+            "locale": "en-gb",
             "category_name": "Football",
             "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/nfo-eve",
             "substreams": [
@@ -2129,20 +2752,21 @@
                 "name": "Nottingham Forest vs. Everton",
                 "tag": "Premier League",
                 "uri_name": "pl/2026-12-20/nfo-eve_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
+                "source_tag": "SD | Sky Sports Main Event",
+                "locale": "en-gb",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/nfo-eve_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/nfo-eve\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/nfo-eve\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33799,
             "name": "Sunderland vs. Crystal Palace",
             "tag": "Premier League",
-            "source_tag": "HD | Premier League",
+            "source_tag": "HD | Sky Sports+",
             "poster": "https://static.ppvservices.st/assets/thumb/0c41eb5c6a81cbcd6bb0232a37079719-thumbnail.jpg",
             "blurhash": "LWD%;3{wwKX9ayj@f6az9sK5X8WU",
             "colors": [
@@ -2153,7 +2777,7 @@
             "starts_at": 1797775200,
             "ends_at": 1797784200,
             "always_live": 0,
-            "locale": "en",
+            "locale": "en-gb",
             "category_name": "Football",
             "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/sun-cry",
             "substreams": [
@@ -2162,14 +2786,15 @@
                 "name": "Sunderland vs. Crystal Palace",
                 "tag": "Premier League",
                 "uri_name": "pl/2026-12-20/sun-cry_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
+                "source_tag": "SD | Sky Sports+",
+                "locale": "en-gb",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/sun-cry_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/sun-cry\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/sun-cry\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33808,
@@ -2202,7 +2827,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/tor-cag\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/tor-cag\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33809,
@@ -2235,13 +2861,14 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/ven-mon\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/ven-mon\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33789,
             "name": "SC Freiburg vs. VfB Stuttgart",
             "tag": "Bundesliga",
-            "source_tag": "HD | Bundesliga",
+            "source_tag": "HD | Fandango",
             "poster": "https://static.ppvservices.st/assets/thumb/02d65844f85adfd104d47e7d21cd95e0-thumbnail.jpg",
             "blurhash": "L5Jz.G:mqa}@%3V@f6og00%KUG57",
             "colors": [
@@ -2261,14 +2888,15 @@
                 "name": "SC Freiburg vs. VfB Stuttgart",
                 "tag": "Bundesliga",
                 "uri_name": "bundesliga/2026-12-20/scf-vfb_540p",
-                "source_tag": "SD | Bundesliga",
+                "source_tag": "SD | Fandango",
                 "locale": "en",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/scf-vfb_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/scf-vfb\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/scf-vfb\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33778,
@@ -2299,15 +2927,16 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/cel-atm_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/cel-atm\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/cel-atm\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33839,
             "name": "Go Ahead Eagles vs. Ajax Amsterdam",
             "tag": "Eredivisie",
-            "source_tag": "HD | ESPN",
+            "source_tag": "HD | ESPN2",
             "poster": "https://static.ppvservices.st/assets/thumb/5915d390a0ed9c74dc3fbc0ce4b55af2-thumbnail.jpg",
             "blurhash": "L6H+wrqsQm*0xZaxf6oM00pxpcMI",
             "colors": [
@@ -2327,20 +2956,21 @@
                 "name": "Go Ahead Eagles vs. Ajax Amsterdam",
                 "tag": "Eredivisie",
                 "uri_name": "eredivisie/2026-12-20/gae-aja_540p",
-                "source_tag": "SD | ESPN",
+                "source_tag": "SD | ESPN2",
                 "locale": "nl",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/gae-aja_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/gae-aja\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/gae-aja\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33790,
             "name": "1. FC Union Berlin vs. TSG Hoffenheim",
             "tag": "Bundesliga",
-            "source_tag": "HD | Bundesliga",
+            "source_tag": "HD | Fandango",
             "poster": "https://static.ppvservices.st/assets/thumb/4f8533389cb5e878aec2cd3ee25feabb-thumbnail.jpg",
             "blurhash": "LYEwnY{crtS%ayj[fQay55KQg2ae",
             "colors": [
@@ -2360,20 +2990,21 @@
                 "name": "1. FC Union Berlin vs. TSG Hoffenheim",
                 "tag": "Bundesliga",
                 "uri_name": "bundesliga/2026-12-20/fcu-tsg_540p",
-                "source_tag": "SD | Bundesliga",
+                "source_tag": "SD | Fandango",
                 "locale": "en",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/fcu-tsg_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/fcu-tsg\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/fcu-tsg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33800,
             "name": "Arsenal vs. Manchester United",
             "tag": "Premier League",
-            "source_tag": "HD | Premier League",
+            "source_tag": "HD | Sky Sports Premier League",
             "poster": "https://static.ppvservices.st/assets/thumb/0624187795595a2b8703131c9ac38f48-thumbnail.jpg",
             "blurhash": "L3J4JB|7zp]x%1ozjZWB00szPUAL",
             "colors": [
@@ -2384,7 +3015,7 @@
             "starts_at": 1797784200,
             "ends_at": 1797793200,
             "always_live": 0,
-            "locale": "en",
+            "locale": "en-gb",
             "category_name": "Football",
             "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/ars-mun",
             "substreams": [
@@ -2393,14 +3024,15 @@
                 "name": "Arsenal vs. Manchester United",
                 "tag": "Premier League",
                 "uri_name": "pl/2026-12-20/ars-mun_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
+                "source_tag": "SD | Sky Sports Premier League",
+                "locale": "en-gb",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/ars-mun_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "9",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/ars-mun\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-20/ars-mun\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33810,
@@ -2433,7 +3065,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/gen-udi\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/gen-udi\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33779,
@@ -2466,7 +3099,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/ala-elc\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/ala-elc\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33780,
@@ -2499,13 +3133,14 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/get-lev\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/get-lev\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33791,
             "name": "Schalke 04 vs. Borussia Mönchengladbach",
             "tag": "Bundesliga",
-            "source_tag": "HD | Bundesliga",
+            "source_tag": "HD | Fandango",
             "poster": "https://static.ppvservices.st/assets/thumb/3b83912a295fd85f889517613a18ae33-thumbnail.jpg",
             "blurhash": "LC4:WQRJE2t2j[fRfQfQ8^s~%MRk",
             "colors": [
@@ -2525,14 +3160,15 @@
                 "name": "Schalke 04 vs. Borussia Mönchengladbach",
                 "tag": "Bundesliga",
                 "uri_name": "bundesliga/2026-12-20/s04-bmg_540p",
-                "source_tag": "SD | Bundesliga",
+                "source_tag": "SD | Fandango",
                 "locale": "en",
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/s04-bmg_540p"
               }
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/s04-bmg\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/bundesliga/2026-12-20/s04-bmg\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33840,
@@ -2563,9 +3199,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/psv-pec_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/psv-pec\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/psv-pec\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33811,
@@ -2598,7 +3235,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/ata-nap\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/ata-nap\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33781,
@@ -2629,9 +3267,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/dep-rma_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/dep-rma\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-20/dep-rma\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33782,
@@ -2664,7 +3303,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-21/ath-bet\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/laliga/2026-12-21/ath-bet\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 33801,
@@ -2697,7 +3337,8 @@
             ],
             "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-21/che-avl\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/pl/2026-12-21/che-avl\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2735,42 +3376,316 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "4",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl-network-29780\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl-network-29780\", waiting until \"domcontentloaded\"\n"
           },
           {
-            "id": 33971,
-            "name": "San Jose Sharks vs. Vancouver Canucks",
+            "id": 34014,
+            "name": "Chicago Blackhawks vs. Ottawa Senators",
             "tag": "NHL",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/332f12774667eba4b6f0d1553aca2515-thumbnail.jpg",
-            "blurhash": "L35Pk2C[56?bIotQayRQ00,^?a9G",
+            "source_tag": "HD | CHSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/456ac12af6fc8f3e6cb2b5f64926f6aa-thumbnail.jpg",
+            "blurhash": "L1I1K4]}y@:a#qNwe.sn00N5P;Gj",
             "colors": [
-              "#00788a",
-              "#003e7e"
+              "#e31937",
+              "#dd1a32"
             ],
-            "uri_name": "nhl/2026-12-19/sj-van",
-            "starts_at": 1797735600,
-            "ends_at": 1797746400,
+            "uri_name": "nhl/2026-12-20/chi-ott",
+            "starts_at": 1797771600,
+            "ends_at": 1797782400,
             "always_live": 0,
             "locale": "en",
             "category_name": "Ice Hockey",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-19/sj-van",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/chi-ott",
             "substreams": [
               {
-                "id": 1033971,
-                "name": "San Jose Sharks vs. Vancouver Canucks",
+                "id": 1034014,
+                "name": "Chicago Blackhawks vs. Ottawa Senators",
                 "tag": "NHL",
-                "uri_name": "nhl/2026-12-19/sj-van_540p",
-                "source_tag": "SD | ESPN+",
+                "uri_name": "nhl/2026-12-20/chi-ott_540p",
+                "source_tag": "SD | CHSN",
                 "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-19/sj-van_540p"
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/chi-ott_540p"
               }
             ],
-            "viewers": "252",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/chi-ott\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/chi-ott\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34015,
+            "name": "Philadelphia Flyers vs. Boston Bruins",
+            "tag": "NHL",
+            "source_tag": "HD | NESN",
+            "poster": "https://static.ppvservices.st/assets/thumb/2f028211506561a0110de3805c435781-thumbnail.jpg",
+            "blurhash": "LRFWnJ{|wI%1j[fQfQjt0fXRX9Iq",
+            "colors": [
+              "#fe5823",
+              "#231f20"
+            ],
+            "uri_name": "nhl/2026-12-20/phi-bos",
+            "starts_at": 1797789600,
+            "ends_at": 1797800400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/phi-bos",
+            "substreams": [
+              {
+                "id": 1034015,
+                "name": "Philadelphia Flyers vs. Boston Bruins",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/phi-bos_540p",
+                "source_tag": "SD | NESN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/phi-bos_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/phi-bos\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/phi-bos\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34016,
+            "name": "Tampa Bay Lightning vs. Detroit Red Wings",
+            "tag": "NHL",
+            "source_tag": "HD | DSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/36e040f7d692ec02f77aa076e5c72e51-thumbnail.jpg",
+            "blurhash": "LAD@d;3s+cvgoMayayay00@@XmtR",
+            "colors": [
+              "#003e7e",
+              "#e30526"
+            ],
+            "uri_name": "nhl/2026-12-20/tb-det",
+            "starts_at": 1797804000,
+            "ends_at": 1797814800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/tb-det",
+            "substreams": [
+              {
+                "id": 1034016,
+                "name": "Tampa Bay Lightning vs. Detroit Red Wings",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/tb-det_540p",
+                "source_tag": "SD | DSN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/tb-det_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/tb-det\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/tb-det\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34017,
+            "name": "Dallas Stars vs. Winnipeg Jets",
+            "tag": "NHL",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/5e883015a7cc24fc984bf2bba6b00d84-thumbnail.jpg",
+            "blurhash": "L56lb=C-I-?IkCayayj[00=P%39Z",
+            "colors": [
+              "#20864c",
+              "#002d62"
+            ],
+            "uri_name": "nhl/2026-12-20/dal-wpg",
+            "starts_at": 1797804000,
+            "ends_at": 1797814800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/dal-wpg",
+            "substreams": [
+              {
+                "id": 1034017,
+                "name": "Dallas Stars vs. Winnipeg Jets",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/dal-wpg_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/dal-wpg_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/dal-wpg\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/dal-wpg\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34018,
+            "name": "Los Angeles Kings vs. Buffalo Sabres",
+            "tag": "NHL",
+            "source_tag": "HD | MSGB",
+            "poster": "https://static.ppvservices.st/assets/thumb/b816abef676104c1608c5f8ce964a673-thumbnail.jpg",
+            "blurhash": "L36Rl+8w9d?J%MRiayt700-@?GE1",
+            "colors": [
+              "#121212",
+              "#00468b"
+            ],
+            "uri_name": "nhl/2026-12-20/la-buf",
+            "starts_at": 1797807600,
+            "ends_at": 1797818400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/la-buf",
+            "substreams": [
+              {
+                "id": 1034018,
+                "name": "Los Angeles Kings vs. Buffalo Sabres",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/la-buf_540p",
+                "source_tag": "SD | MSGB",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/la-buf_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/la-buf\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/la-buf\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34019,
+            "name": "Nashville Predators vs. New Jersey Devils",
+            "tag": "NHL",
+            "source_tag": "HD | MSGSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/c7eba39cc9d07c104da55c5f8148fe03-thumbnail.jpg",
+            "blurhash": "LJJ#}x.bt1nloLa{fPj[0LVfSiR,",
+            "colors": [
+              "#fdba31",
+              "#e30b2b"
+            ],
+            "uri_name": "nhl/2026-12-20/nsh-nj",
+            "starts_at": 1797811200,
+            "ends_at": 1797822000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nsh-nj",
+            "substreams": [
+              {
+                "id": 1034019,
+                "name": "Nashville Predators vs. New Jersey Devils",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/nsh-nj_540p",
+                "source_tag": "SD | MSGSN",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nsh-nj_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nsh-nj\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nsh-nj\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34020,
+            "name": "New York Rangers vs. New York Islanders",
+            "tag": "NHL",
+            "source_tag": "HD | MSG2",
+            "poster": "https://static.ppvservices.st/assets/thumb/acff15be1c1b5ce6f379127a65a72f12-thumbnail.jpg",
+            "blurhash": "L58qw5KnE5-4kXV@WCoz00#6-SEk",
+            "colors": [
+              "#0056ae",
+              "#00529b"
+            ],
+            "uri_name": "nhl/2026-12-20/nyr-nyi",
+            "starts_at": 1797811200,
+            "ends_at": 1797822000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nyr-nyi",
+            "substreams": [
+              {
+                "id": 1034020,
+                "name": "New York Rangers vs. New York Islanders",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/nyr-nyi_540p",
+                "source_tag": "SD | MSG2",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nyr-nyi_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nyr-nyi\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/nyr-nyi\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34021,
+            "name": "Anaheim Ducks vs. Edmonton Oilers",
+            "tag": "NHL",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/70ef44bef5b3dbce8f898a1682f611f9-thumbnail.jpg",
+            "blurhash": "LZEway|rwJofofayfQj[56OFX8R*",
+            "colors": [
+              "#fc4c02",
+              "#00205b"
+            ],
+            "uri_name": "nhl/2026-12-20/ana-edm",
+            "starts_at": 1797811200,
+            "ends_at": 1797822000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/ana-edm",
+            "substreams": [
+              {
+                "id": 1034021,
+                "name": "Anaheim Ducks vs. Edmonton Oilers",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/ana-edm_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/ana-edm_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/ana-edm\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/ana-edm\", waiting until \"domcontentloaded\"\n"
+          },
+          {
+            "id": 34022,
+            "name": "Seattle Kraken vs. Colorado Avalanche",
+            "tag": "NHL",
+            "source_tag": "HD | Altitude Sports",
+            "poster": "https://static.ppvservices.st/assets/thumb/baf16f0ca02ab061f1133749d115ca8d-thumbnail.jpg",
+            "blurhash": "L48pck0{m,=fnibbjuae00}ux]Io",
+            "colors": [
+              "#000d33",
+              "#860038"
+            ],
+            "uri_name": "nhl/2026-12-20/sea-col",
+            "starts_at": 1797814800,
+            "ends_at": 1797825600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/sea-col",
+            "substreams": [
+              {
+                "id": 1034022,
+                "name": "Seattle Kraken vs. Colorado Avalanche",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-20/sea-col_540p",
+                "source_tag": "SD | Altitude Sports",
+                "locale": "en",
+                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/sea-col_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/sea-col\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-20/sea-col\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2808,9 +3723,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/kill-tony-live-new-years-eve-2026-33049_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/kill-tony-live-new-years-eve-2026-33049\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/kill-tony-live-new-years-eve-2026-33049\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2848,9 +3764,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-league_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-league\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-fox-league\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2888,49 +3805,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
-          }
-        ]
-      },
-      {
-        "category": "Wrestling",
-        "id": 38,
-        "always_live": false,
-        "streams": [
-          {
-            "id": 34013,
-            "name": "AEW Worlds End",
-            "tag": "Pro Wrestling",
-            "source_tag": "HD | PPV",
-            "poster": "https://static.ppvservices.st/assets/thumb/4b9791f868b6f4fea96adcdf46dd2f01-thumbnail.jpg",
-            "blurhash": "LHF$0Gtp15gh_3kYT1S}06xa$$M+",
-            "colors": [
-              "#a0a1b3",
-              "#0b2363"
-            ],
-            "uri_name": "aew-worlds-end-34013",
-            "starts_at": 1797728400,
-            "ends_at": 1797742800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Wrestling",
-            "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/aew-worlds-end-34013",
-            "substreams": [
-              {
-                "id": 1034013,
-                "name": "AEW Worlds End",
-                "tag": "Pro Wrestling",
-                "uri_name": "aew-worlds-end-34013_540p",
-                "source_tag": "SD | PPV",
-                "locale": "en",
-                "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/aew-worlds-end-34013_540p"
-              }
-            ],
-            "viewers": "99",
-            "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/tennis-channel\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/tennis-channel\", waiting until \"domcontentloaded\"\n"
           }
         ]
       },
@@ -2968,9 +3846,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-south-park_540p"
               }
             ],
-            "viewers": "14",
+            "viewers": "15",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-south-park\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-south-park\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 3663,
@@ -3001,9 +3880,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-cows_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "2",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-cows\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-cows\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 8008,
@@ -3034,9 +3914,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "22",
+            "viewers": "16",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-family-guy\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-family-guy\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 5191,
@@ -3067,9 +3948,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-the-simpsons\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-the-simpsons\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 16623,
@@ -3100,9 +3982,10 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "4",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/247-spongebob-squarepants\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/247-spongebob-squarepants\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 17270,
@@ -3123,9 +4006,10 @@
             "category_name": "24/7 Streams",
             "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/rally-tv",
             "substreams": [],
-            "viewers": "2",
+            "viewers": "0",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/rally-tv\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/rally-tv\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 31729,
@@ -3158,7 +4042,8 @@
             ],
             "viewers": "4",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/cnn-31729\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/cnn-31729\", waiting until \"domcontentloaded\"\n"
           },
           {
             "id": 31730,
@@ -3189,20 +4074,21 @@
                 "iframe": "https://p16-common-sign.tiktokcdn-eu.st/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "1",
             "m3u8": null,
-            "m3u8_status": "not_found"
+            "m3u8_status": "error",
+            "m3u8_error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://p16-common-sign.tiktokcdn-eu.st/embed/fox-news-31730\nCall log:\n  - navigating to \"https://p16-common-sign.tiktokcdn-eu.st/embed/fox-news-31730\", waiting until \"domcontentloaded\"\n"
           }
         ]
       }
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-20T03:28:06.467017+00:00",
+    "extracted_at": "2026-12-20T11:32:49.796672+00:00",
     "source_file": "events.json",
-    "total_streams": 85,
+    "total_streams": 104,
     "found": 0,
-    "not_found": 85,
+    "not_found": 104,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
