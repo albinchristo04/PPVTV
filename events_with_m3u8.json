@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-22T18:40:17.688923+00:00",
+    "fetched_at": "2026-12-23T04:33:58.156037+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1797964820,
+    "timestamp": 1798000440,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.06879115104675293,
+    "performance": 0.0625009536743164,
     "streams": [
       {
         "category": "American Football",
@@ -44,7 +44,7 @@
                 "iframe": "https://streamer.st/embed/nfl-network_540p"
               }
             ],
-            "viewers": "5",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -95,7 +95,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2026-12-22/asu-wash/skycast_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "243",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -128,7 +128,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2026-12-24/hou-phi_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -623,7 +623,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2026-12-28/duke-ariz_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -861,273 +861,6 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34155,
-            "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-            "tag": "College Basketball",
-            "source_tag": "HD | SEC Network",
-            "poster": "https://static.ppvservices.st/assets/thumb/2fb9ac769e3085f5448e6e91b9753710-thumbnail.jpg",
-            "blurhash": "LAB{4u_h#s%$j]oKWBof00YQX5H@",
-            "colors": [
-              "#a40012",
-              "#0033a0"
-            ],
-            "uri_name": "cbb/2026-12-22/shu-uk",
-            "starts_at": 1797962400,
-            "ends_at": 1797973200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2026-12-22/shu-uk",
-            "substreams": [
-              {
-                "id": 1034155,
-                "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-22/shu-uk_540p",
-                "source_tag": "SD | SEC Network",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2026-12-22/shu-uk_540p"
-              }
-            ],
-            "viewers": "55",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34087,
-            "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-            "tag": "College Basketball",
-            "source_tag": "HD | SECN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/f1bfc37698759444b35bec7429fd9d89-thumbnail.jpg",
-            "blurhash": "LZE_c[~3xWr^a|oLa|fQ5SN2WXNb",
-            "colors": [
-              "#ffc72c",
-              "#13294b"
-            ],
-            "uri_name": "cbb/2026-12-22/usm-miss",
-            "starts_at": 1797973200,
-            "ends_at": 1797984000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2026-12-22/usm-miss",
-            "substreams": [
-              {
-                "id": 1034087,
-                "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-22/usm-miss_540p",
-                "source_tag": "SD | SECN+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2026-12-22/usm-miss_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34088,
-            "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-            "tag": "College Basketball",
-            "source_tag": "HD | BTN",
-            "poster": "https://static.ppvservices.st/assets/thumb/3453333db392104140323ee97eb03bd7-thumbnail.jpg",
-            "blurhash": "L88qQl4TRj_4t7jYaykC00.9xa9E",
-            "colors": [
-              "#04091c",
-              "#173f35"
-            ],
-            "uri_name": "cbb/2026-12-22/oak-msu",
-            "starts_at": 1797980400,
-            "ends_at": 1797991200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2026-12-22/oak-msu",
-            "substreams": [
-              {
-                "id": 1034088,
-                "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-22/oak-msu_540p",
-                "source_tag": "SD | BTN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2026-12-22/oak-msu_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34089,
-            "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-            "tag": "College Basketball",
-            "source_tag": "HD | SEC Network",
-            "poster": "https://static.ppvservices.st/assets/thumb/0876d60507c2abc8f24d3d440e6cbc3b-thumbnail.jpg",
-            "blurhash": "LLDjuR|?r]WAjajZfQfQ0yNZX7X9",
-            "colors": [
-              "#ce181e",
-              "#461d76"
-            ],
-            "uri_name": "cbb/2026-12-22/ul-lsu",
-            "starts_at": 1797980400,
-            "ends_at": 1797991200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2026-12-22/ul-lsu",
-            "substreams": [
-              {
-                "id": 1034089,
-                "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-22/ul-lsu_540p",
-                "source_tag": "SD | SEC Network",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2026-12-22/ul-lsu_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34090,
-            "name": "Indiana State Sycamores at Kansas Jayhawks",
-            "tag": "College Basketball",
-            "source_tag": "HD | ESPN2",
-            "poster": "https://static.ppvservices.st/assets/thumb/878acf24f77666b0381cd857cf1a31dd-thumbnail.jpg",
-            "blurhash": "L16+SM4AM_{{=xOtxoR500{Tx]BY",
-            "colors": [
-              "#00669a",
-              "#0051ba"
-            ],
-            "uri_name": "cbb/2026-12-22/inst-ku",
-            "starts_at": 1797980400,
-            "ends_at": 1797991200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2026-12-22/inst-ku",
-            "substreams": [
-              {
-                "id": 1034090,
-                "name": "Indiana State Sycamores at Kansas Jayhawks",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-22/inst-ku_540p",
-                "source_tag": "SD | ESPN2",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2026-12-22/inst-ku_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34069,
-            "name": "Toronto Raptors vs. Washington Wizards",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/43896509fb8da0199ac9b558f69f334b-thumbnail.jpg",
-            "blurhash": "L5IoS4_3Zh0L$*Sgj[sA000el8~V",
-            "colors": [
-              "#d91244",
-              "#e31837"
-            ],
-            "uri_name": "nba/2026-12-22/tor-wsh",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-22/tor-wsh",
-            "substreams": [
-              {
-                "id": 1034069,
-                "name": "Toronto Raptors vs. Washington Wizards",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-22/tor-wsh_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-22/tor-wsh_540p"
-              },
-              {
-                "id": 34071,
-                "name": "Toronto Raptors vs. Washington Wizards",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-22/tor-wsh/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-22/tor-wsh/away"
-              },
-              {
-                "id": 1034071,
-                "name": "Toronto Raptors vs. Washington Wizards",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-22/tor-wsh/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-22/tor-wsh/away_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34074,
-            "name": "Detroit Pistons vs. Oklahoma City Thunder",
-            "tag": "NBA",
-            "source_tag": "HD | NBC",
-            "poster": "https://static.ppvservices.st/assets/thumb/e969f44d83257caa0ea9ea31b4476e14-thumbnail.jpg",
-            "blurhash": "L997xQ_}NH6Qofayj[j@0073xZ=K",
-            "colors": [
-              "#1d428a",
-              "#007ac1"
-            ],
-            "uri_name": "nba/2026-12-22/det-okc",
-            "starts_at": 1797987600,
-            "ends_at": 1797998400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-22/det-okc",
-            "substreams": [
-              {
-                "id": 1034074,
-                "name": "Detroit Pistons vs. Oklahoma City Thunder",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-22/det-okc_540p",
-                "source_tag": "SD | NBC",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-22/det-okc_540p"
-              },
-              {
-                "id": 34076,
-                "name": "Detroit Pistons vs. Oklahoma City Thunder",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-22/det-okc/home",
-                "source_tag": "HD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-22/det-okc/home"
-              },
-              {
-                "id": 1034076,
-                "name": "Detroit Pistons vs. Oklahoma City Thunder",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-22/det-okc/home_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-22/det-okc/home_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34092,
             "name": "La Salle Explorers at BYU Cougars",
             "tag": "College Basketball",
@@ -1189,7 +922,7 @@
                 "iframe": "https://streamer.st/embed/cbb/2026-12-22/wmu-usc_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "14",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1240,7 +973,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-22/dal-gs/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "4197",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1510,7 +1243,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-23/por-bos/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1561,7 +1294,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-23/sa-bkn/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1933,7 +1666,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-23/ind-phx/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1984,7 +1717,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-23/den-lal/home_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2086,7 +1819,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-23/gs-lac/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2162,7 +1895,7 @@
                 "iframe": "https://streamer.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "56",
+            "viewers": "7",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2195,7 +1928,7 @@
                 "iframe": "https://streamer.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "6",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2235,7 +1968,7 @@
                 "iframe": "https://streamer.st/embed/sky-sports-darts-33944_540p"
               }
             ],
-            "viewers": "381",
+            "viewers": "87",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2246,105 +1979,6 @@
         "id": 34,
         "always_live": false,
         "streams": [
-          {
-            "id": 34160,
-            "name": "Barnet vs. Leicester City",
-            "tag": "EFL Trophy",
-            "source_tag": "HD | Sky Sports+",
-            "poster": "https://static.ppvservices.st/assets/thumb/afd0eaf8cf254369b13f586b7f2b6ed8-thumbnail.jpg",
-            "blurhash": "LXFNrz}3w5t6ofoLfQay0dOakUNL",
-            "colors": [
-              "#fd7b01",
-              "#0202f8"
-            ],
-            "uri_name": "efl-trophy/2026-12-22/bar-lei",
-            "starts_at": 1797966000,
-            "ends_at": 1797975000,
-            "always_live": 0,
-            "locale": "en-gb",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/efl-trophy/2026-12-22/bar-lei",
-            "substreams": [
-              {
-                "id": 1034160,
-                "name": "Barnet vs. Leicester City",
-                "tag": "EFL Trophy",
-                "uri_name": "efl-trophy/2026-12-22/bar-lei_540p",
-                "source_tag": "SD | Sky Sports+",
-                "locale": "en-gb",
-                "iframe": "https://streamer.st/embed/efl-trophy/2026-12-22/bar-lei_540p"
-              }
-            ],
-            "viewers": "9",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34159,
-            "name": "Mansfield Town vs. Leyton Orient",
-            "tag": "EFL League One",
-            "source_tag": "HD | Sky Sports",
-            "poster": "https://static.ppvservices.st/assets/thumb/67c621ad2cc73e27acd315ac15342c25-thumbnail.jpg",
-            "blurhash": "LPIywO?;t0r=oLj[j?jZ0LMzSjR:",
-            "colors": [
-              "#fecd33",
-              "#c8142f"
-            ],
-            "uri_name": "efl-league-one/2026-12-22/mnf-ley",
-            "starts_at": 1797968700,
-            "ends_at": 1797977700,
-            "always_live": 0,
-            "locale": "en-gb",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/efl-league-one/2026-12-22/mnf-ley",
-            "substreams": [
-              {
-                "id": 1034159,
-                "name": "Mansfield Town vs. Leyton Orient",
-                "tag": "EFL League One",
-                "uri_name": "efl-league-one/2026-12-22/mnf-ley_540p",
-                "source_tag": "SD | Sky Sports",
-                "locale": "en-gb",
-                "iframe": "https://streamer.st/embed/efl-league-one/2026-12-22/mnf-ley_540p"
-              }
-            ],
-            "viewers": "3",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34158,
-            "name": "Inter Milan vs. Lazio",
-            "tag": "Italian Supercoppa",
-            "source_tag": "HD | Paramount+",
-            "poster": "https://static.ppvservices.st/assets/thumb/0b090d9553b249f57018635922402f5e-thumbnail.jpg",
-            "blurhash": "L4A-xL00B:9rtQWYaKjY00UH^P?d",
-            "colors": [
-              "#0a2540",
-              "#86cde9"
-            ],
-            "uri_name": "italian-supercoppa/2026-12-22/int-laz",
-            "starts_at": 1797969600,
-            "ends_at": 1797978600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/italian-supercoppa/2026-12-22/int-laz",
-            "substreams": [
-              {
-                "id": 1034158,
-                "name": "Inter Milan vs. Lazio",
-                "tag": "Italian Supercoppa",
-                "uri_name": "italian-supercoppa/2026-12-22/int-laz_540p",
-                "source_tag": "SD | Paramount+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/italian-supercoppa/2026-12-22/int-laz_540p"
-              }
-            ],
-            "viewers": "5",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 34094,
             "name": "Aston Villa vs. Leeds United",
@@ -2716,303 +2350,6 @@
             "m3u8_status": "not_found"
           },
           {
-            "id": 34114,
-            "name": "St. Louis Blues vs. Tampa Bay Lightning",
-            "tag": "NHL",
-            "source_tag": "HD | TNT",
-            "poster": "https://static.ppvservices.st/assets/thumb/b47d75afacb3fbf82a2f5792a4249ae4-thumbnail.jpg",
-            "blurhash": "L769LtBtM~-oofjsj[WC00-ixsE1",
-            "colors": [
-              "#0070b9",
-              "#003e7e"
-            ],
-            "uri_name": "nhl/2026-12-22/stl-tb",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/stl-tb",
-            "substreams": [
-              {
-                "id": 1034114,
-                "name": "St. Louis Blues vs. Tampa Bay Lightning",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/stl-tb_540p",
-                "source_tag": "SD | TNT",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/stl-tb_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34115,
-            "name": "Boston Bruins vs. New York Islanders",
-            "tag": "NHL",
-            "source_tag": "HD | MSGSN",
-            "poster": "https://static.ppvservices.st/assets/thumb/06c4d235676f85b8ce81382626506f2b-thumbnail.jpg",
-            "blurhash": "L3A0wY{@9gD@tSaKayoz009n?G%e",
-            "colors": [
-              "#231f20",
-              "#00529b"
-            ],
-            "uri_name": "nhl/2026-12-22/bos-nyi",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/bos-nyi",
-            "substreams": [
-              {
-                "id": 1034115,
-                "name": "Boston Bruins vs. New York Islanders",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/bos-nyi_540p",
-                "source_tag": "SD | MSGSN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/bos-nyi_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34116,
-            "name": "New Jersey Devils vs. New York Rangers",
-            "tag": "NHL",
-            "source_tag": "HD | MSG",
-            "poster": "https://static.ppvservices.st/assets/thumb/5875df6b98ee23087856c78d2ded2db3-thumbnail.jpg",
-            "blurhash": "LUE1Ra{cwKbvjuj[jtay55K6XRWB",
-            "colors": [
-              "#e30b2b",
-              "#0056ae"
-            ],
-            "uri_name": "nhl/2026-12-22/nj-nyr",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/nj-nyr",
-            "substreams": [
-              {
-                "id": 1034116,
-                "name": "New Jersey Devils vs. New York Rangers",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/nj-nyr_540p",
-                "source_tag": "SD | MSG",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/nj-nyr_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34117,
-            "name": "Buffalo Sabres vs. Pittsburgh Penguins",
-            "tag": "NHL",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/c00680c832d18b63c5caada9140bafc2-thumbnail.jpg",
-            "blurhash": "LB7BNEk]NLoHt7offQaf00jCxtR.",
-            "colors": [
-              "#00468b",
-              "#000000"
-            ],
-            "uri_name": "nhl/2026-12-22/buf-pit",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/buf-pit",
-            "substreams": [
-              {
-                "id": 1034117,
-                "name": "Buffalo Sabres vs. Pittsburgh Penguins",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/buf-pit_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/buf-pit_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34118,
-            "name": "Montreal Canadiens vs. Columbus Blue Jackets",
-            "tag": "NHL",
-            "source_tag": "HD | CBJNHL",
-            "poster": "https://static.ppvservices.st/assets/thumb/28fdbf1aeb867ad8265000c87f389787-thumbnail.jpg",
-            "blurhash": "LNB_V-|srrWBj[jtfQa|56J8kWX8",
-            "colors": [
-              "#c41230",
-              "#002d62"
-            ],
-            "uri_name": "nhl/2026-12-22/mtl-cbj",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/mtl-cbj",
-            "substreams": [
-              {
-                "id": 1034118,
-                "name": "Montreal Canadiens vs. Columbus Blue Jackets",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/mtl-cbj_540p",
-                "source_tag": "SD | CBJNHL",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/mtl-cbj_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34119,
-            "name": "Toronto Maple Leafs vs. Detroit Red Wings",
-            "tag": "NHL",
-            "source_tag": "HD | DSN",
-            "poster": "https://static.ppvservices.st/assets/thumb/23ea6679c3d0507dbf847ecf0e338417-thumbnail.jpg",
-            "blurhash": "LCEAvf3?+cm,jaWVj[j[00:jTIx[",
-            "colors": [
-              "#003e7e",
-              "#e30526"
-            ],
-            "uri_name": "nhl/2026-12-22/tor-det",
-            "starts_at": 1797984000,
-            "ends_at": 1797994800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/tor-det",
-            "substreams": [
-              {
-                "id": 1034119,
-                "name": "Toronto Maple Leafs vs. Detroit Red Wings",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/tor-det_540p",
-                "source_tag": "SD | DSN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/tor-det_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34120,
-            "name": "Winnipeg Jets vs. Nashville Predators",
-            "tag": "NHL",
-            "source_tag": "HD | Scripps Sports",
-            "poster": "https://static.ppvservices.st/assets/thumb/6b4ad8a1d1cfcf8b1854a7ff96edf53c-thumbnail.jpg",
-            "blurhash": "L8E_sp0H}SnMofa#jsaz00}jJ:-o",
-            "colors": [
-              "#002d62",
-              "#fdba31"
-            ],
-            "uri_name": "nhl/2026-12-22/wpg-nsh",
-            "starts_at": 1797987600,
-            "ends_at": 1797998400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/wpg-nsh",
-            "substreams": [
-              {
-                "id": 1034120,
-                "name": "Winnipeg Jets vs. Nashville Predators",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/wpg-nsh_540p",
-                "source_tag": "SD | Scripps Sports",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/wpg-nsh_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34121,
-            "name": "Calgary Flames vs. Dallas Stars",
-            "tag": "NHL",
-            "source_tag": "HD | Prime Video (Local)",
-            "poster": "https://static.ppvservices.st/assets/thumb/8b694c0b7edf906f02b9d783bd8badfa-thumbnail.jpg",
-            "blurhash": "LYDkSt{Ns9OXj@jtfQa|5RKNbbn$",
-            "colors": [
-              "#dd1a32",
-              "#20864c"
-            ],
-            "uri_name": "nhl/2026-12-22/cgy-dal",
-            "starts_at": 1797987600,
-            "ends_at": 1797998400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/cgy-dal",
-            "substreams": [
-              {
-                "id": 1034121,
-                "name": "Calgary Flames vs. Dallas Stars",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/cgy-dal_540p",
-                "source_tag": "SD | Prime Video (Local)",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/cgy-dal_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34122,
-            "name": "Los Angeles Kings vs. Minnesota Wild",
-            "tag": "NHL",
-            "source_tag": "HD | Disney+",
-            "poster": "https://static.ppvservices.st/assets/thumb/c4d17f9222890136cf85c4319fbb6ed5-thumbnail.jpg",
-            "blurhash": "L15OpOvE00MIxaW=aye.00Mu~qyY",
-            "colors": [
-              "#121212",
-              "#124734"
-            ],
-            "uri_name": "nhl/2026-12-22/la-min",
-            "starts_at": 1797987600,
-            "ends_at": 1797998400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-22/la-min",
-            "substreams": [
-              {
-                "id": 1034122,
-                "name": "Los Angeles Kings vs. Minnesota Wild",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-22/la-min_540p",
-                "source_tag": "SD | Disney+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-22/la-min_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34123,
             "name": "Vegas Golden Knights vs. Anaheim Ducks",
             "tag": "NHL",
@@ -3041,7 +2378,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-22/vgk-ana_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "161",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3074,7 +2411,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-22/sj-sea_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "211",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3194,7 +2531,7 @@
                 "iframe": "https://streamer.st/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "8",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3205,39 +2542,6 @@
         "id": 38,
         "always_live": false,
         "streams": [
-          {
-            "id": 34104,
-            "name": "WWE NXT",
-            "tag": "Wrestling",
-            "source_tag": "HD | CW on ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
-            "blurhash": "LLGSDh4n00RjD%~qof4nD%%MWBj[",
-            "colors": [
-              "#030303",
-              "#040404"
-            ],
-            "uri_name": "wwe/2026-12-22",
-            "starts_at": 1797987600,
-            "ends_at": 1797998400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Wrestling",
-            "iframe": "https://streamer.st/embed/wwe/2026-12-22",
-            "substreams": [
-              {
-                "id": 1034104,
-                "name": "WWE NXT",
-                "tag": "Wrestling",
-                "uri_name": "wwe/2026-12-22_540p",
-                "source_tag": "SD | CW on ESPN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/wwe/2026-12-22_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 34105,
             "name": "AEW Wednesday Night Dynamite",
@@ -3406,7 +2710,7 @@
                 "iframe": "https://streamer.st/embed/247-south-park_540p"
               }
             ],
-            "viewers": "9",
+            "viewers": "12",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3472,7 +2776,7 @@
                 "iframe": "https://streamer.st/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "15",
+            "viewers": "36",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3538,7 +2842,7 @@
                 "iframe": "https://streamer.st/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "4",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3594,7 +2898,7 @@
                 "iframe": "https://streamer.st/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3627,7 +2931,7 @@
                 "iframe": "https://streamer.st/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3636,11 +2940,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-22T18:45:01.936884+00:00",
+    "extracted_at": "2026-12-23T04:37:41.918492+00:00",
     "source_file": "events.json",
-    "total_streams": 95,
+    "total_streams": 75,
     "found": 0,
-    "not_found": 95,
+    "not_found": 75,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
