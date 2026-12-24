@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-24T04:40:15.563564+00:00",
+    "fetched_at": "2026-12-24T13:07:51.178403+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1798087220,
+    "timestamp": 1798117680,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.055136919021606445,
+    "performance": 0.0504758358001709,
     "streams": [
       {
         "category": "American Football",
@@ -44,7 +44,7 @@
                 "iframe": "https://streamer.st/embed/nfl-network_540p"
               }
             ],
-            "viewers": "7"
+            "viewers": "5"
           },
           {
             "id": 34059,
@@ -766,231 +766,228 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34146,
-            "name": "Indiana Pacers vs. Phoenix Suns",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/d43dd75ae7c3ac2012b39a488742d0c1-thumbnail.jpg",
-            "blurhash": "L28WaY3@Dkdc-St3n%It00{B.7lR",
-            "colors": [
-              "#0c2340",
-              "#29127a"
-            ],
-            "uri_name": "nba/2026-12-23/ind-phx",
-            "starts_at": 1798077600,
-            "ends_at": 1798088400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-23/ind-phx",
-            "substreams": [
-              {
-                "id": 1034146,
-                "name": "Indiana Pacers vs. Phoenix Suns",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/ind-phx_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/ind-phx_540p"
-              },
-              {
-                "id": 34147,
-                "name": "Indiana Pacers vs. Phoenix Suns",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/ind-phx/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/ind-phx/away"
-              },
-              {
-                "id": 1034147,
-                "name": "Indiana Pacers vs. Phoenix Suns",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/ind-phx/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/ind-phx/away_540p"
-              }
-            ],
-            "viewers": "105"
-          },
-          {
-            "id": 34148,
-            "name": "Denver Nuggets vs. Los Angeles Lakers",
-            "tag": "NBA",
-            "source_tag": "HD | Prime Video",
-            "poster": "https://static.ppvservices.st/assets/thumb/6ff128dc73ca4ad510ddebd135492470-thumbnail.jpg",
-            "blurhash": "L39j1b5fMzXBs:s,j[R+00-tx@RQ",
-            "colors": [
-              "#0e2240",
-              "#552583"
-            ],
-            "uri_name": "nba/2026-12-23/den-lal",
-            "starts_at": 1798081200,
-            "ends_at": 1798092000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-23/den-lal",
-            "substreams": [
-              {
-                "id": 1034148,
-                "name": "Denver Nuggets vs. Los Angeles Lakers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/den-lal_540p",
-                "source_tag": "SD | Prime Video",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/den-lal_540p"
-              },
-              {
-                "id": 34149,
-                "name": "Denver Nuggets vs. Los Angeles Lakers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/den-lal/home",
-                "source_tag": "HD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/den-lal/home"
-              },
-              {
-                "id": 1034149,
-                "name": "Denver Nuggets vs. Los Angeles Lakers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/den-lal/home_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/den-lal/home_540p"
-              }
-            ],
-            "viewers": "4696"
-          },
-          {
-            "id": 34150,
-            "name": "Dallas Mavericks vs. Sacramento Kings",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/a3a1455d062413c7b2ba24823f283f09-thumbnail.jpg",
-            "blurhash": "L497r83Fsm~XajX5j[ah00=ybb9E",
-            "colors": [
-              "#0064b1",
-              "#5a2d81"
-            ],
-            "uri_name": "nba/2026-12-23/dal-sac",
-            "starts_at": 1798081200,
-            "ends_at": 1798092000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-23/dal-sac",
-            "substreams": [
-              {
-                "id": 1034150,
-                "name": "Dallas Mavericks vs. Sacramento Kings",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/dal-sac_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/dal-sac_540p"
-              },
-              {
-                "id": 34151,
-                "name": "Dallas Mavericks vs. Sacramento Kings",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/dal-sac/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/dal-sac/away"
-              },
-              {
-                "id": 1034151,
-                "name": "Dallas Mavericks vs. Sacramento Kings",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/dal-sac/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/dal-sac/away_540p"
-              }
-            ],
-            "viewers": "941"
-          },
-          {
-            "id": 34152,
-            "name": "Golden State Warriors vs. LA Clippers",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/c6462fe3cdc4e3d5042c9d848f261423-thumbnail.jpg",
-            "blurhash": "LQEU_T}j$y%2a}azjtj@4.XTS5Ip",
-            "colors": [
-              "#fdb927",
-              "#12173f"
-            ],
-            "uri_name": "nba/2026-12-23/gs-lac",
-            "starts_at": 1798083000,
-            "ends_at": 1798093800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-23/gs-lac",
-            "substreams": [
-              {
-                "id": 1034152,
-                "name": "Golden State Warriors vs. LA Clippers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/gs-lac_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/gs-lac_540p"
-              },
-              {
-                "id": 34153,
-                "name": "Golden State Warriors vs. LA Clippers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/gs-lac/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/gs-lac/away"
-              },
-              {
-                "id": 1034153,
-                "name": "Golden State Warriors vs. LA Clippers",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-23/gs-lac/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-23/gs-lac/away_540p"
-              }
-            ],
-            "viewers": "1432"
-          },
-          {
-            "id": 34161,
-            "name": "Adelaide 36ers vs. Perth Wildcats",
+            "id": 34179,
+            "name": "Sydney Kings vs. Illawarra Hawks",
             "tag": "NBL",
             "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/3acd432d7a6819c5ce4ea3af02c557d8-thumbnail.jpg",
-            "blurhash": "L3IdRe7|:Q{fOrKOf6wJ00:+CQB.",
+            "poster": "https://static.ppvservices.st/assets/thumb/cb19316fbaa3626b5e3b5aec76eb0fb6-thumbnail.jpg",
+            "blurhash": "L5Dje_1-rHoha$WXazoJ00]*tj+?",
             "colors": [
-              "#ed302e",
-              "#ec1c23"
+              "#552583",
+              "#ce202f"
             ],
-            "uri_name": "nbl/2026-12-24/adl-per",
-            "starts_at": 1798099200,
-            "ends_at": 1798110000,
+            "uri_name": "nbl/2026-12-25/syd-hwk",
+            "starts_at": 1798187400,
+            "ends_at": 1798198200,
             "always_live": 0,
             "locale": "en",
             "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nbl/2026-12-24/adl-per",
+            "iframe": "https://streamer.st/embed/nbl/2026-12-25/syd-hwk",
             "substreams": [
               {
-                "id": 1034161,
-                "name": "Adelaide 36ers vs. Perth Wildcats",
+                "id": 1034179,
+                "name": "Sydney Kings vs. Illawarra Hawks",
                 "tag": "NBL",
-                "uri_name": "nbl/2026-12-24/adl-per_540p",
+                "uri_name": "nbl/2026-12-25/syd-hwk_540p",
                 "source_tag": "SD | ESPN",
                 "locale": "en",
-                "iframe": "https://streamer.st/embed/nbl/2026-12-24/adl-per_540p"
+                "iframe": "https://streamer.st/embed/nbl/2026-12-25/syd-hwk_540p"
               }
             ],
             "viewers": "0"
+          },
+          {
+            "id": 34174,
+            "name": "San Antonio Spurs vs. New York Knicks",
+            "tag": "NBA",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/3568f986a2da585dc2bfca033f8a1804-thumbnail.jpg",
+            "blurhash": "L36t%w00EA}sxaR*ayjZ00}^%K1O",
+            "colors": [
+              "#000000",
+              "#1d428a"
+            ],
+            "uri_name": "nba/2026-12-25/sa-ny",
+            "starts_at": 1798218000,
+            "ends_at": 1798228800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2026-12-25/sa-ny",
+            "substreams": [
+              {
+                "id": 1034174,
+                "name": "San Antonio Spurs vs. New York Knicks",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-25/sa-ny_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2026-12-25/sa-ny_540p"
+              }
+            ],
+            "viewers": "1"
+          },
+          {
+            "id": 34175,
+            "name": "Miami Heat vs. Boston Celtics",
+            "tag": "NBA",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/b3514e0d70758e30c2b8a6817c2c7bf7-thumbnail.jpg",
+            "blurhash": "LAATQ5_Rskt,kCoffkWB00T^kDIU",
+            "colors": [
+              "#98002e",
+              "#008348"
+            ],
+            "uri_name": "nba/2026-12-25/mia-bos",
+            "starts_at": 1798227000,
+            "ends_at": 1798237800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2026-12-25/mia-bos",
+            "substreams": [
+              {
+                "id": 1034175,
+                "name": "Miami Heat vs. Boston Celtics",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-25/mia-bos_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2026-12-25/mia-bos_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 34176,
+            "name": "Philadelphia 76ers vs. Los Angeles Lakers",
+            "tag": "NBA",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/03f78f159e7bc1dcc0c99ea8b19e9719-thumbnail.jpg",
+            "blurhash": "L29s*_3rD5Hq57ELtR-:00-L.RyG",
+            "colors": [
+              "#1d428a",
+              "#552583"
+            ],
+            "uri_name": "nba/2026-12-25/phi-lal",
+            "starts_at": 1798236000,
+            "ends_at": 1798246800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2026-12-25/phi-lal",
+            "substreams": [
+              {
+                "id": 1034176,
+                "name": "Philadelphia 76ers vs. Los Angeles Lakers",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-25/phi-lal_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2026-12-25/phi-lal_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 34177,
+            "name": "Oklahoma City Thunder vs. Minnesota Timberwolves",
+            "tag": "NBA",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/56a3600b6ad7b8a0a77dc000beea72ad-thumbnail.jpg",
+            "blurhash": "L67oeyA5Rm-;t7jZfkbH00%It6Md",
+            "colors": [
+              "#007ac1",
+              "#266092"
+            ],
+            "uri_name": "nba/2026-12-25/okc-min",
+            "starts_at": 1798246800,
+            "ends_at": 1798257600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2026-12-25/okc-min",
+            "substreams": [
+              {
+                "id": 1034177,
+                "name": "Oklahoma City Thunder vs. Minnesota Timberwolves",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-25/okc-min_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2026-12-25/okc-min_540p"
+              }
+            ],
+            "viewers": "0"
+          },
+          {
+            "id": 34178,
+            "name": "Denver Nuggets vs. Golden State Warriors",
+            "tag": "NBA",
+            "source_tag": "HD | ABC",
+            "poster": "https://static.ppvservices.st/assets/thumb/b76f52a95342bf4ddcc2b32a1e3246f2-thumbnail.jpg",
+            "blurhash": "L7EBsQ05]}5ZbIocj[R-00%2OY}*",
+            "colors": [
+              "#0e2240",
+              "#fdb927"
+            ],
+            "uri_name": "nba/2026-12-25/den-gs",
+            "starts_at": 1798255800,
+            "ends_at": 1798266600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2026-12-25/den-gs",
+            "substreams": [
+              {
+                "id": 1034178,
+                "name": "Denver Nuggets vs. Golden State Warriors",
+                "tag": "NBA",
+                "uri_name": "nba/2026-12-25/den-gs_540p",
+                "source_tag": "SD | ABC",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2026-12-25/den-gs_540p"
+              }
+            ],
+            "viewers": "0"
+          }
+        ]
+      },
+      {
+        "category": "Combat Sports",
+        "id": 33,
+        "always_live": false,
+        "streams": [
+          {
+            "id": 34180,
+            "name": "Jake Paul vs. Doumbe",
+            "tag": "Boxing",
+            "source_tag": "HD | DAZN",
+            "poster": "https://static.ppvservices.st/assets/thumb/64ee6b7317b16f383a151950d538071f-thumbnail.jpg",
+            "blurhash": "LFJb5B^*00Nxp_%MKjM|.Tt8xst7",
+            "colors": [
+              "#4e757c",
+              "#8daaae"
+            ],
+            "uri_name": "jake-paul-vs-doumbe-34180",
+            "starts_at": 1798138800,
+            "ends_at": 1798160400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Combat Sports",
+            "iframe": "https://streamer.st/embed/jake-paul-vs-doumbe-34180",
+            "substreams": [
+              {
+                "id": 1034180,
+                "name": "Jake Paul vs. Doumbe",
+                "tag": "Boxing",
+                "uri_name": "jake-paul-vs-doumbe-34180_540p",
+                "source_tag": "SD | DAZN",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/jake-paul-vs-doumbe-34180_540p"
+              }
+            ],
+            "viewers": "20"
           }
         ]
       },
@@ -1064,7 +1061,7 @@
                 "iframe": "https://streamer.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "10"
+            "viewers": "35"
           },
           {
             "id": 27496,
@@ -1095,7 +1092,7 @@
                 "iframe": "https://streamer.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "6"
+            "viewers": "4"
           }
         ]
       },
@@ -1705,7 +1702,7 @@
                 "iframe": "https://streamer.st/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "3"
+            "viewers": "0"
           }
         ]
       },
@@ -1819,7 +1816,7 @@
                 "iframe": "https://streamer.st/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "5"
+            "viewers": "2"
           }
         ]
       },
@@ -1957,7 +1954,7 @@
                 "iframe": "https://streamer.st/embed/247-south-park_540p"
               }
             ],
-            "viewers": "7"
+            "viewers": "11"
           },
           {
             "id": 3663,
@@ -2019,7 +2016,7 @@
                 "iframe": "https://streamer.st/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "21"
+            "viewers": "20"
           },
           {
             "id": 5191,
@@ -2050,7 +2047,7 @@
                 "iframe": "https://streamer.st/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "1"
+            "viewers": "2"
           },
           {
             "id": 16623,
@@ -2081,7 +2078,7 @@
                 "iframe": "https://streamer.st/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "2"
+            "viewers": "1"
           },
           {
             "id": 17270,
@@ -2133,7 +2130,7 @@
                 "iframe": "https://streamer.st/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "5"
+            "viewers": "2"
           },
           {
             "id": 31730,
