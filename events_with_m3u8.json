@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-26T21:18:59.124391+00:00",
+    "fetched_at": "2026-12-27T03:58:45.336254+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1798319940,
+    "timestamp": 1798343930,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.06019186973571777,
+    "performance": 0.09866809844970703,
     "streams": [
       {
         "category": "American Football",
@@ -44,40 +44,7 @@
                 "iframe": "https://streamer.st/embed/nfl-network_540p"
               }
             ],
-            "viewers": "59",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34067,
-            "name": "Cincinnati Bengals at Indianapolis Colts",
-            "tag": "NFL",
-            "source_tag": "HD | NFL Network",
-            "poster": "https://static.ppvservices.st/assets/thumb/0babe233c8536c70803062833677435e-thumbnail.jpg",
-            "blurhash": "LfEmzt}9wJS4a|a|jtjt9tJAbbj[",
-            "colors": [
-              "#fb4f14",
-              "#002c5f"
-            ],
-            "uri_name": "nfl/2026-12-26/cin-ind",
-            "starts_at": 1798320600,
-            "ends_at": 1798335000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://streamer.st/embed/nfl/2026-12-26/cin-ind",
-            "substreams": [
-              {
-                "id": 1034067,
-                "name": "Cincinnati Bengals at Indianapolis Colts",
-                "tag": "NFL",
-                "uri_name": "nfl/2026-12-26/cin-ind_540p",
-                "source_tag": "SD | NFL Network",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nfl/2026-12-26/cin-ind_540p"
-              }
-            ],
-            "viewers": "540",
+            "viewers": "30",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -110,7 +77,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2026-12-26/wsh-min_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "9330",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -143,7 +110,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2026-12-27/tb-atl_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -242,7 +209,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2026-12-27/ne-nyj_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -374,7 +341,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2026-12-27/sf-kc_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -407,7 +374,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2026-12-27/jax-dal_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -440,7 +407,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2026-12-28/duke-ariz_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -575,7 +542,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2026-12-30/lou-aub/skycast_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -678,210 +645,6 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34183,
-            "name": "Charlotte Hornets vs. Atlanta Hawks",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg",
-            "blurhash": "LDDl4?3E#n^*s:j[jta|00}YbvD%",
-            "colors": [
-              "#008ca8",
-              "#c8102e"
-            ],
-            "uri_name": "nba/2026-12-26/cha-atl",
-            "starts_at": 1798317000,
-            "ends_at": 1798327800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-26/cha-atl",
-            "substreams": [
-              {
-                "id": 1034183,
-                "name": "Charlotte Hornets vs. Atlanta Hawks",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/cha-atl_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/cha-atl_540p"
-              },
-              {
-                "id": 34184,
-                "name": "Charlotte Hornets vs. Atlanta Hawks",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/cha-atl/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/cha-atl/away"
-              },
-              {
-                "id": 1034184,
-                "name": "Charlotte Hornets vs. Atlanta Hawks",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/cha-atl/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/cha-atl/away_540p"
-              }
-            ],
-            "viewers": "1537",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34185,
-            "name": "Indiana Pacers vs. Utah Jazz",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg",
-            "blurhash": "L58WzRAPD,S-%1e-ozNH00tD-.wE",
-            "colors": [
-              "#0c2340",
-              "#4e008e"
-            ],
-            "uri_name": "nba/2026-12-26/ind-utah",
-            "starts_at": 1798322400,
-            "ends_at": 1798333200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-26/ind-utah",
-            "substreams": [
-              {
-                "id": 1034185,
-                "name": "Indiana Pacers vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/ind-utah_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/ind-utah_540p"
-              },
-              {
-                "id": 34186,
-                "name": "Indiana Pacers vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/ind-utah/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/ind-utah/away"
-              },
-              {
-                "id": 1034186,
-                "name": "Indiana Pacers vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/ind-utah/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/ind-utah/away_540p"
-              }
-            ],
-            "viewers": "1",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34187,
-            "name": "New Orleans Pelicans vs. Brooklyn Nets",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg",
-            "blurhash": "L984lI01M{~qofayj[j[00_3xu4n",
-            "colors": [
-              "#0a2240",
-              "#000000"
-            ],
-            "uri_name": "nba/2026-12-26/no-bkn",
-            "starts_at": 1798326000,
-            "ends_at": 1798336800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-26/no-bkn",
-            "substreams": [
-              {
-                "id": 1034187,
-                "name": "New Orleans Pelicans vs. Brooklyn Nets",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/no-bkn_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/no-bkn_540p"
-              },
-              {
-                "id": 34188,
-                "name": "New Orleans Pelicans vs. Brooklyn Nets",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/no-bkn/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/no-bkn/away"
-              },
-              {
-                "id": 1034188,
-                "name": "New Orleans Pelicans vs. Brooklyn Nets",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/no-bkn/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/no-bkn/away_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34189,
-            "name": "Toronto Raptors vs. Orlando Magic",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg",
-            "blurhash": "LYDuJ:}7wMMyj[j[fQay4-I=X7tR",
-            "colors": [
-              "#d91244",
-              "#0150b5"
-            ],
-            "uri_name": "nba/2026-12-26/tor-orl",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-26/tor-orl",
-            "substreams": [
-              {
-                "id": 1034189,
-                "name": "Toronto Raptors vs. Orlando Magic",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/tor-orl_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/tor-orl_540p"
-              },
-              {
-                "id": 34190,
-                "name": "Toronto Raptors vs. Orlando Magic",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/tor-orl/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/tor-orl/away"
-              },
-              {
-                "id": 1034190,
-                "name": "Toronto Raptors vs. Orlando Magic",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-26/tor-orl/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-26/tor-orl/away_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34191,
             "name": "Detroit Pistons vs. Chicago Bulls",
             "tag": "NBA",
@@ -928,7 +691,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-26/det-chi/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "177",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -997,7 +760,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-26/phx-dal/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "301",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1048,7 +811,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-26/mem-lac/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1105",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1081,7 +844,7 @@
                 "iframe": "https://streamer.st/embed/nbl/2026-12-27/hwk-nzl_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1471,7 +1234,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-27/por-det/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1820,7 +1583,7 @@
                 "iframe": "https://streamer.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "35",
+            "viewers": "353",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1853,7 +1616,7 @@
                 "iframe": "https://streamer.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "8",
+            "viewers": "14",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2070,39 +1833,6 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34100,
-            "name": "Newcastle United vs. Manchester City",
-            "tag": "Premier League",
-            "source_tag": "HD | Sky Sports Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/5b6b193c22e5a5f422d5c6d64354f46d-thumbnail.jpg",
-            "blurhash": "L79kdc00Sz^+jFaLaykC00_NxY9t",
-            "colors": [
-              "#0033a0",
-              "#6cabdd"
-            ],
-            "uri_name": "pl/2026-12-26/new-mci",
-            "starts_at": 1798315200,
-            "ends_at": 1798324200,
-            "always_live": 0,
-            "locale": "en-gb",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-26/new-mci",
-            "substreams": [
-              {
-                "id": 1034100,
-                "name": "Newcastle United vs. Manchester City",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-26/new-mci_540p",
-                "source_tag": "SD | Sky Sports Premier League",
-                "locale": "en-gb",
-                "iframe": "https://streamer.st/embed/pl/2026-12-26/new-mci_540p"
-              }
-            ],
-            "viewers": "10157",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34101,
             "name": "Coventry City vs. Chelsea",
             "tag": "Premier League",
@@ -2237,238 +1967,7 @@
                 "iframe": "https://streamer.st/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "110",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34201,
-            "name": "Tampa Bay Lightning vs. Florida Panthers",
-            "tag": "NHL",
-            "source_tag": "HD | Scripps Sports",
-            "poster": "https://static.ppvservices.st/assets/thumb/645ee456ed6ec65dcadd792b6662579c-thumbnail.jpg",
-            "blurhash": "LADai$3s+cMxofWVayay00+GTJ-V",
-            "colors": [
-              "#003e7e",
-              "#e51937"
-            ],
-            "uri_name": "nhl/2026-12-26/tb-fla",
-            "starts_at": 1798326000,
-            "ends_at": 1798336800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/tb-fla",
-            "substreams": [
-              {
-                "id": 1034201,
-                "name": "Tampa Bay Lightning vs. Florida Panthers",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/tb-fla_540p",
-                "source_tag": "SD | Scripps Sports",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/tb-fla_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34202,
-            "name": "New York Islanders vs. Boston Bruins",
-            "tag": "NHL",
-            "source_tag": "HD | NESN",
-            "poster": "https://static.ppvservices.st/assets/thumb/e76f78b85351ae377cef281c5b761abd-thumbnail.jpg",
-            "blurhash": "LCA0wYOeRoxpogkCfQax00t0t6M|",
-            "colors": [
-              "#00529b",
-              "#231f20"
-            ],
-            "uri_name": "nhl/2026-12-26/nyi-bos",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/nyi-bos",
-            "substreams": [
-              {
-                "id": 1034202,
-                "name": "New York Islanders vs. Boston Bruins",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/nyi-bos_540p",
-                "source_tag": "SD | NESN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/nyi-bos_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34203,
-            "name": "New Jersey Devils vs. Buffalo Sabres",
-            "tag": "NHL",
-            "source_tag": "HD | MSGB",
-            "poster": "https://static.ppvservices.st/assets/thumb/29c5d81a092e985dd6693b070dc777b5-thumbnail.jpg",
-            "blurhash": "LVD*3e{xwJW=ofayfQj[5PJ.X8WV",
-            "colors": [
-              "#e30b2b",
-              "#00468b"
-            ],
-            "uri_name": "nhl/2026-12-26/nj-buf",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/nj-buf",
-            "substreams": [
-              {
-                "id": 1034203,
-                "name": "New Jersey Devils vs. Buffalo Sabres",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/nj-buf_540p",
-                "source_tag": "SD | MSGB",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/nj-buf_540p"
-              }
-            ],
-            "viewers": "2",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34204,
-            "name": "Toronto Maple Leafs vs. Montreal Canadiens",
-            "tag": "NHL",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/5b73497f45210a03be19160c04e05ddc-thumbnail.jpg",
-            "blurhash": "LACrB93?#9R5f6WVf6j[00z:b]%L",
-            "colors": [
-              "#003e7e",
-              "#c41230"
-            ],
-            "uri_name": "nhl/2026-12-26/tor-mtl",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/tor-mtl",
-            "substreams": [
-              {
-                "id": 1034204,
-                "name": "Toronto Maple Leafs vs. Montreal Canadiens",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/tor-mtl_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/tor-mtl_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34205,
-            "name": "Pittsburgh Penguins vs. Carolina Hurricanes",
-            "tag": "NHL",
-            "source_tag": "HD | CARNHL",
-            "poster": "https://static.ppvservices.st/assets/thumb/b8947fa093df6c2e19dd72e6c73b8e70-thumbnail.jpg",
-            "blurhash": "L7Dt6d2-@[rvs:kCfjWB00{+Kj$g",
-            "colors": [
-              "#000000",
-              "#e30426"
-            ],
-            "uri_name": "nhl/2026-12-26/pit-car",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/pit-car",
-            "substreams": [
-              {
-                "id": 1034205,
-                "name": "Pittsburgh Penguins vs. Carolina Hurricanes",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/pit-car_540p",
-                "source_tag": "SD | CARNHL",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/pit-car_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34206,
-            "name": "Detroit Red Wings vs. Nashville Predators",
-            "tag": "NHL",
-            "source_tag": "HD | Scripps Sports",
-            "poster": "https://static.ppvservices.st/assets/thumb/e62a3983b1c2393003bf31002fe4d597-thumbnail.jpg",
-            "blurhash": "L5J#=Y07%VTZs:jZjZay00q7JD$z",
-            "colors": [
-              "#e30526",
-              "#fdba31"
-            ],
-            "uri_name": "nhl/2026-12-26/det-nsh",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/det-nsh",
-            "substreams": [
-              {
-                "id": 1034206,
-                "name": "Detroit Red Wings vs. Nashville Predators",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/det-nsh_540p",
-                "source_tag": "SD | Scripps Sports",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/det-nsh_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34207,
-            "name": "Winnipeg Jets vs. Minnesota Wild",
-            "tag": "NHL",
-            "source_tag": "HD | MINNHL",
-            "poster": "https://static.ppvservices.st/assets/thumb/1bcfc515c8bd82aea4d5415c1806f282-thumbnail.jpg",
-            "blurhash": "L76kx8-tM{D$ofa}f6f600D$xu-;",
-            "colors": [
-              "#002d62",
-              "#124734"
-            ],
-            "uri_name": "nhl/2026-12-26/wpg-min",
-            "starts_at": 1798329600,
-            "ends_at": 1798340400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-26/wpg-min",
-            "substreams": [
-              {
-                "id": 1034207,
-                "name": "Winnipeg Jets vs. Minnesota Wild",
-                "tag": "NHL",
-                "uri_name": "nhl/2026-12-26/wpg-min_540p",
-                "source_tag": "SD | MINNHL",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-26/wpg-min_540p"
-              }
-            ],
-            "viewers": "0",
+            "viewers": "87",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2501,7 +2000,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-26/cbj-wsh_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "9",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2534,7 +2033,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-26/van-cgy_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "143",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2567,7 +2066,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-26/uta-la_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "41",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2600,7 +2099,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-26/vgk-sj_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "199",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2760,7 +2259,7 @@
                 "iframe": "https://streamer.st/embed/aew/2026-12-26_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "10",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2833,7 +2332,7 @@
                 "iframe": "https://streamer.st/embed/247-cows_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2866,7 +2365,7 @@
                 "iframe": "https://streamer.st/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "20",
+            "viewers": "19",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2899,7 +2398,7 @@
                 "iframe": "https://streamer.st/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2932,7 +2431,7 @@
                 "iframe": "https://streamer.st/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "6",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2988,7 +2487,7 @@
                 "iframe": "https://streamer.st/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3021,7 +2520,7 @@
                 "iframe": "https://streamer.st/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "5",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3030,11 +2529,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-26T21:22:39.693990+00:00",
+    "extracted_at": "2026-12-27T04:02:04.619830+00:00",
     "source_file": "events.json",
-    "total_streams": 75,
+    "total_streams": 62,
     "found": 0,
-    "not_found": 75,
+    "not_found": 62,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
