@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-30T13:34:37.141360+00:00",
+    "fetched_at": "2026-12-30T23:12:55.338183+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1798637680,
+    "timestamp": 1798672380,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.05473804473876953,
+    "performance": 0.058363914489746094,
     "streams": [
       {
         "category": "American Football",
@@ -44,58 +44,7 @@
                 "iframe": "https://streamer.st/embed/nfl-network_540p"
               }
             ],
-            "viewers": "5",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 33769,
-            "name": "Louisville Cardinals at Auburn Tigers",
-            "tag": "College Football",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/957e4a4440b3ac6e49b2c07baf3d14f8-thumbnail.jpg",
-            "blurhash": "LDDjuK{1#T=yjajaj[bG0LtkS}9]",
-            "colors": [
-              "#c9001f",
-              "#002b5c"
-            ],
-            "uri_name": "cfb/2026-12-30/lou-aub",
-            "starts_at": 1798648200,
-            "ends_at": 1798662600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://streamer.st/embed/cfb/2026-12-30/lou-aub",
-            "substreams": [
-              {
-                "id": 1033769,
-                "name": "Louisville Cardinals at Auburn Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-30/lou-aub_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-30/lou-aub_540p"
-              },
-              {
-                "id": 33770,
-                "name": "Louisville Cardinals at Auburn Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-30/lou-aub/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-30/lou-aub/skycast"
-              },
-              {
-                "id": 1033770,
-                "name": "Louisville Cardinals at Auburn Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-30/lou-aub/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-30/lou-aub/skycast_540p"
-              }
-            ],
-            "viewers": "0",
+            "viewers": "11",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -126,27 +75,9 @@
                 "source_tag": "SD | ESPN",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2026-12-30/psu-uk_540p"
-              },
-              {
-                "id": 33772,
-                "name": "Penn State Nittany Lions at Kentucky Wildcats",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-30/psu-uk/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-30/psu-uk/skycast"
-              },
-              {
-                "id": 1033772,
-                "name": "Penn State Nittany Lions at Kentucky Wildcats",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-30/psu-uk/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-30/psu-uk/skycast_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "744",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -179,7 +110,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2026-12-30/mia-utah_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "20",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -210,24 +141,6 @@
                 "source_tag": "SD | ESPN",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2026-12-31/fla-neb_540p"
-              },
-              {
-                "id": 34306,
-                "name": "Florida Gators at Nebraska Cornhuskers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-31/fla-neb/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-31/fla-neb/skycast"
-              },
-              {
-                "id": 1034306,
-                "name": "Florida Gators at Nebraska Cornhuskers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-31/fla-neb/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-31/fla-neb/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -294,24 +207,6 @@
                 "source_tag": "SD | ESPN",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2026-12-31/usc-miss_540p"
-              },
-              {
-                "id": 34312,
-                "name": "USC Trojans at Ole Miss Rebels",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-31/usc-miss/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-31/usc-miss/skycast"
-              },
-              {
-                "id": 1034312,
-                "name": "USC Trojans at Ole Miss Rebels",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-31/usc-miss/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-31/usc-miss/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -345,24 +240,6 @@
                 "source_tag": "SD | ESPN",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2026-12-31/bay-miz_540p"
-              },
-              {
-                "id": 34439,
-                "name": "Baylor Bears at Missouri Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-31/bay-miz/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-31/bay-miz/skycast"
-              },
-              {
-                "id": 1034439,
-                "name": "Baylor Bears at Missouri Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2026-12-31/bay-miz/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2026-12-31/bay-miz/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -462,24 +339,6 @@
                 "source_tag": "SD | ABC",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2027-01-01/byu-uga_540p"
-              },
-              {
-                "id": 34317,
-                "name": "BYU Cougars at Georgia Bulldogs",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-01/byu-uga/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-01/byu-uga/skycast"
-              },
-              {
-                "id": 1034317,
-                "name": "BYU Cougars at Georgia Bulldogs",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-01/byu-uga/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-01/byu-uga/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -513,27 +372,9 @@
                 "source_tag": "SD | ESPN",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake_540p"
-              },
-              {
-                "id": 34319,
-                "name": "Texas Longhorns at Wake Forest Demon Deacons",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-01/tex-wake/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake/skycast"
-              },
-              {
-                "id": 1034319,
-                "name": "Texas Longhorns at Wake Forest Demon Deacons",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-01/tex-wake/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake/skycast_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -564,24 +405,6 @@
                 "source_tag": "SD | ABC",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2027-01-02/ou-wis_540p"
-              },
-              {
-                "id": 34321,
-                "name": "Oklahoma Sooners at Wisconsin Badgers",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-02/ou-wis/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-02/ou-wis/skycast"
-              },
-              {
-                "id": 1034321,
-                "name": "Oklahoma Sooners at Wisconsin Badgers",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-02/ou-wis/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-02/ou-wis/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -615,24 +438,6 @@
                 "source_tag": "SD | ABC",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2027-01-02/mem-lt_540p"
-              },
-              {
-                "id": 34441,
-                "name": "Memphis Tigers at Louisiana Tech Bulldogs",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-02/mem-lt/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-02/mem-lt/skycast"
-              },
-              {
-                "id": 1034441,
-                "name": "Memphis Tigers at Louisiana Tech Bulldogs",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-02/mem-lt/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-02/mem-lt/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -732,24 +537,6 @@
                 "source_tag": "SD | ABC",
                 "locale": "en",
                 "iframe": "https://streamer.st/embed/cfb/2027-01-02/isu-lsu_540p"
-              },
-              {
-                "id": 34444,
-                "name": "Iowa State Cyclones at LSU Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-02/isu-lsu/skycast",
-                "source_tag": "HD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-02/isu-lsu/skycast"
-              },
-              {
-                "id": 1034444,
-                "name": "Iowa State Cyclones at LSU Tigers",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-02/isu-lsu/skycast_540p",
-                "source_tag": "SD | SkyCast",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-02/isu-lsu/skycast_540p"
               }
             ],
             "viewers": "0",
@@ -1266,39 +1053,6 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34415,
-            "name": "New Haven Chargers at Nebraska Cornhuskers",
-            "tag": "College Basketball",
-            "source_tag": "HD | BTN",
-            "poster": "https://static.ppvservices.st/assets/thumb/6b90695f50abf64e90da697975da6f0a-thumbnail.jpg",
-            "blurhash": "LAEcz@3B;4:,o2WWj[jZ0K{fS}TI",
-            "colors": [
-              "#041e42",
-              "#e31937"
-            ],
-            "uri_name": "cbb/2026-12-30/nhvn-neb",
-            "starts_at": 1798657200,
-            "ends_at": 1798668000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2026-12-30/nhvn-neb",
-            "substreams": [
-              {
-                "id": 1034415,
-                "name": "New Haven Chargers at Nebraska Cornhuskers",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2026-12-30/nhvn-neb_540p",
-                "source_tag": "SD | BTN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2026-12-30/nhvn-neb_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34416,
             "name": "St. John's Red Storm at Providence Friars",
             "tag": "College Basketball",
@@ -1327,7 +1081,7 @@
                 "iframe": "https://streamer.st/embed/cbb/2026-12-30/sju-prov_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "48",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1360,7 +1114,7 @@
                 "iframe": "https://streamer.st/embed/cbb/2026-12-30/usc-pur_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "44",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1411,7 +1165,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-30/no-det/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1462,7 +1216,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-30/wsh-tor/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1495,7 +1249,7 @@
                 "iframe": "https://streamer.st/embed/cbb/2026-12-30/duke-gt_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1546,7 +1300,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-30/bos-chi/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1597,7 +1351,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-30/phi-phx/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2264,6 +2018,46 @@
         ]
       },
       {
+        "category": "Combat Sports",
+        "id": 33,
+        "always_live": false,
+        "streams": [
+          {
+            "id": 34483,
+            "name": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+            "tag": "MMA",
+            "source_tag": "HD | RIZIN.TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg",
+            "blurhash": "L29%r301_O0Ks-56?c9Z00={1K^k",
+            "colors": [
+              "#32231e",
+              "#89675e"
+            ],
+            "uri_name": "super-rizin6-nagoyas-year-end-underdog-festival-34483",
+            "starts_at": 1798689600,
+            "ends_at": 1798732800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Combat Sports",
+            "iframe": "https://streamer.st/embed/super-rizin6-nagoyas-year-end-underdog-festival-34483",
+            "substreams": [
+              {
+                "id": 1034483,
+                "name": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+                "tag": "MMA",
+                "uri_name": "super-rizin6-nagoyas-year-end-underdog-festival-34483_540p",
+                "source_tag": "SD | RIZIN.TV",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/super-rizin6-nagoyas-year-end-underdog-festival-34483_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          }
+        ]
+      },
+      {
         "category": "Cricket",
         "id": 47,
         "always_live": false,
@@ -2333,7 +2127,7 @@
                 "iframe": "https://streamer.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "28",
+            "viewers": "21",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2366,7 +2160,7 @@
                 "iframe": "https://streamer.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "5",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2377,39 +2171,6 @@
         "id": 32,
         "always_live": false,
         "streams": [
-          {
-            "id": 34471,
-            "name": "2026/27 World Championships | Day 17 - Afternoon Session",
-            "tag": "Darts",
-            "source_tag": "HD | PDC TV",
-            "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-            "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
-            "colors": [
-              "#184a2d",
-              "#feef00"
-            ],
-            "uri_name": "darts/2026-12-30/world-championships-day-17-afternoon-session",
-            "starts_at": 1798633800,
-            "ends_at": 1798651800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Darts",
-            "iframe": "https://streamer.st/embed/darts/2026-12-30/world-championships-day-17-afternoon-session",
-            "substreams": [
-              {
-                "id": 1034471,
-                "name": "2026/27 World Championships | Day 17 - Afternoon Session",
-                "tag": "Darts",
-                "uri_name": "darts/2026-12-30/world-championships-day-17-afternoon-session_540p",
-                "source_tag": "SD | PDC TV",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/darts/2026-12-30/world-championships-day-17-afternoon-session_540p"
-              }
-            ],
-            "viewers": "1302",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 34472,
             "name": "2026/27 World Championships | Day 17 - Evening Session",
@@ -2439,7 +2200,7 @@
                 "iframe": "https://streamer.st/embed/darts/2026-12-30/world-championships-day-17-evening-session_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2345",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2571,7 +2332,7 @@
                 "iframe": "https://streamer.st/embed/darts/2027-01-03/world-championships-day-20-evening-session_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2583,233 +2344,35 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34349,
-            "name": "Coventry City vs. Brentford",
+            "id": 34481,
+            "name": "Goal Rush",
             "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg",
-            "blurhash": "LQG7ok3?o#ogjuazfQfk0K#RaxnN",
+            "source_tag": "HD | Stan Sport",
+            "poster": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
+            "blurhash": "L6970FWB00ofWBofofWB00t7~XWB",
             "colors": [
-              "#6bb1e0",
-              "#ef0107"
+              "#260829",
+              "#260829"
             ],
-            "uri_name": "pl/2026-12-30/cov-bre",
+            "uri_name": "pl/2026-12-30/goal-rush",
             "starts_at": 1798659000,
-            "ends_at": 1798668000,
+            "ends_at": 1798673400,
             "always_live": 0,
             "locale": "en",
             "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/cov-bre",
+            "iframe": "https://streamer.st/embed/pl/2026-12-30/goal-rush",
             "substreams": [
               {
-                "id": 1034349,
-                "name": "Coventry City vs. Brentford",
+                "id": 1034481,
+                "name": "Goal Rush",
                 "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/cov-bre_540p",
-                "source_tag": "SD | Premier League",
+                "uri_name": "pl/2026-12-30/goal-rush_540p",
+                "source_tag": "SD | Stan Sport",
                 "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/cov-bre_540p"
+                "iframe": "https://streamer.st/embed/pl/2026-12-30/goal-rush_540p"
               }
             ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34350,
-            "name": "Crystal Palace vs. AFC Bournemouth",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/abf8050bf09480fca543dedfbd74702b-thumbnail.jpg",
-            "blurhash": "LAC}ko2|#DxXR*WWfkj?00=DXlnO",
-            "colors": [
-              "#1b458f",
-              "#da291c"
-            ],
-            "uri_name": "pl/2026-12-30/cry-bou",
-            "starts_at": 1798659000,
-            "ends_at": 1798668000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/cry-bou",
-            "substreams": [
-              {
-                "id": 1034350,
-                "name": "Crystal Palace vs. AFC Bournemouth",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/cry-bou_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/cry-bou_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34351,
-            "name": "Fulham vs. Arsenal",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/4f1dcb28db4cd3bd26d0a78048d3bfac-thumbnail.jpg",
-            "blurhash": "LGEwOn3Z+$RPs:f6a|fk0J#7S|$%",
-            "colors": [
-              "#0033a0",
-              "#ef0107"
-            ],
-            "uri_name": "pl/2026-12-30/ful-ars",
-            "starts_at": 1798659000,
-            "ends_at": 1798668000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/ful-ars",
-            "substreams": [
-              {
-                "id": 1034351,
-                "name": "Fulham vs. Arsenal",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/ful-ars_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/ful-ars_540p"
-              }
-            ],
-            "viewers": "2",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34352,
-            "name": "Manchester United vs. Sunderland",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/ec17aae319e05e08f3e762ceaae727c0-thumbnail.jpg",
-            "blurhash": "L2IwpGO|v219#mkVayV[005cPo}P",
-            "colors": [
-              "#da020e",
-              "#eb172b"
-            ],
-            "uri_name": "pl/2026-12-30/mun-sun",
-            "starts_at": 1798659000,
-            "ends_at": 1798668000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/mun-sun",
-            "substreams": [
-              {
-                "id": 1034352,
-                "name": "Manchester United vs. Sunderland",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/mun-sun_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/mun-sun_540p"
-              }
-            ],
-            "viewers": "1",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34353,
-            "name": "Newcastle United vs. Nottingham Forest",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/dc18ded93c406d7f5db03ca0a849e7e4-thumbnail.jpg",
-            "blurhash": "LCDaH32z+$$ki_azf7fk0J]OS}ac",
-            "colors": [
-              "#0033a0",
-              "#e30613"
-            ],
-            "uri_name": "pl/2026-12-30/new-nfo",
-            "starts_at": 1798659000,
-            "ends_at": 1798668000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/new-nfo",
-            "substreams": [
-              {
-                "id": 1034353,
-                "name": "Newcastle United vs. Nottingham Forest",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/new-nfo_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/new-nfo_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34354,
-            "name": "Aston Villa vs. Liverpool",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/854a0872329c7177f3a04796e278c222-thumbnail.jpg",
-            "blurhash": "L3EKD-4Sq]m8-nt5fkRl00_jpc.7",
-            "colors": [
-              "#670e36",
-              "#c8102e"
-            ],
-            "uri_name": "pl/2026-12-30/avl-liv",
-            "starts_at": 1798661700,
-            "ends_at": 1798670700,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/avl-liv",
-            "substreams": [
-              {
-                "id": 1034354,
-                "name": "Aston Villa vs. Liverpool",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/avl-liv_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/avl-liv_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34355,
-            "name": "Ipswich Town vs. Chelsea",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/05bb9a07991fe152b67f8273b5846ab9-thumbnail.jpg",
-            "blurhash": "L38;+WD]D+?]%2s.ayS200?Z-.8{",
-            "colors": [
-              "#0e63ad",
-              "#034694"
-            ],
-            "uri_name": "pl/2026-12-30/ips-che",
-            "starts_at": 1798661700,
-            "ends_at": 1798670700,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2026-12-30/ips-che",
-            "substreams": [
-              {
-                "id": 1034355,
-                "name": "Ipswich Town vs. Chelsea",
-                "tag": "Premier League",
-                "uri_name": "pl/2026-12-30/ips-che_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2026-12-30/ips-che_540p"
-              }
-            ],
-            "viewers": "0",
+            "viewers": "37",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2875,7 +2438,7 @@
                 "iframe": "https://streamer.st/embed/seriea/2027-01-02/cag-gen_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3040,7 +2603,7 @@
                 "iframe": "https://streamer.st/embed/pl/2027-01-02/ars-ips_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3634,7 +3197,7 @@
                 "iframe": "https://streamer.st/embed/pl/2027-01-03/che-new_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4136,7 +3699,7 @@
                 "iframe": "https://streamer.st/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "24",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4169,7 +3732,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-30/wsh-nyi_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "304",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4202,7 +3765,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-30/buf-fla_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4235,7 +3798,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2026-12-30/edm-bos_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4421,7 +3984,7 @@
                 "iframe": "https://streamer.st/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "7",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4600,7 +4163,7 @@
                 "iframe": "https://streamer.st/embed/247-south-park_540p"
               }
             ],
-            "viewers": "17",
+            "viewers": "22",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4699,7 +4262,7 @@
                 "iframe": "https://streamer.st/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4755,7 +4318,7 @@
             "category_name": "24/7 Streams",
             "iframe": "https://streamer.st/embed/rally-tv",
             "substreams": [],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4788,7 +4351,7 @@
                 "iframe": "https://streamer.st/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "9",
+            "viewers": "10",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4821,7 +4384,7 @@
                 "iframe": "https://streamer.st/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "8",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4830,11 +4393,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-30T13:41:13.584923+00:00",
+    "extracted_at": "2026-12-30T23:18:57.098077+00:00",
     "source_file": "events.json",
-    "total_streams": 129,
+    "total_streams": 121,
     "found": 0,
-    "not_found": 129,
+    "not_found": 121,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
