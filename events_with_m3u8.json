@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-31T04:48:23.902053+00:00",
+    "fetched_at": "2026-12-31T13:49:04.224793+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1798692510,
+    "timestamp": 1798724950,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.10454392433166504,
+    "performance": 0.054537057876586914,
     "streams": [
       {
         "category": "American Football",
@@ -44,7 +44,7 @@
                 "iframe": "https://streamer.st/embed/nfl-network_540p"
               }
             ],
-            "viewers": "7",
+            "viewers": "5",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -110,7 +110,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2026-12-31/smu-ucla_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -374,7 +374,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2027-01-02/mem-lt_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -987,225 +987,6 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34408,
-            "name": "Philadelphia 76ers vs. Phoenix Suns",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/939ca22cfdad0966be828d0abc188abb-thumbnail.jpg",
-            "blurhash": "L696;4T}Q-MIIpI;oyxu00vetlt-",
-            "colors": [
-              "#1d428a",
-              "#29127a"
-            ],
-            "uri_name": "nba/2026-12-30/phi-phx",
-            "starts_at": 1798682400,
-            "ends_at": 1798693200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-30/phi-phx",
-            "substreams": [
-              {
-                "id": 1034408,
-                "name": "Philadelphia 76ers vs. Phoenix Suns",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/phi-phx_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/phi-phx_540p"
-              },
-              {
-                "id": 34409,
-                "name": "Philadelphia 76ers vs. Phoenix Suns",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/phi-phx/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/phi-phx/away"
-              },
-              {
-                "id": 1034409,
-                "name": "Philadelphia 76ers vs. Phoenix Suns",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/phi-phx/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/phi-phx/away_540p"
-              }
-            ],
-            "viewers": "585",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34410,
-            "name": "New York Knicks vs. Utah Jazz",
-            "tag": "NBA",
-            "source_tag": "HD | Home",
-            "poster": "https://static.ppvservices.st/assets/thumb/1ab2abbcae131fae4a1c0afc0745babd-thumbnail.jpg",
-            "blurhash": "L28:[EGLD%L4-pRjxuM|00PE?azT",
-            "colors": [
-              "#1d428a",
-              "#4e008e"
-            ],
-            "uri_name": "nba/2026-12-30/ny-utah",
-            "starts_at": 1798682400,
-            "ends_at": 1798693200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-30/ny-utah",
-            "substreams": [
-              {
-                "id": 1034410,
-                "name": "New York Knicks vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/ny-utah_540p",
-                "source_tag": "SD | Home",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/ny-utah_540p"
-              },
-              {
-                "id": 34411,
-                "name": "New York Knicks vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/ny-utah/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/ny-utah/away"
-              },
-              {
-                "id": 1034411,
-                "name": "New York Knicks vs. Utah Jazz",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/ny-utah/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/ny-utah/away_540p"
-              }
-            ],
-            "viewers": "3085",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34412,
-            "name": "Houston Rockets vs. Golden State Warriors",
-            "tag": "NBA",
-            "source_tag": "HD | NBA TV",
-            "poster": "https://static.ppvservices.st/assets/thumb/e999d21d2201ccf0e6fd05fec6f92a96-thumbnail.jpg",
-            "blurhash": "L5I2$k03gr7NjJslj[R.00HAj_}Q",
-            "colors": [
-              "#ce0e2d",
-              "#fdb927"
-            ],
-            "uri_name": "nba/2026-12-30/hou-gs",
-            "starts_at": 1798686000,
-            "ends_at": 1798696800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nba/2026-12-30/hou-gs",
-            "substreams": [
-              {
-                "id": 1034412,
-                "name": "Houston Rockets vs. Golden State Warriors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/hou-gs_540p",
-                "source_tag": "SD | NBA TV",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/hou-gs_540p"
-              },
-              {
-                "id": 34413,
-                "name": "Houston Rockets vs. Golden State Warriors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/hou-gs/away",
-                "source_tag": "HD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/hou-gs/away"
-              },
-              {
-                "id": 1034413,
-                "name": "Houston Rockets vs. Golden State Warriors",
-                "tag": "NBA",
-                "uri_name": "nba/2026-12-30/hou-gs/away_540p",
-                "source_tag": "SD | Away",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nba/2026-12-30/hou-gs/away_540p"
-              }
-            ],
-            "viewers": "3025",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34468,
-            "name": "Illawarra Hawks vs. South East Melbourne Phoenix",
-            "tag": "NBL",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/bff81452e49781df7bec11c30d346caf-thumbnail.jpg",
-            "blurhash": "LID[?y_WotXQs;WBfQof03KwjdX7",
-            "colors": [
-              "#ce202f",
-              "#69bf29"
-            ],
-            "uri_name": "nbl/2026-12-31/hwk-pnx",
-            "starts_at": 1798698600,
-            "ends_at": 1798709400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nbl/2026-12-31/hwk-pnx",
-            "substreams": [
-              {
-                "id": 1034468,
-                "name": "Illawarra Hawks vs. South East Melbourne Phoenix",
-                "tag": "NBL",
-                "uri_name": "nbl/2026-12-31/hwk-pnx_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nbl/2026-12-31/hwk-pnx_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34469,
-            "name": "Cairns Taipans vs. New Zealand Breakers",
-            "tag": "NBL",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/bbbc8092696c22a96adf3ba9de26f3df-thumbnail.jpg",
-            "blurhash": "L8J5v7*1#p$Rr@kVbHae00rgOqI@",
-            "colors": [
-              "#f69138",
-              "#e33c95"
-            ],
-            "uri_name": "nbl/2026-12-31/cns-nzl",
-            "starts_at": 1798705800,
-            "ends_at": 1798716600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/nbl/2026-12-31/cns-nzl",
-            "substreams": [
-              {
-                "id": 1034469,
-                "name": "Cairns Taipans vs. New Zealand Breakers",
-                "tag": "NBL",
-                "uri_name": "nbl/2026-12-31/cns-nzl_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nbl/2026-12-31/cns-nzl_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34450,
             "name": "San Antonio Spurs vs. Charlotte Hornets",
             "tag": "NBA",
@@ -1573,7 +1354,7 @@
                 "iframe": "https://streamer.st/embed/nba/2026-12-31/lal-no/away_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1696,6 +1477,363 @@
             "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
+          },
+          {
+            "id": 34505,
+            "name": "Tasmania JackJumpers vs. Perth Wildcats",
+            "tag": "NBL",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg",
+            "blurhash": "LADRQY4N;{w0offlfQax0M{OS$sC",
+            "colors": [
+              "#008b45",
+              "#ec1c23"
+            ],
+            "uri_name": "nbl/2027-01-01/tas-per",
+            "starts_at": 1798792200,
+            "ends_at": 1798803000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nbl/2027-01-01/tas-per",
+            "substreams": [
+              {
+                "id": 1034505,
+                "name": "Tasmania JackJumpers vs. Perth Wildcats",
+                "tag": "NBL",
+                "uri_name": "nbl/2027-01-01/tas-per_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nbl/2027-01-01/tas-per_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34492,
+            "name": "San Antonio Spurs vs. Washington Wizards",
+            "tag": "NBA",
+            "source_tag": "HD | NBA TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/ebcfd8add79614db7a7421cf8a3567d1-thumbnail.jpg",
+            "blurhash": "L7Cqx[0J[C%#xGS2ayn%00}]O?vf",
+            "colors": [
+              "#000000",
+              "#e31837"
+            ],
+            "uri_name": "nba/2027-01-01/sa-wsh",
+            "starts_at": 1798840800,
+            "ends_at": 1798851600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh",
+            "substreams": [
+              {
+                "id": 1034492,
+                "name": "San Antonio Spurs vs. Washington Wizards",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/sa-wsh_540p",
+                "source_tag": "SD | NBA TV",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh_540p"
+              },
+              {
+                "id": 34493,
+                "name": "San Antonio Spurs vs. Washington Wizards",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/sa-wsh/home",
+                "source_tag": "HD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh/home"
+              },
+              {
+                "id": 1034493,
+                "name": "San Antonio Spurs vs. Washington Wizards",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/sa-wsh/home_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh/home_540p"
+              },
+              {
+                "id": 34494,
+                "name": "San Antonio Spurs vs. Washington Wizards",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/sa-wsh/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh/away"
+              },
+              {
+                "id": 1034494,
+                "name": "San Antonio Spurs vs. Washington Wizards",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/sa-wsh/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34495,
+            "name": "Orlando Magic vs. Detroit Pistons",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg",
+            "blurhash": "L88;NE2NIp|Ff9ayj[j[00|;xt6*",
+            "colors": [
+              "#0150b5",
+              "#1d428a"
+            ],
+            "uri_name": "nba/2027-01-01/orl-det",
+            "starts_at": 1798849800,
+            "ends_at": 1798860600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2027-01-01/orl-det",
+            "substreams": [
+              {
+                "id": 1034495,
+                "name": "Orlando Magic vs. Detroit Pistons",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/orl-det_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/orl-det_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34496,
+            "name": "LA Clippers vs. Toronto Raptors",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/6aeb18e95845b52484bbe6c8cc1d13cd-thumbnail.jpg",
+            "blurhash": "L7Ex3S0y;3%1ofayjtfk00}tS~rr",
+            "colors": [
+              "#12173f",
+              "#d91244"
+            ],
+            "uri_name": "nba/2027-01-01/lac-tor",
+            "starts_at": 1798849800,
+            "ends_at": 1798860600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2027-01-01/lac-tor",
+            "substreams": [
+              {
+                "id": 1034496,
+                "name": "LA Clippers vs. Toronto Raptors",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/lac-tor_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/lac-tor_540p"
+              },
+              {
+                "id": 34497,
+                "name": "LA Clippers vs. Toronto Raptors",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/lac-tor/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/lac-tor/away"
+              },
+              {
+                "id": 1034497,
+                "name": "LA Clippers vs. Toronto Raptors",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/lac-tor/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/lac-tor/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34498,
+            "name": "Philadelphia 76ers vs. Milwaukee Bucks",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/6da702ff924381e780d596db83c6adfb-thumbnail.jpg",
+            "blurhash": "LC7L1M-HRQE0NHR*kCt70JI-tR%2",
+            "colors": [
+              "#1d428a",
+              "#00471b"
+            ],
+            "uri_name": "nba/2027-01-01/phi-mil",
+            "starts_at": 1798851600,
+            "ends_at": 1798862400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2027-01-01/phi-mil",
+            "substreams": [
+              {
+                "id": 1034498,
+                "name": "Philadelphia 76ers vs. Milwaukee Bucks",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/phi-mil_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/phi-mil_540p"
+              },
+              {
+                "id": 34499,
+                "name": "Philadelphia 76ers vs. Milwaukee Bucks",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/phi-mil/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/phi-mil/away"
+              },
+              {
+                "id": 1034499,
+                "name": "Philadelphia 76ers vs. Milwaukee Bucks",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/phi-mil/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/phi-mil/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34500,
+            "name": "Dallas Mavericks vs. Houston Rockets",
+            "tag": "NBA",
+            "source_tag": "HD | NBA TV",
+            "poster": "https://static.ppvservices.st/assets/thumb/80411e5a3d947113875c2bb519b7b347-thumbnail.jpg",
+            "blurhash": "LJCXz93s$kv~jba}jtjt0x#7SLbb",
+            "colors": [
+              "#0064b1",
+              "#ce0e2d"
+            ],
+            "uri_name": "nba/2027-01-01/dal-hou",
+            "starts_at": 1798853400,
+            "ends_at": 1798864200,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou",
+            "substreams": [
+              {
+                "id": 1034500,
+                "name": "Dallas Mavericks vs. Houston Rockets",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/dal-hou_540p",
+                "source_tag": "SD | NBA TV",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou_540p"
+              },
+              {
+                "id": 34501,
+                "name": "Dallas Mavericks vs. Houston Rockets",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/dal-hou/home",
+                "source_tag": "HD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou/home"
+              },
+              {
+                "id": 1034501,
+                "name": "Dallas Mavericks vs. Houston Rockets",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/dal-hou/home_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou/home_540p"
+              },
+              {
+                "id": 34502,
+                "name": "Dallas Mavericks vs. Houston Rockets",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/dal-hou/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou/away"
+              },
+              {
+                "id": 1034502,
+                "name": "Dallas Mavericks vs. Houston Rockets",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/dal-hou/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34503,
+            "name": "Boston Celtics vs. Utah Jazz",
+            "tag": "NBA",
+            "source_tag": "HD | Home",
+            "poster": "https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg",
+            "blurhash": "LB8X%,P@SwVxkCWBoff700Zqt7oz",
+            "colors": [
+              "#008348",
+              "#4e008e"
+            ],
+            "uri_name": "nba/2027-01-01/bos-utah",
+            "starts_at": 1798857000,
+            "ends_at": 1798867800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Basketball",
+            "iframe": "https://streamer.st/embed/nba/2027-01-01/bos-utah",
+            "substreams": [
+              {
+                "id": 1034503,
+                "name": "Boston Celtics vs. Utah Jazz",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/bos-utah_540p",
+                "source_tag": "SD | Home",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/bos-utah_540p"
+              },
+              {
+                "id": 34504,
+                "name": "Boston Celtics vs. Utah Jazz",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/bos-utah/away",
+                "source_tag": "HD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/bos-utah/away"
+              },
+              {
+                "id": 1034504,
+                "name": "Boston Celtics vs. Utah Jazz",
+                "tag": "NBA",
+                "uri_name": "nba/2027-01-01/bos-utah/away_540p",
+                "source_tag": "SD | Away",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nba/2027-01-01/bos-utah/away_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
           }
         ]
       },
@@ -1733,7 +1871,7 @@
                 "iframe": "https://streamer.st/embed/super-rizin6-nagoyas-year-end-underdog-festival-34483_540p"
               }
             ],
-            "viewers": "681",
+            "viewers": "195",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -1809,7 +1947,7 @@
                 "iframe": "https://streamer.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "23",
+            "viewers": "25",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1842,7 +1980,7 @@
                 "iframe": "https://streamer.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "5",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -1882,7 +2020,7 @@
                 "iframe": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2087,7 +2225,7 @@
                 "iframe": "https://streamer.st/embed/pl/2027-01-02/bha-mun_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3315,73 +3453,271 @@
                 "iframe": "https://streamer.st/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "9",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
           {
-            "id": 34448,
-            "name": "Seattle Kraken vs. Vancouver Canucks",
+            "id": 34484,
+            "name": "Pittsburgh Penguins vs. Ottawa Senators",
             "tag": "NHL",
             "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/70484120f48d781c624b648b3d4bfb55-thumbnail.jpg",
-            "blurhash": "L24{Pa000L}[IVxua|M{00^m_25S",
+            "poster": "https://static.ppvservices.st/assets/thumb/a866f0030bd3863cf1cba767f718a89f-thumbnail.jpg",
+            "blurhash": "L5D7U93T@[q^xabbjZae00{MPA-:",
             "colors": [
-              "#000d33",
-              "#003e7e"
+              "#000000",
+              "#dd1a32"
             ],
-            "uri_name": "nhl/2026-12-30/sea-van",
-            "starts_at": 1798684200,
-            "ends_at": 1798695000,
+            "uri_name": "nhl/2026-12-31/pit-ott",
+            "starts_at": 1798743600,
+            "ends_at": 1798754400,
             "always_live": 0,
             "locale": "en",
             "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-30/sea-van",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/pit-ott",
             "substreams": [
               {
-                "id": 1034448,
-                "name": "Seattle Kraken vs. Vancouver Canucks",
+                "id": 1034484,
+                "name": "Pittsburgh Penguins vs. Ottawa Senators",
                 "tag": "NHL",
-                "uri_name": "nhl/2026-12-30/sea-van_540p",
+                "uri_name": "nhl/2026-12-31/pit-ott_540p",
                 "source_tag": "SD | ESPN+",
                 "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-30/sea-van_540p"
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/pit-ott_540p"
               }
             ],
-            "viewers": "323",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
           {
-            "id": 34449,
-            "name": "Toronto Maple Leafs vs. Los Angeles Kings",
+            "id": 34485,
+            "name": "Carolina Hurricanes vs. Detroit Red Wings",
             "tag": "NHL",
-            "source_tag": "HD | ABTV",
-            "poster": "https://static.ppvservices.st/assets/thumb/e489c646aec69730569e965fa7a49a51-thumbnail.jpg",
-            "blurhash": "LD7BZi%jNHIUazayfQj[00ITt7%L",
+            "source_tag": "HD | DSN",
+            "poster": "https://static.ppvservices.st/assets/thumb/191a5122349ca413737de703df99e863-thumbnail.jpg",
+            "blurhash": "L1I,}rC6qG;4,[aejZni00@[UaF^",
             "colors": [
-              "#003e7e",
-              "#121212"
+              "#e30426",
+              "#e30526"
             ],
-            "uri_name": "nhl/2026-12-30/tor-la",
-            "starts_at": 1798686000,
-            "ends_at": 1798696800,
+            "uri_name": "nhl/2026-12-31/car-det",
+            "starts_at": 1798743600,
+            "ends_at": 1798754400,
             "always_live": 0,
             "locale": "en",
             "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2026-12-30/tor-la",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/car-det",
             "substreams": [
               {
-                "id": 1034449,
-                "name": "Toronto Maple Leafs vs. Los Angeles Kings",
+                "id": 1034485,
+                "name": "Carolina Hurricanes vs. Detroit Red Wings",
                 "tag": "NHL",
-                "uri_name": "nhl/2026-12-30/tor-la_540p",
-                "source_tag": "SD | ABTV",
+                "uri_name": "nhl/2026-12-31/car-det_540p",
+                "source_tag": "SD | DSN",
                 "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2026-12-30/tor-la_540p"
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/car-det_540p"
               }
             ],
-            "viewers": "794",
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34486,
+            "name": "Montreal Canadiens vs. Tampa Bay Lightning",
+            "tag": "NHL",
+            "source_tag": "HD | The Spot - MTN",
+            "poster": "https://static.ppvservices.st/assets/thumb/aadc7da4945d0003c9c32afe3b6b1c12-thumbnail.jpg",
+            "blurhash": "LLCOa|{dw0bvj[jZj[ay0dOsbuR*",
+            "colors": [
+              "#c41230",
+              "#003e7e"
+            ],
+            "uri_name": "nhl/2026-12-31/mtl-tb",
+            "starts_at": 1798743600,
+            "ends_at": 1798754400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/mtl-tb",
+            "substreams": [
+              {
+                "id": 1034486,
+                "name": "Montreal Canadiens vs. Tampa Bay Lightning",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-31/mtl-tb_540p",
+                "source_tag": "SD | The Spot - MTN",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/mtl-tb_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34487,
+            "name": "Washington Capitals vs. Columbus Blue Jackets",
+            "tag": "NHL",
+            "source_tag": "HD | CBJNHL",
+            "poster": "https://static.ppvservices.st/assets/thumb/b368bd39c4ccd92dd10e2ab2d7c5cb14-thumbnail.jpg",
+            "blurhash": "LTC;P5{|w0W=j[jsfQfQ5jJ-bbWV",
+            "colors": [
+              "#d71830",
+              "#002d62"
+            ],
+            "uri_name": "nhl/2026-12-31/wsh-cbj",
+            "starts_at": 1798743600,
+            "ends_at": 1798754400,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/wsh-cbj",
+            "substreams": [
+              {
+                "id": 1034487,
+                "name": "Washington Capitals vs. Columbus Blue Jackets",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-31/wsh-cbj_540p",
+                "source_tag": "SD | CBJNHL",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/wsh-cbj_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34488,
+            "name": "St. Louis Blues vs. Vegas Golden Knights",
+            "tag": "NHL",
+            "source_tag": "HD | Scripps Sports",
+            "poster": "https://static.ppvservices.st/assets/thumb/e29bb13a790548f3c33b41331f44f184-thumbnail.jpg",
+            "blurhash": "LI5=|tO_RoskoLfQazfRDhr:t6S4",
+            "colors": [
+              "#0070b9",
+              "#344043"
+            ],
+            "uri_name": "nhl/2026-12-31/stl-vgk",
+            "starts_at": 1798747200,
+            "ends_at": 1798758000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/stl-vgk",
+            "substreams": [
+              {
+                "id": 1034488,
+                "name": "St. Louis Blues vs. Vegas Golden Knights",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-31/stl-vgk_540p",
+                "source_tag": "SD | Scripps Sports",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/stl-vgk_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34489,
+            "name": "Colorado Avalanche vs. Utah Mammoth",
+            "tag": "NHL",
+            "source_tag": "HD | TNT",
+            "poster": "https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg",
+            "blurhash": "LB8{^8}HiwM{jZf6ayj[0JI.tRtR",
+            "colors": [
+              "#860038",
+              "#000000"
+            ],
+            "uri_name": "nhl/2026-12-31/col-uta",
+            "starts_at": 1798758000,
+            "ends_at": 1798768800,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/col-uta",
+            "substreams": [
+              {
+                "id": 1034489,
+                "name": "Colorado Avalanche vs. Utah Mammoth",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-31/col-uta_540p",
+                "source_tag": "SD | TNT",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/col-uta_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34490,
+            "name": "Winnipeg Jets vs. Calgary Flames",
+            "tag": "NHL",
+            "source_tag": "HD | ESPN+",
+            "poster": "https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg",
+            "blurhash": "L8D@ON3?:+zpoLbHjZay00{0TJpJ",
+            "colors": [
+              "#002d62",
+              "#dd1a32"
+            ],
+            "uri_name": "nhl/2026-12-31/wpg-cgy",
+            "starts_at": 1798765200,
+            "ends_at": 1798776000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/wpg-cgy",
+            "substreams": [
+              {
+                "id": 1034490,
+                "name": "Winnipeg Jets vs. Calgary Flames",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-31/wpg-cgy_540p",
+                "source_tag": "SD | ESPN+",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/wpg-cgy_540p"
+              }
+            ],
+            "viewers": "0",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34491,
+            "name": "New York Rangers vs. Dallas Stars",
+            "tag": "NHL",
+            "source_tag": "HD | KDFI",
+            "poster": "https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg",
+            "blurhash": "LI6+*3wBR.NFa#azayfj8wNWs.t6",
+            "colors": [
+              "#0056ae",
+              "#20864c"
+            ],
+            "uri_name": "nhl/2026-12-31/nyr-dal",
+            "starts_at": 1798768800,
+            "ends_at": 1798779600,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "Ice Hockey",
+            "iframe": "https://streamer.st/embed/nhl/2026-12-31/nyr-dal",
+            "substreams": [
+              {
+                "id": 1034491,
+                "name": "New York Rangers vs. Dallas Stars",
+                "tag": "NHL",
+                "uri_name": "nhl/2026-12-31/nyr-dal_540p",
+                "source_tag": "SD | KDFI",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/nhl/2026-12-31/nyr-dal_540p"
+              }
+            ],
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3501,7 +3837,7 @@
                 "iframe": "https://streamer.st/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3713,7 +4049,7 @@
                 "iframe": "https://streamer.st/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "23",
+            "viewers": "22",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3746,7 +4082,7 @@
                 "iframe": "https://streamer.st/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3779,7 +4115,7 @@
                 "iframe": "https://streamer.st/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "8",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3835,7 +4171,7 @@
                 "iframe": "https://streamer.st/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "5",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3868,7 +4204,7 @@
                 "iframe": "https://streamer.st/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "9",
+            "viewers": "6",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -3877,11 +4213,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2026-12-31T04:54:00.390610+00:00",
+    "extracted_at": "2026-12-31T13:54:54.047232+00:00",
     "source_file": "events.json",
-    "total_streams": 107,
+    "total_streams": 115,
     "found": 0,
-    "not_found": 107,
+    "not_found": 115,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
