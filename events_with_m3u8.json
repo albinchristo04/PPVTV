@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "fetched_at": "2027-01-01T14:24:36.574919+00:00",
+    "fetched_at": "2027-01-01T23:11:23.096895+00:00",
     "source": "https://api.ppv.st/api/streams",
     "total_events": null
   },
   "events": {
     "success": true,
-    "timestamp": 1798813480,
+    "timestamp": 1798845090,
     "READ_ME": "Interested in using our API? Contact us for more information.",
-    "performance": 0.062174081802368164,
+    "performance": 0.05503416061401367,
     "streams": [
       {
         "category": "American Football",
@@ -49,39 +49,6 @@
             "m3u8_status": "not_found"
           },
           {
-            "id": 34314,
-            "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-            "tag": "College Football",
-            "source_tag": "HD | TNT",
-            "poster": "https://static.ppvservices.st/assets/thumb/24d28c13d0036c05638047fe1b8d11c4-thumbnail.jpg",
-            "blurhash": "L09GgJ_5H=:T^d$}xrNJ000C.9uL",
-            "colors": [
-              "#231f20",
-              "#062340"
-            ],
-            "uri_name": "cfb/2027-01-01/iowa-nd",
-            "starts_at": 1798822800,
-            "ends_at": 1798837200,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://streamer.st/embed/cfb/2027-01-01/iowa-nd",
-            "substreams": [
-              {
-                "id": 1034314,
-                "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-01/iowa-nd_540p",
-                "source_tag": "SD | TNT",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-01/iowa-nd_540p"
-              }
-            ],
-            "viewers": "2",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34316,
             "name": "BYU Cougars at Georgia Bulldogs",
             "tag": "College Football",
@@ -110,40 +77,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2027-01-01/byu-uga_540p"
               }
             ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34318,
-            "name": "Texas Longhorns at Wake Forest Demon Deacons",
-            "tag": "College Football",
-            "source_tag": "HD | ESPN",
-            "poster": "https://static.ppvservices.st/assets/thumb/4f9c1ddf4e700d6164288550bb8c280e-thumbnail.jpg",
-            "blurhash": "LGBx_*}Yr?WUoefRazj@0fJ6bbWr",
-            "colors": [
-              "#af5c37",
-              "#2c2a29"
-            ],
-            "uri_name": "cfb/2027-01-01/tex-wake",
-            "starts_at": 1798851600,
-            "ends_at": 1798866000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "American Football",
-            "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake",
-            "substreams": [
-              {
-                "id": 1034318,
-                "name": "Texas Longhorns at Wake Forest Demon Deacons",
-                "tag": "College Football",
-                "uri_name": "cfb/2027-01-01/tex-wake_540p",
-                "source_tag": "SD | ESPN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake_540p"
-              }
-            ],
-            "viewers": "0",
+            "viewers": "4177",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -209,7 +143,40 @@
                 "iframe": "https://streamer.st/embed/cfb/2027-01-02/mem-lt_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
+            "m3u8": null,
+            "m3u8_status": "not_found"
+          },
+          {
+            "id": 34318,
+            "name": "Texas Longhorns at Wake Forest Demon Deacons",
+            "tag": "College Football",
+            "source_tag": "HD | ESPN",
+            "poster": "https://static.ppvservices.st/assets/thumb/4f9c1ddf4e700d6164288550bb8c280e-thumbnail.jpg",
+            "blurhash": "LGBx_*}Yr?WUoefRazj@0fJ6bbWr",
+            "colors": [
+              "#af5c37",
+              "#2c2a29"
+            ],
+            "uri_name": "cfb/2027-01-01/tex-wake",
+            "starts_at": 1798923600,
+            "ends_at": 1798938000,
+            "always_live": 0,
+            "locale": "en",
+            "category_name": "American Football",
+            "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake",
+            "substreams": [
+              {
+                "id": 1034318,
+                "name": "Texas Longhorns at Wake Forest Demon Deacons",
+                "tag": "College Football",
+                "uri_name": "cfb/2027-01-01/tex-wake_540p",
+                "source_tag": "SD | ESPN",
+                "locale": "en",
+                "iframe": "https://streamer.st/embed/cfb/2027-01-01/tex-wake_540p"
+              }
+            ],
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -242,7 +209,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2027-01-02/wsh-jax_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -275,7 +242,7 @@
                 "iframe": "https://streamer.st/embed/cfb/2027-01-02/ohio-ndsu_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -473,7 +440,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2027-01-03/pit-ten_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -638,7 +605,7 @@
                 "iframe": "https://streamer.st/embed/nfl/2027-01-03/lv-ari_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -822,39 +789,6 @@
         "always_live": false,
         "streams": [
           {
-            "id": 34540,
-            "name": "Westminster (UT) Griffins at Utah State Aggies",
-            "tag": "College Basketball",
-            "source_tag": "HD | YouTube",
-            "poster": "https://static.ppvservices.st/assets/thumb/0ffa30f331a9944aab038c9dc0534bce-thumbnail.jpg",
-            "blurhash": "L09%-f8w00D%-;%MWVD%00.8~qx^",
-            "colors": [
-              "#000000",
-              "#0f2439"
-            ],
-            "uri_name": "cbb/2027-01-01/wuut-usu",
-            "starts_at": 1798837200,
-            "ends_at": 1798848000,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Basketball",
-            "iframe": "https://streamer.st/embed/cbb/2027-01-01/wuut-usu",
-            "substreams": [
-              {
-                "id": 1034540,
-                "name": "Westminster (UT) Griffins at Utah State Aggies",
-                "tag": "College Basketball",
-                "uri_name": "cbb/2027-01-01/wuut-usu_540p",
-                "source_tag": "SD | YouTube",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/cbb/2027-01-01/wuut-usu_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
             "id": 34492,
             "name": "San Antonio Spurs vs. Washington Wizards",
             "tag": "NBA",
@@ -919,7 +853,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-01/sa-wsh/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2229",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -952,7 +886,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-01/orl-det_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1003,7 +937,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-01/lac-tor/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1054,7 +988,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-01/phi-mil/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1123,7 +1057,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-01/dal-hou/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1174,7 +1108,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-01/bos-utah/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1489,7 +1423,7 @@
                 "iframe": "https://streamer.st/embed/cbb/2027-01-02/mia-pitt_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -1822,7 +1756,7 @@
                 "iframe": "https://streamer.st/embed/nba/2027-01-02/min-ind/away_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2438,7 +2372,7 @@
                 "iframe": "https://streamer.st/embed/247-willow-sports_540p"
               }
             ],
-            "viewers": "21",
+            "viewers": "7",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2471,7 +2405,7 @@
                 "iframe": "https://streamer.st/embed/247-fox-cricket_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -2482,39 +2416,6 @@
         "id": 32,
         "always_live": false,
         "streams": [
-          {
-            "id": 34473,
-            "name": "2026/27 World Championships | Day 18 - Afternoon Session",
-            "tag": "Darts",
-            "source_tag": "HD | PDC TV",
-            "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-            "blurhash": "LHKL1.~WoB4zMH^Y%fN3nd$uovt9",
-            "colors": [
-              "#184a2d",
-              "#feef00"
-            ],
-            "uri_name": "darts/2027-01-01/world-championships-day-18-afternoon-session",
-            "starts_at": 1798806600,
-            "ends_at": 1798824600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Darts",
-            "iframe": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session",
-            "substreams": [
-              {
-                "id": 1034473,
-                "name": "2026/27 World Championships | Day 18 - Afternoon Session",
-                "tag": "Darts",
-                "uri_name": "darts/2027-01-01/world-championships-day-18-afternoon-session_540p",
-                "source_tag": "SD | PDC TV",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session_540p"
-              }
-            ],
-            "viewers": "1939",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 34474,
             "name": "2026/27 World Championships | Day 18 - Evening Session",
@@ -2544,7 +2445,7 @@
                 "iframe": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-evening-session_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "412",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2577,7 +2478,7 @@
                 "iframe": "https://streamer.st/embed/darts/2027-01-02/world-championships-day-19-evening-session_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -2621,105 +2522,6 @@
         "id": 34,
         "always_live": false,
         "streams": [
-          {
-            "id": 34558,
-            "name": "Millwall vs. Wolverhampton Wanderers",
-            "tag": "EFL Championship",
-            "source_tag": "HD | Paramount+",
-            "poster": "https://static.ppvservices.st/assets/thumb/c89f20f4e6a657f29ff61cf3215f49cb-thumbnail.jpg",
-            "blurhash": "LAEU*.0F,A$xofbHayax00}*krt6",
-            "colors": [
-              "#091452",
-              "#fcb913"
-            ],
-            "uri_name": "efl-championship/2027-01-01/mil-wol",
-            "starts_at": 1798806600,
-            "ends_at": 1798815600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/efl-championship/2027-01-01/mil-wol",
-            "substreams": [
-              {
-                "id": 1034558,
-                "name": "Millwall vs. Wolverhampton Wanderers",
-                "tag": "EFL Championship",
-                "uri_name": "efl-championship/2027-01-01/mil-wol_540p",
-                "source_tag": "SD | Paramount+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/efl-championship/2027-01-01/mil-wol_540p"
-              }
-            ],
-            "viewers": "251",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34559,
-            "name": "West Bromwich Albion vs. Stoke City",
-            "tag": "EFL Championship",
-            "source_tag": "HD | Paramount+",
-            "poster": "https://static.ppvservices.st/assets/thumb/fbadc3b09477cb49c5a75f04673368ac-thumbnail.jpg",
-            "blurhash": "L7E^c|3Y*ym,%2ozjZWA00{Kpv-V",
-            "colors": [
-              "#091452",
-              "#f32728"
-            ],
-            "uri_name": "efl-championship/2027-01-01/wba-stk",
-            "starts_at": 1798815600,
-            "ends_at": 1798824600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/efl-championship/2027-01-01/wba-stk",
-            "substreams": [
-              {
-                "id": 1034559,
-                "name": "West Bromwich Albion vs. Stoke City",
-                "tag": "EFL Championship",
-                "uri_name": "efl-championship/2027-01-01/wba-stk_540p",
-                "source_tag": "SD | Paramount+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/efl-championship/2027-01-01/wba-stk_540p"
-              }
-            ],
-            "viewers": "2",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34356,
-            "name": "Leeds United vs. Everton",
-            "tag": "Premier League",
-            "source_tag": "HD | Premier League",
-            "poster": "https://static.ppvservices.st/assets/thumb/d9af1da0e92b0d310cfe90170d84f344-thumbnail.jpg",
-            "blurhash": "L36*,]~YD*4+jKaeaykB004+-:?N",
-            "colors": [
-              "#1d428a",
-              "#003399"
-            ],
-            "uri_name": "pl/2027-01-01/lee-eve",
-            "starts_at": 1798833600,
-            "ends_at": 1798842600,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Football",
-            "iframe": "https://streamer.st/embed/pl/2027-01-01/lee-eve",
-            "substreams": [
-              {
-                "id": 1034356,
-                "name": "Leeds United vs. Everton",
-                "tag": "Premier League",
-                "uri_name": "pl/2027-01-01/lee-eve_540p",
-                "source_tag": "SD | Premier League",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/pl/2027-01-01/lee-eve_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
           {
             "id": 34366,
             "name": "Cagliari vs. Genoa",
@@ -2782,7 +2584,7 @@
                 "iframe": "https://streamer.st/embed/pl/2027-01-02/bha-mun_540p"
               }
             ],
-            "viewers": "1",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3640,7 +3442,7 @@
                 "iframe": "https://streamer.st/embed/laliga/2027-01-03/rma-get_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -3739,7 +3541,7 @@
                 "iframe": "https://streamer.st/embed/pl/2027-01-03/mci-tot_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "1",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4010,73 +3812,7 @@
                 "iframe": "https://streamer.st/embed/nhl-network-29780_540p"
               }
             ],
-            "viewers": "5",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34514,
-            "name": "Florida Panthers vs. Nashville Predators",
-            "tag": "NHL",
-            "source_tag": "HD | ESPN+",
-            "poster": "https://static.ppvservices.st/assets/thumb/e5dce8c91ed0f3fd51559eb9b79cfdbb-thumbnail.jpg",
-            "blurhash": "L5JYa]08x+-Ss:jajsaz00?;OaOl",
-            "colors": [
-              "#e51937",
-              "#fdba31"
-            ],
-            "uri_name": "nhl/2027-01-01/fla-nsh",
-            "starts_at": 1798830000,
-            "ends_at": 1798840800,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2027-01-01/fla-nsh",
-            "substreams": [
-              {
-                "id": 1034514,
-                "name": "Florida Panthers vs. Nashville Predators",
-                "tag": "NHL",
-                "uri_name": "nhl/2027-01-01/fla-nsh_540p",
-                "source_tag": "SD | ESPN+",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2027-01-01/fla-nsh_540p"
-              }
-            ],
-            "viewers": "0",
-            "m3u8": null,
-            "m3u8_status": "not_found"
-          },
-          {
-            "id": 34515,
-            "name": "Boston Bruins vs. Chicago Blackhawks",
-            "tag": "NHL",
-            "source_tag": "HD | CHSN",
-            "poster": "https://static.ppvservices.st/assets/thumb/dd9ea2da4789d842e8e0a66f7b26b9b9-thumbnail.jpg",
-            "blurhash": "L7EmqI46:k4:j[j@jZWW00v3TJ}[",
-            "colors": [
-              "#231f20",
-              "#e31937"
-            ],
-            "uri_name": "nhl/2027-01-01/bos-chi",
-            "starts_at": 1798833600,
-            "ends_at": 1798844400,
-            "always_live": 0,
-            "locale": "en",
-            "category_name": "Ice Hockey",
-            "iframe": "https://streamer.st/embed/nhl/2027-01-01/bos-chi",
-            "substreams": [
-              {
-                "id": 1034515,
-                "name": "Boston Bruins vs. Chicago Blackhawks",
-                "tag": "NHL",
-                "uri_name": "nhl/2027-01-01/bos-chi_540p",
-                "source_tag": "SD | CHSN",
-                "locale": "en",
-                "iframe": "https://streamer.st/embed/nhl/2027-01-01/bos-chi_540p"
-              }
-            ],
-            "viewers": "0",
+            "viewers": "7",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4109,7 +3845,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2027-01-01/nj-ana_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "202",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4142,7 +3878,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2027-01-01/phi-sj_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "366",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4175,7 +3911,7 @@
                 "iframe": "https://streamer.st/embed/nhl/2027-01-01/min-pit_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "122",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4255,7 +3991,7 @@
                 "iframe": "https://streamer.st/embed/tennis-channel_540p"
               }
             ],
-            "viewers": "40",
+            "viewers": "11",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4295,7 +4031,7 @@
                 "iframe": "https://streamer.st/embed/wwe/2027-01-01_540p"
               }
             ],
-            "viewers": "0",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4368,7 +4104,7 @@
                 "iframe": "https://streamer.st/embed/247-south-park_540p"
               }
             ],
-            "viewers": "14",
+            "viewers": "22",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4401,7 +4137,7 @@
                 "iframe": "https://streamer.st/embed/247-cows_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "0",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4434,7 +4170,7 @@
                 "iframe": "https://streamer.st/embed/247-family-guy_540p"
               }
             ],
-            "viewers": "26",
+            "viewers": "21",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4467,7 +4203,7 @@
                 "iframe": "https://streamer.st/embed/247-the-simpsons_540p"
               }
             ],
-            "viewers": "3",
+            "viewers": "2",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4500,7 +4236,7 @@
                 "iframe": "https://streamer.st/embed/247-spongebob-squarepants_540p"
               }
             ],
-            "viewers": "5",
+            "viewers": "4",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4523,7 +4259,7 @@
             "category_name": "24/7 Streams",
             "iframe": "https://streamer.st/embed/rally-tv",
             "substreams": [],
-            "viewers": "1",
+            "viewers": "3",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4556,7 +4292,7 @@
                 "iframe": "https://streamer.st/embed/cnn-31729_540p"
               }
             ],
-            "viewers": "25",
+            "viewers": "21",
             "m3u8": null,
             "m3u8_status": "not_found"
           },
@@ -4589,7 +4325,7 @@
                 "iframe": "https://streamer.st/embed/fox-news-31730_540p"
               }
             ],
-            "viewers": "2",
+            "viewers": "5",
             "m3u8": null,
             "m3u8_status": "not_found"
           }
@@ -4598,11 +4334,11 @@
     ]
   },
   "m3u8_metadata": {
-    "extracted_at": "2027-01-01T14:30:43.139976+00:00",
+    "extracted_at": "2027-01-01T23:17:36.741597+00:00",
     "source_file": "events.json",
-    "total_streams": 126,
+    "total_streams": 118,
     "found": 0,
-    "not_found": 126,
+    "not_found": 118,
     "methods": "HTTP HTML + nested iframe + browser network + performance + page data + nested frames"
   }
 }
